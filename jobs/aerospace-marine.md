@@ -1,20 +1,23 @@
 # ✈️ Aerospace & Marine
 
-**550 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**551 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (126 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (125 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
+| Alexion Pharmaceuticals | Summer 2027 Genome Engineering Intern | Summer 2027 | Cambridge, MA | — | today | [apply](https://careers.alexion.com/job/cambridge/summer-2027-genome-engineering-intern/43991/103694159696) |
+| Arcwood Environmental | Intern, Engineering | — | Carthage, MO | $20.00/hr–$23.00/hr | today | [apply](https://careers-arcwoodenviro.icims.com/jobs/2254/intern%2c-engineering/job?in_iframe=1) |
+| Alliance Technical Group | Engineering Intern | — | Baton Rouge, LA | — | today | [apply](https://careers.alliancetg.com/us/en/job/ENGIN005350/Engineering-Intern) |
 | Teradata | Software Engineering Intern Data Platforms | — | San Diego, CA | — | today | [apply](https://careers.teradata.com/jobs/220850/software-engineering-intern-data-platforms) |
 | Illumio | Engineering Intern, SRE | — | Sunnyvale, CA | $37.00/hr | today | [apply](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e) |
 | Nikkiso Clean Energy & Industrial Gases | Engineering Intern I | — | North Las Vegas, NV +1 | — | today | [apply](https://careers-nikkiso.icims.com/jobs/4335/engineering-intern-i/job?hub=20&amp;in_iframe=1) |
 | AECOM | Engineering Intern I | — | Colorado Springs, CO +1 | — | today | [apply](https://jobs.smartrecruiters.com/AECOM2/744000163278459) |
 | AECOM | Engineering Intern | — | Cleveland, OH +8 | — | today | [apply](https://jobs.smartrecruiters.com/AECOM2/744000163552819) |
 | Skyworks | BAW Engineering Summer/Fall Co-Op (June - Dec '27) | Summer | Irvine, CA | — | today | [apply](https://careers.skyworksinc.com/job/Irvine-BAW-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1452400400/) |
-| Mitsubishi Power Aero | Lake Mary Engineering Associate%2C Change Management Internship FL 32746 | — | Lake Mary, FL | — | today | [apply](https://mhicareers.com/job/Lake-Mary-Engineering-Associate%2C-Change-Management-Internship-FL-32746/1453950033/) |
+| Mitsubishi Power Americas | Lake Mary Engineering Associate%2C Change Management Internship FL 32746 | — | Lake Mary, FL | — | today | [apply](https://mhicareers.com/job/Lake-Mary-Engineering-Associate%2C-Change-Management-Internship-FL-32746/1453950033/) |
 | Strattec Security | Engineering Intern | — | Milwaukee, WI | — | today | [apply](https://careers-strattec.icims.com/jobs/8583/engineering-intern/job?in_iframe=1) |
 | Strattec Security | Engineering Co-op (WI) | — | Milwaukee, WI | — | today | [apply](https://careers-strattec.icims.com/jobs/8681/engineering-co-op-%28wi%29/job?in_iframe=1) |
 | STRUCTURAL | Engineering Intern - Structures | — | Tampa, FL | — | today | [apply](https://careers-walterpmoore.icims.com/jobs/4467/engineering-intern---structures/job?in_iframe=1) |
@@ -43,7 +46,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Eight Sleep | Field Service Engineer (Contract or Intern) | — | New York City, NY | $30.00/hr–$40.00/hr | today | [apply](https://jobs.ashbyhq.com/eightsleep/aeff9ae3-ce36-49ba-916d-d8f07c75997f) |
 | Red Wing Shoe | Engineering Internship - Summer 2027 | Summer 2027 | Red Wing, MN | — | today | [apply](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000159976809) |
 | USA Networks | Engineering Intern - Winter | Winter | Auburn, CA | — | today | [apply](https://careers-morganplc.icims.com/jobs/7225/engineering-intern---winter/job?in_iframe=1) |
-| Allied Aire Service | Engineering Intern - Summer 2027 | Summer 2027 | West Columbia, SC | — | today | [apply](https://cacareers-lennox.icims.com/jobs/56083/engineering-intern---summer-2027/job?in_iframe=1) |
+| Lennox | Engineering Intern - Summer 2027 | Summer 2027 | West Columbia, SC | — | 32d | [apply](https://cacareers-lennox.icims.com/jobs/56083/engineering-intern---summer-2027/job?in_iframe=1) |
 | Madison | Engineering Intern | — | Madison, AL | — | today | [apply](https://recruiting.ultipro.com/MES1006MESA/JobBoard/f7e05bd0-88f2-4ebc-887b-fe95bcff6ca3/OpportunityDetail?opportunityId=db599235-5828-4a1a-a3b2-aee29763ce80) |
 | Metrea | Engineering CoOp | — | Victor, NY | — | today | [apply](https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009) |
 | LOCKHEED MARTIN | aerospace engineering intern | — | Littleton, CO | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477909687) |
@@ -65,15 +68,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | ESP Associates | Engineering Intern (Summer 2027) | Summer 2027 | Austin, TX +1 | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19f60eaf-98fb-417a-968b-76169b26daaf&jobId=9207367215074_57&lang=en_US) |
 | Con Edison | Engineering Aide Temp Summer Interns - College Students (Engineering Majors) | Summer | Spring Valley, NY | — | today | [apply](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000327) |
 | LOCKHEED MARTIN | Aeronautical Engineer Intern 🇺🇸 | — | Palmdale, CA | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477452839) |
-| VetJobs | Engineering Intern | — | Merritt Island, FL +3 | — | today | [apply](https://jobs.vetjobs.org/jobs/engineering-intern/DC732D27C2AC4B26A99889593362982A) |
 | Black & Veatch | Overland Park Engineering Technician Intern %28Overland Park%29 Federal KS 66062 | — | Overland Park, KS | — | today | [apply](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-%28Overland-Park%29-Federal-KS-66062/1459377633/) |
 | McShane Construction | Field Engineer Intern | — | Nashville, TN +2 | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4663960/4755b52f-fefe-48b7-9578-93f1453ded56) |
-| VetJobs | Engineering Intern I | — | Colorado Springs, CO | — | today | [apply](https://jobs.vetjobs.org/jobs/engineering-intern-i/55F7454C514B479A9ACC376BB35C7F25) |
 | Kalmbach Feeds | Engineering Intern | — | Carey, OH | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=282c4b35-b74d-44f1-8548-f4d7043b7c21&jobId=9201111862256_10&lang=en_US) |
 | SCHWING America | Engineering Co-Op | — | St. Paul, MN | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6d09230-0c51-4871-9ee2-2f90dc30e302&jobId=9201604156818_7&lang=en_US) |
 | LOCKHEED MARTIN | Engineering Intern | — | Lexington, KY +1 | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477760586) |
 | Pursuit Aerospace | Engineering Intern | — | Morton, IL +1 | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3f003dc7-1976-44db-b5e0-0c1851def895&jobId=9201059003430_7&lang=en_US) |
-| VetJobs | Engineering Co-Op | — | Alpharetta, GA | — | today | [apply](https://jobs.vetjobs.org/jobs/engineering-co-op/1CCA521BD7414F46A2B3BF621554DBC3) |
 | FedEx Office | Engineering Intern Summer 2027 Dayton Nj | Summer 2027 | Dayton, NJ | — | today | [apply](https://careers.fedex.com/engineering-intern-summer-2027-dayton-nj/job/P25-395243-1) |
 | FedEx Office | Engineering Intern Summer | Summer | Kansas City, MO | — | today | [apply](https://careers.fedex.com/engineering-intern-summer-2027/job/P25-395614-2) |
 | Sierra Lobo | Aerospace Engineer Intern - Spring/Summer 2027 | Spring 2027 | Milan, OH | — | today | [apply](https://jobs-sierralobo.icims.com/jobs/3533/aerospace-engineer-intern---spring-summer-2027/job?in_iframe=1) |
@@ -81,7 +81,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Pursuit Aerospace | Engineering Intern (Winter) | Winter | Plainville, CT | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3f003dc7-1976-44db-b5e0-0c1851def895&jobId=9201066565312_72&lang=en_US) |
 | Verus Aerospace | Engineering Intern | — | Tacoma, WA | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=07bdc9d7-07f0-4c27-b1d0-1d240cfec2c7&jobId=9205240827209_40&lang=en_US) |
 | Pennsylvania State University-Penn State Erie-Behrend College | R&D Engineering Intern | — | State College, PA | — | today | [apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineering-Intern_REQ_0000084192-1) |
-| VetJobs | PCB Layout Design Engineer Intern | — | Orlando, FL | — | today | [apply](https://jobs.vetjobs.org/jobs/pcb-layout-design-engineer-intern/C94B7CBA70664149978533AB6D736EDB) |
 | KLA | NPI Engineering Intern | — | Milpitas, CA | — | today | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/NPI-Engineering-Intern_2642012) |
 | FedEx Office | Intern Engineering | — | Memphis, TN | — | today | [apply](https://careers.fedex.com/intern-engineering/job/P25-391384-1) |
 | The New York Times | Frontend Engineering Intern | — | New York, NY | — | today | [apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751909005) |
@@ -93,9 +92,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | The New York Times | Backend Engineering Intern | — | New York, NY | — | today | [apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751973005) |
 | Vishay | R&D Engineering Intern | — | Yankton, SD | — | today | [apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/R-D-Engineering-Intern_JR-21904) |
 | Old Dominion Mechanical | Intern - Urquhart Station Mechanical Maintenance | — | BEECH ISLAND, SC | — | today | [apply](https://careers.dominionenergy.com/job/BEECH-ISLAND-Intern-Urquhart-Station-Mechanical-Maintenance-SC-29842/1447237400/) |
-| VetJobs | MEP Engineering Intern - Summer 2027 | Summer 2027 | San Diego, CA +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/mep-engineering-intern-summer-2027/4FB5DFEECF2B4DA49BC4FF81BDD245D2) |
 | General Dynamics | Naval Architect Winter Internship | Winter | Groton, CT | — | today | [apply](https://careers-gdeb.icims.com/jobs/21317/naval-architect-winter-internship/job?in_iframe=1) |
-| VetJobs | Design Engineer Internship (Summer 2027) | Summer 2027 | Beltsville, MD | — | today | [apply](https://jobs.vetjobs.org/jobs/design-engineer-internship-summer-2027/1F5F12A600944C1E8B42F92368BD06F1) |
 | Dematic | A.I. Engineering Intern | — | Grand Rapids, MI | — | today | [apply](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Grand-Rapids-MI-United-States/AI-Engineering-Intern_JR-0096963-1) |
 | KION North America | A.I. Engineering Intern | — | Grand Rapids, MI | — | today | [apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/AI-Engineering-Intern_JR-0096963) |
 | Black & Veatch | Overland Park Engineering Technician Intern KS 66062 | — | Overland Park, KS | — | today | [apply](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-KS-66062/1458571333/) |
@@ -106,10 +103,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | General Electric | Field Engineer Intern | — | Remote | — | today | [apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Field-Engineer-Intern_R5058374-3) |
 | Ferrovial | Webber - Field Engineer Intern II - Infrastructure Management | — | Murfreesboro, TN | — | today | [apply](https://ferrovial.wd3.myworkdayjobs.com/Ferrovial_Career_Site/job/Murfreesboro-TN/Webber---Field-Engineer-Intern-II---Infrastructure-Management_JR19990) |
 | empirical Foods | Engineering Intern | — | Dakota Dunes, SD | — | today | [apply](https://careers-empiricalfoods.icims.com/jobs/4120/engineering-intern/job?in_iframe=1) |
-| Magnaflux | Mechanical Assembly Technician Intern | — | Eden Prairie, MN | — | today | [apply](https://careers.itw.com/us/en/job/JR11122/Mechanical-Assembly-Technician-Intern) |
+| ZIP-PAK an ITW | Mechanical Assembly Technician Intern | — | Eden Prairie, MN | — | today | [apply](https://careers.itw.com/us/en/job/JR11122/Mechanical-Assembly-Technician-Intern) |
 | Valeo | VPS Engineering Intern (12 Months in Duration) | — | Reno, NV | — | today | [apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/VPS-Intern--Year-Round-_REQ2026082013) |
-| VetJobs | Construction Engineering Aide II- Summer Internship | Summer | Lebanon, IN | — | today | [apply](https://jobs.vetjobs.org/jobs/construction-engineering-aide-ii-summer-internship/CE1025DFFB39476E94B530D7303380F8) |
-| VetJobs | Co-op Engineering Spring 2027 | Spring 2027 | Edison, NJ | — | today | [apply](https://jobs.vetjobs.org/jobs/co-op-engineering-spring-2027/989A9738AAAA496C81D18D868BB3267F) |
 | Clipboard | Engineering Intern - Fall 2026/Spring 2027 | Fall 2026 | Remote | — | today | [apply](https://jobs.ashbyhq.com/clipboard/121516d6-adf8-4a55-b989-abf2b96eab14) |
 | Ducommun | Engineering Intern | — | Coxsackie, NY | — | today | [apply](https://ducommun.csod.com/ux/ats/careersite/1/job/5978?c=ducommun) |
 | Krci | Engineering Co-op | — | Columbia, SC | — | today | [apply](https://careers-kci.icims.com/jobs/8220/engineering-co-op/job?in_iframe=1) |
@@ -142,17 +137,17 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Amentum | Spring 2027 Intern - Structural Dynamics Engineer | Spring 2027 | Houston, TX | — | 32d | [apply](https://veterans.amentumcareers.com/jobs/spring-2027-intern-structural-dynamics-engineer/80F3699293664E20AD09A4DC81930459) |
 | Flex | Intern - Engineering | — | Des Moines, IA | — | 32d | [apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-IA-Des-Moines/Intern---Engineering_WD232991-2) |
 | Mitsubishi Power Americas | Pooler Engineering Intern Summer 2027 GA 31322 | Summer 2027 | Pooler, GA | — | 32d | [apply](https://mhicareers.com/job/Pooler-Engineering-Intern-Summer-2027-GA-31322/1452261433/) |
-| Mitsubishi Power Aero | Lake Mary Engineering Associate%2C Electrical Internship FL 32746 | — | Lake Mary, FL | — | 32d | [apply](https://mhicareers.com/job/Lake-Mary-Engineering-Associate%2C-Electrical-Internship-FL-32746/1452288933/) |
+| Mitsubishi Power Americas | Lake Mary Engineering Associate%2C Electrical Internship FL 32746 | — | Lake Mary, FL | — | 32d | [apply](https://mhicareers.com/job/Lake-Mary-Engineering-Associate%2C-Electrical-Internship-FL-32746/1452288933/) |
 | Dodge Greenville Plant | Engineering Co-op | — | Greenville, SC | — | 32d | [apply](https://recruiting.ultipro.com/ROL1001RBCAI/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f15e17bb-d098-4eae-841f-cca217b1770b) |
 | Logic | Building Automation Field Engineer Intern Summer | Summer | Kennesaw, GA +1 | — | 32d | [apply](https://jobs.carrier.com/en/job/kennesaw/building-automation-field-engineer-intern-summer/29289/102526895760) |
-| Flat Iron Construction | Field Engineer Intern | — | Atlanta, GA +22 | — | 32d | [apply](https://careers-fdcorp.icims.com/jobs/9598/field-engineer-intern/job?in_iframe=1) |
+| Flatiron Construction | Field Engineer Intern | — | Atlanta, GA +22 | — | 32d | [apply](https://careers-fdcorp.icims.com/jobs/9598/field-engineer-intern/job?in_iframe=1) |
 | RAM Aviation, Space & Defense | Engineering Intern | — | St. George, UT | — | 32d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4502680/4b9a9d4d-d7b3-4bc0-afd6-915c2ab0bb76) |
 | Commonwealth Fusion Systems | Intern - Nuclear Engineer - Summer 2027 | Summer 2027 | Devens, MA | — | 32d | [apply](https://jobs.lever.co/cfsenergy/1be023ee-0351-4d09-acca-f56180d06463) |
-| NORTHROP GRUMMAN | 2027 Aerospace Engineering Internship - Linthicum MD | 2027 | Linthicum, MD | — | 32d | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Aerospace-Engineering-Internship---Linthicum-MD_R10256786) |
+| NORTHROP GRUMMAN | 2027 Aerospace Engineering Internship - Linthicum MD | 2027 | Linthicum, MD | — | 33d | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Aerospace-Engineering-Internship---Linthicum-MD_R10256786) |
 | Robert Bosch Semiconductor | Motorsport Engineering Internship - 2027 | 2027 | Farmington Hills, MI | — | 33d | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000158110593) |
 | Alcon | Spring/Summer 2027 Engineering Co-op | Spring 2027 | Johns Creek, GA | — | 33d | [apply](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Spring-Summer-2027-Engineering-Co-op_R-2026-50574) |
 | StandardAero | Summer Engineering Intern | Summer | San Antonio, TX | — | 33d | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10578) |
-| Ingevity | Spring 2027 Engineering Co-Op | Spring 2027 | Waynesboro, GA | — | 33d | [apply](https://ingevity.wd1.myworkdayjobs.com/Ingevity/job/Waynesboro-GA/Spring-2027-Engineering-Co-Op_R0002548) |
+| Ingevity | Spring 2027 Engineering Co-Op | Spring 2027 | Waynesboro, GA | — | 34d | [apply](https://ingevity.wd1.myworkdayjobs.com/Ingevity/job/Waynesboro-GA/Spring-2027-Engineering-Co-Op_R0002548) |
 | Service Wire | Internship - Engineering | — | Phoenix, AZ | — | 34d | [apply](https://jobs.lever.co/servicewire/9655fefb-dedf-46e1-a040-092982d4a138) |
 | Ferrovial | Webber - Field Engineer Intern I - Waterworks | — | Austin, TX | — | 34d | [apply](https://ferrovial.wd3.myworkdayjobs.com/Ferrovial_Career_Site/job/Austin-TX/Webber---Field-Engineer-Intern-I---Waterworks_JR20051) |
 | Ferrovial | Field Engineer Internship | — | Irving, TX | — | 34d | [apply](https://ferrovial.wd3.myworkdayjobs.com/Ferrovial_Career_Site/job/Irving-TX/Field-Engineer-Internship_JR19557) |
@@ -163,7 +158,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Sardine | Summer Engineering Internship | Summer | Remote | — | 37d | [apply](https://jobs.ashbyhq.com/sardine/b25449a4-c78c-4b1a-b5b2-74b45981a37a) |
 | KLA | Engineering Intern | — | Milpitas, CA | — | 37d | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-Intern_2642277) |
 | IEA Constructors LLC, a MasTec | Field Engineer Internship -Summer 2027 | Summer 2027 | ROCKFORD, IL | — | 37d | [apply](https://careers-mastec.icims.com/jobs/70706/login) |
-| Southern Star Central Gas Pipeline | Intern, Engineering | — | Owensboro, KY | — | 37d | [apply](https://careers-sscgp.icims.com/jobs/3070/intern%2c-engineering/job?in_iframe=1) |
+| Southern Star Central Gas Pipeline | Intern, Engineering | — | Owensboro, KY | — | 38d | [apply](https://careers-sscgp.icims.com/jobs/3070/intern%2c-engineering/job?in_iframe=1) |
 | Solstice Advanced Materials | Intern Bachelors Engineering | — | Spokane, WA +1 | — | 38d | [apply](https://ibzdjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SolsticeAdvanced/job/108076) |
 | Stanley Black & Decker | PMO Engineering Intern – Summer 2027 | Summer 2027 | Towson, MD | — | 38d | [apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705) |
 | Canvas | Engineering ( Summer Intern) (PL) | Summer | Arnold AFB, TN +1 | — | 39d | [apply](https://canvasinc.wd108.myworkdayjobs.com/Canvas/job/Arnold-AFB-TN/Engineering---Summer-Intern---PL-_JR100902) |
@@ -198,7 +193,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Micron | Intern - Memory Design Engineer, HBM | — | Richardson, TX | — | 44d | [apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Memory-Design-Engineer--HBM_JR112529) |
 | The Marvin Group | Inglewood INTERN %28MANUFACTURING ENGINEERING%29 CA 90302 🇺🇸 | — | Inglewood, CA | — | 44d | [apply](https://jobs.marvingroup.com/job/Inglewood-INTERN-%28MANUFACTURING-ENGINEERING%29-CA-90302/1441066200/) |
 | WSP | MEP Engineering Intern - Spring 2027 | Spring 2027 | Dallas, TX | — | 44d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97730) |
+| Akela Engineering & Consulting | Engineering Intern- Summer 2027 | Summer 2027 | Dallas, TX | — | 44d | [apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310073) |
 | Meta Platforms | ASIC Design Engineer Intern | — | Sunnyvale, CA | — | 44d | [apply](https://www.metacareers.com/jobs/1406976394946562/) |
+| 84 Lumber | Engineering Intern | — | Eighty Four, PA | — | 44d | [apply](https://careers-84lumber.icims.com/jobs/26187/login) |
 | Stanley Black & Decker | Engineering Co-Op; Winter & Spring 2027 | Winter | Towson, MD | — | 45d | [apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Co-Op--Winter---Spring-2027_REQ-1000053318) |
 | Saiia Construction Company LLC, a MasTec | Field Engineer Internship -Summer 2027 | Summer 2027 | ROCKFORD, IL | — | 45d | [apply](https://wclcareers-mastec.icims.com/jobs/70706/login) |
 | JABIL | Engineering Internships - St. Petersbrug, FL | — | FL | — | 45d | [apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Engineering-Internships---St-Petersbrug--FL_J2468437) |
@@ -212,11 +209,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | LOCKHEED MARTIN | Engineering - Intern | — | Mt Laurel Township, NJ | — | 46d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477288622) |
 | LOCKHEED MARTIN | Aerospace Engineer - Intern | — | Littleton, CO | — | 47d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477238850) |
 | StandardAero | Engineering Intern (Metallurgical Engineering) | — | Dallas, TX | — | 47d | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10514) |
+| Baltimore Aircoil | Heat Transfer Systems CO-OP | — | Jessup, MD | — | 47d | [apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=495c0240-e500-4ee0-a62c-9c8d72a7e69f) |
 | GHD | Engineering Intern (Water) | — | PITTSBURGH, PA +1 | — | 47d | [apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28977) |
 | E Tech Group | Engineering Intern | — | Portsmouth, NH | — | 47d | [apply](https://etechgroup.com/careers-list?gh_jid=6222811004) |
 | LOCKHEED MARTIN | Aeronautical Engineer (Vehicle Systems) - Intern | — | Marietta, GA | — | 47d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477243605) |
 | Marks Chicago | Design Engineer Intern | — | Chicago, IL | — | 47d | [apply](https://recruiting2.ultipro.com/SGS1000SGSI/JobBoard/97ca74c0-a912-49a2-94d9-461835a67db8/OpportunityDetail?opportunityId=2686376d-7565-42fa-a686-401599c3d420) |
-| Caterpillar | 2027 Part-Time Intern - Engineering | 2027 | Pontiac, IL | — | 47d | [apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/XMLNAME-2027-Part-Time-Intern---Engineering_R0000399906) |
+| Caterpillar | 2027 Part-Time Intern - Engineering | 2027 | Pontiac, IL | — | 48d | [apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/XMLNAME-2027-Part-Time-Intern---Engineering_R0000399906) |
 | Skyworks | RF Module Design Engineer Co-op (Winter/Spring 2027) | Winter 2027 | Cedar Rapids, IA | — | 48d | [apply](https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Engineer-Co-op-%28WinterSpring-2027%29-IA-52411/1421228100/) |
 | Skyworks | Characterization Engineering Winter/Spring Co-Op (Jan-Jun '27) | Winter | Newbury Park, CA | — | 48d | [apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-WinterSpring-Co-Op-%28Jan-Jun-'27%29-CA-91320/1427729300/) |
 | Skyworks | Characterization Engineering Summer/Fall Co-Op (June-Dec '27) | Summer | Newbury Park, CA | — | 48d | [apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1434277600/) |
@@ -235,27 +233,28 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | L3Harris Technologies | Clifton IntegrationTest Engineering Intern %28Clifton%2C NJ%29 NJ 07014 | — | Clifton, NJ | — | 52d | [apply](https://jobs.l3harris.com/job/Clifton-IntegrationTest-Engineering-Intern-%28Clifton%2C-NJ%29-NJ-07014/1428466900/) |
 | L3Harris Technologies | Carlsbad IntegrationTest Engineering Intern CA 92009 | — | Carlsbad, CA | — | 52d | [apply](https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428454800/) |
 | Simpson Gumpertz & Heger | Technical Co-op, Advanced Structural Analysis Spring 2027 | Spring 2027 | Waltham, MA | — | 52d | [apply](https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002) |
-| Davies Molding | Engineering Intern Stoughton WI | — | Stoughton, WI | — | 52d | [apply](https://careers.heicocompanies.com/us/en/job/ENGIN013575/Engineering-Intern-Stoughton-WI) |
+| Furientis | Engineering Internship - 2027 (MechE, EE, ME, GNC, Seekers) | 2027 | Los Angeles, CA | — | 52d | [apply](https://jobs.lever.co/furientis/6f157fb6-6ea2-4b31-b7cf-6850f8e16041) |
+| Davis Wire | Engineering Intern Stoughton WI | — | Stoughton, WI | — | 52d | [apply](https://careers.heicocompanies.com/us/en/job/ENGIN013575/Engineering-Intern-Stoughton-WI) |
 | MAHLE | Lockport Engineering Intern Summer 2027 NY 14094 | Summer 2027 | Lockport, NY | — | 52d | [apply](https://careers.mahle.com/job/Lockport-Engineering-Intern-Summer-2027-NY-14094/1445394933/) |
 | NMG Aerospace | Co-Op Engineering Spring 2027 (January - May) | Spring 2027 | Stow, OH | — | 53d | [apply](https://recruiting.ultipro.com/NAT1028NATMA/JobBoard/5c3059ab-7961-400e-8c7c-d6483cd7ab4a/OpportunityDetail?opportunityId=ae35dcfa-f351-4934-bd89-fe9c9c267b08) |
 | General Kinematics Vibrating Equipment | Engineering Intern – Summer 2027 | Summer 2027 | Crystal Lake, IL | — | 53d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4508067/0d2a1814-bfaf-424c-b35d-e1485ced4ba2) |
-| Goodwyn Mills Cawood | Engineering Intern (University of Florida - Students) | — | Tampa, FL | — | 53d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a9364227-b9ad-45c9-b927-bc6cc06fcef2&jobId=9200593586208_1&lang=en_US) |
+| Goodwyn Mills Cawood | Engineering Intern (University of Florida - Students) | — | Tampa, FL | — | 54d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a9364227-b9ad-45c9-b927-bc6cc06fcef2&jobId=9200593586208_1&lang=en_US) |
 | CFO Trane U.S. -CFO | 2027 Engineering Intern | 2027 | Fort Smith, AR | — | 54d | [apply](https://careers.tranetechnologies.com/global/es/job/TRTEGLOBALJR15416EXTERNALESGLOBAL/2027-Engineering-Intern) |
 | Elanco | Engineering Intern – Winslow, Maine (Summer 2027) | Summer 2027 | Winslow, ME | — | 54d | [apply](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Winslow-ME/Engineering-Intern---Winslow--Maine--Summer-2027-_R0027459) |
-| Sierra Nevada | Aerospace Engineer I (For 2026 Interns Only) | 2026 | Lone Tree, CO | — | 54d | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Aerospace-Engineer-I--For-2026-Interns-Only-_R0030592) |
-| The Poole and Kent | 2027 Summer Engineering Internship | Summer 2027 | Winston-Salem, NC | — | 54d | [apply](https://careers-emcorgroup.icims.com/jobs/53028/2027-summer-engineering-internship/job?in_iframe=1) |
+| Newcomb and | 2027 Summer Engineering Internship | Summer 2027 | Winston-Salem, NC | — | 54d | [apply](https://careers-emcorgroup.icims.com/jobs/53028/2027-summer-engineering-internship/job?in_iframe=1) |
 | IDEMIA Public Security | Engineering Internship | — | Reston, VA | — | 54d | [apply](https://uscareers-idemia.icims.com/jobs/8647/engineering-internship/job?in_iframe=1) |
-| RapDev | ServiceNow Engineering Co-op | — | Boston, MA | — | 54d | [apply](https://jobs.ashbyhq.com/rapdev/b022388e-79d0-43b8-b524-64aaed9ff4dc) |
-| RH2 Engineering | Engineering Internship - Summer 2027 | Summer 2027 | Richland, WA +7 | — | 54d | [apply](https://rh2-engineering-inc.breezy.hr/p/47a9aaa2d0bb-engineering-internship-summer-2027) |
-| Yokohama Tire | Engineering Co-Op | — | Cornelius, NC | $20.00/hr–$23.00/hr | 54d | [apply](https://careers-yokohamatire.icims.com/jobs/2381/engineering-co-op/job?in_iframe=1) |
+| RapDev | ServiceNow Engineering Co-op | — | Boston, MA | — | 55d | [apply](https://jobs.ashbyhq.com/rapdev/b022388e-79d0-43b8-b524-64aaed9ff4dc) |
+| RH2 Engineering | Engineering Internship - Summer 2027 | Summer 2027 | Richland, WA +7 | — | 55d | [apply](https://rh2-engineering-inc.breezy.hr/p/47a9aaa2d0bb-engineering-internship-summer-2027) |
+| Yokohama Tire | Engineering Co-Op | — | Cornelius, NC | $20.00/hr–$23.00/hr | 55d | [apply](https://careers-yokohamatire.icims.com/jobs/2381/engineering-co-op/job?in_iframe=1) |
 | PCT | R&D Engineering Co-op | — | Lawrence, MA | — | 55d | [apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/R-D-Engineering-Co-op_R0271308) |
 | MacLean-Fogg | 715067 Engineering Intern Summer | Summer | Whitewater, WI | $28.00/hr | 55d | [apply](https://careers.macleanfogg.com/jobs/715067-engineering-intern-summer-2027) |
-| ENFRA | Engineering Intern | — | Oklahoma City, OK +8 | — | 55d | [apply](https://careers-enfra.icims.com/jobs/11366/engineering-intern/job?in_iframe=1) |
+| MacLean-Fogg | 715065 Engineering Intern Summer | Summer | Menomonee Falls, WI | $28.00/hr | 55d | [apply](https://careers.macleanfogg.com/jobs/715065-engineering-intern-summer-2027) |
+| ENFRA | Engineering Intern | — | Metairie, LA +11 | — | 55d | [apply](https://careers-enfra.icims.com/jobs/11364/engineering-intern/job?in_iframe=1) |
 | HNTB | Co-op Engineer: Structures - Spring/Summer 2027 | Spring 2027 | Philadelphia, PA | — | 55d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Philadelphia-PA-Pennsylvania/Co-op-Engineer--Structures---Spring-Summer-2027_R-31879-1) |
 | Saiia Construction Company LLC, a MasTec | Intern - Field Engineer | — | TERRE HAUTE, IN +2 | — | 55d | [apply](https://wclcareers-mastec.icims.com/jobs/70048/login) |
 | General Dynamics Mission Systems | SW Engineering Intern (CWL Summer 2027) | Summer 2027 | Manassas, VA | — | 55d | [apply](https://careers-gdms.icims.com/jobs/75346/sw-engineering-intern-%28cwl-summer-2027%29/job?in_iframe=1) |
 | REDPATH MINING | Engineering Intern | — | Patagonia, AZ | — | 55d | [apply](https://fa-evvx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/The-Redpath-Group/job/9292) |
-| ABEC | Service Engineer Intern | — | Bethlehem, PA | — | 55d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4500634/5fa9e5d7-bb1d-4f88-ba0b-4eecc1af560a) |
+| ABEC | Service Engineer Intern | — | Bethlehem, PA | — | 56d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4500634/5fa9e5d7-bb1d-4f88-ba0b-4eecc1af560a) |
 | Aero | 2027 Flight Loads Structural Dynamics Graduate Intern | 2027 | El Segundo, CA | — | 58d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Graduate-Intern_R016755) |
 | Cascades Transport | Engineering Intern | — | ASHLAND, VA | — | 58d | [apply](https://jobs.cascades.com/job/ASHLAND-Engineering-Intern-VA-23005/1432667800/) |
 | AirLife | Engineering Co-Op | — | Grand Rapids, MI | — | 59d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=22c9fe60-f597-453e-a2b6-654f2ae59c71&jobId=9200986543093_1&lang=en_US) |
@@ -267,13 +266,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | FedEx Office | Intern Engineering Summer | Summer | Pittsburgh, PA | — | 59d | [apply](https://careers.fedex.com/intern-engineering-summer-2027/job/P25-394378-1) |
 | Hermeus | Loads & Dynamics Engineering Intern - Summer 2027 | Summer 2027 | Los Angeles, CA | — | 60d | [apply](https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0) |
 | Gentherm | Engineering Intern | — | Novi, MI | — | 60d | [apply](https://careers.gentherm.com/job/Novi-Engineering-Intern-MI-48377/606611617/) |
-| GA Telesis | Summer Intern 2027 - Engineering | Summer | FL | — | 60d | [apply](https://gatelesis.applytojob.com/apply/shQTJbExkS/Summer-Intern-2027-Engineering) |
+| GA Telesis | Summer Intern 2027 - Engineering | Summer | FL | — | 61d | [apply](https://gatelesis.applytojob.com/apply/shQTJbExkS/Summer-Intern-2027-Engineering) |
 | nVent | Engineering Co-Op Opportunities | — | Richland, MS | — | 61d | [apply](https://nvent.wd5.myworkdayjobs.com/nVent/job/Richland-MS-US/Engineering-Co-Op-Opportunities_R23659) |
 | Amsted Rail | Engineering CO-OP | — | Granite City, IL | — | 61d | [apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/204ed1d8-1700-4ea3-b65b-17c04ec71ea3/OpportunityDetail?opportunityId=01d72505-31b7-4376-b0be-5c244ad40bc8) |
 | Amsted Rail | AR Engineering CO-OP | — | Hammond, IN +1 | — | 61d | [apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/204ed1d8-1700-4ea3-b65b-17c04ec71ea3/OpportunityDetail?opportunityId=c016fd99-5cb0-4923-9a58-995bb9adf4f7) |
-| Flat Iron Construction | Field Engineer Intern - High Speed Rail | — | Selma, CA | — | 61d | [apply](https://careers-fdcorp.icims.com/jobs/9099/field-engineer-intern---high-speed-rail/job?in_iframe=1) |
+| Flatiron Construction | Field Engineer Intern - High Speed Rail | — | Selma, CA | — | 61d | [apply](https://careers-fdcorp.icims.com/jobs/9099/field-engineer-intern---high-speed-rail/job?in_iframe=1) |
 | Apex Corona Solutions | Engineering Intern | — | Fort Myers, FL | — | 61d | [apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5435361008) |
-| Radeus Labs | Engineering Intern | — | Poway, CA | — | 61d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3673327/95f7c2c6-ac04-4fed-a3b7-a155ed5a174a) |
+| Radeus Labs | Engineering Intern | — | Poway, CA | — | 62d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3673327/95f7c2c6-ac04-4fed-a3b7-a155ed5a174a) |
 | StandardAero | Engineering Co-Op | — | Hillsboro, OH | — | 62d | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10266) |
 | Barrios Technology | Engineering Intern - Summer 2027 | Summer 2027 | Houston, TX | — | 62d | [apply](https://careers-barrios.icims.com/jobs/2896/engineering-intern---summer-2027/job?in_iframe=1) |
 | Chesapeake Utilities | Engineering Intern - Summer 2027 | Summer 2027 | DE | — | 62d | [apply](https://recruiting.ultipro.com/CHE1002/JobBoard/b3619162-358a-7fa6-c781-f4c6bf2eda32/OpportunityDetail?opportunityId=a2cf2b98-2639-43e8-924a-8f64aeed3684) |
@@ -284,7 +283,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Ruger Firearms | 2027 Engineering Internship/ Co-op | 2027 | Earth City, MO | — | 62d | [apply](https://ruger.wd1.myworkdayjobs.com/External/job/Earth-City-MO/XMLNAME-2027-Engineering-Internship--Co-op_R0003574) |
 | Hays Electrical Services | Intern - Prefab Engineering | — | Houston, TX | — | 63d | [apply](https://hayselectricalservices.applytojob.com/apply/dsqJzcW3mi/Intern-Prefab-Engineering) |
 | Cincinnati Fan | Eden Engineering Intern Nort 27288 | — | Eden, NC | — | 63d | [apply](https://careers.spx.com/job/Eden-Engineering-Intern-Nort-27288/1433960900/) |
-| Dockworker | Engineering Intern Winter | Winter | San Diego, CA | — | 64d | [apply](https://shipworker.com/job/14888/engineering-intern-winter-2026/) |
+| Dockworker | Engineering Intern Winter | Winter | San Diego, CA | — | 65d | [apply](https://shipworker.com/job/14888/engineering-intern-winter-2026/) |
 | Aero | 2027 Propulsion Engineering Graduate Intern 🇺🇸 | 2027 | El Segundo, CA | — | 65d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Propulsion-Engineering-Graduate-Intern_R016729) |
 | Southwire | Engineering Co-Op | — | Huntersville, NC | — | 65d | [apply](https://careers.southwire.com/job/Huntersville-Engineering-Co-Op-NC-28078/1434082500/) |
 | Sherwin Williams | 2027 Spring Engineering Co-Op - Richmond, KY | Spring 2027 | Morrow, GA | — | 65d | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2624800) |
@@ -317,8 +316,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Eaton | R D Engineering Intern Cleveland Tennessee Usa | — | Cleveland, TN | — | 68d | [apply](https://eaton.eightfold.ai/careers/job/687239185039-r-d-engineering-intern-cleveland-tennessee-usa-37312) |
 | Eaton | Internship Program Field Service Engineer Moon Township Pennsylvania Usa | — | Moon Township, PA | — | 68d | [apply](https://eaton.eightfold.ai/careers/job/687238083412-internship-program-field-service-engineer-moon-township-pennsylvania-usa-15108) |
 | Jayco Talent | Engineering Internship | — | Middlebury, IN | — | 68d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c450ad95-dd65-44d1-b1b8-6feea9ef57a5&jobId=9201041783549_1&lang=en_US) |
-| AKRON BRASS | Engineering Intern | — | Linthicum, MD | — | 68d | [apply](https://idexcorporation.jobs/jobs/engineering-intern/CAA4BA3CF08B4D21AF2514B116DB3C48) |
-| Magnaflux | Engineering Intern | — | Lakeville, MN | — | 69d | [apply](https://careers.itw.com/us/en/job/JR10104/Engineering-Intern) |
+| AKRON BRASS | Engineering Intern | — | Linthicum, MD | — | 69d | [apply](https://idexcorporation.jobs/jobs/engineering-intern/CAA4BA3CF08B4D21AF2514B116DB3C48) |
+| ZIP-PAK an ITW | Engineering Intern | — | Lakeville, MN | — | 69d | [apply](https://careers.itw.com/us/en/job/JR10104/Engineering-Intern) |
 | Widseth Smith Nolting | 2027 Engineering Internship Opportunities | 2027 | Onsite ND &, MN | — | 69d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4508088/1b84952e-bacc-415d-948b-504e16ad53c3) |
 | Vusion | Engineering Intern | — | Dallas, TX | — | 69d | [apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000149935589) |
 | AFB International | Engineering Intern | — | Aurora, MO | — | 69d | [apply](https://ebi.wd5.myworkdayjobs.com/afbcareers/job/Aurora-MO/Engineering-Intern_REQ107706-1) |
@@ -328,7 +327,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Healy Tibbitts Builders | Cleveland McNally Field Engineer Intern Summer 2027 OH 44101 | Summer 2027 | Cleveland, OH | — | 69d | [apply](https://kiewitcareers.kiewit.com/McNally/job/Cleveland-McNally-Field-Engineer-Intern-Summer-2027-OH-44101/1431987300/) |
 | Healy Tibbitts Builders | Cleveland McNally Field Engineer Intern Spring 2027 OH 44101 | Spring 2027 | Cleveland, OH | — | 69d | [apply](https://kiewitcareers.kiewit.com/McNally/job/Cleveland-McNally-Field-Engineer-Intern-Spring-2027-OH-44101/1431986700/) |
 | Richardson International | Engineering Intern | — | Carrington, ND | — | 69d | [apply](https://richardson.wd3.myworkdayjobs.com/Richardson_Our_Careers/job/Carrington-ND-USA/Engineering-Intern_R17378) |
-| Quanta Government Solutions | Engineering Intern (Summer 2027) | Summer 2027 | Chicago, IL | — | 69d | [apply](https://careers2-quanta.icims.com/jobs/18484/engineering-intern-%28summer-2027%29/job?hub=15&amp;in_iframe=1) |
+| Quanta Government Solutions | Engineering Intern (Summer 2027) | Summer 2027 | Chicago, IL | — | 70d | [apply](https://careers2-quanta.icims.com/jobs/18484/engineering-intern-%28summer-2027%29/job?hub=15&amp;in_iframe=1) |
 | Providence Infrastructure Consultants | Engineering Internship | — | New Braunfels, TX | — | 70d | [apply](https://providence-infrastructure-consultan.careerplug.com/jobs/3275569) |
 | K2 Space | GNC Engineering Intern – Summer 2027 | Summer 2027 | Los Angeles, CA | — | 70d | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5411917008) |
 | Enviva | Engineering and Operations Intern | — | Faison, NC +2 | — | 70d | [apply](https://job-boards.greenhouse.io/enviva/jobs/7994599003) |
@@ -346,13 +345,16 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | HNTB | Structures Intern Engineer - Summer 2027 | Summer 2027 | Boston, MA | — | 71d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Boston-MA/Structures-Intern-Engineer---Summer-2027_R-31589-2) |
 | IKO North America | Engineering Co-Op / Intern | — | Chester, SC | — | 71d | [apply](https://iko.wd3.myworkdayjobs.com/IKO_Careers/job/Chester-SC/Student-Coop-Engineering-2_REQ-13819) |
 | MacLean-Fogg | 702540 Engineering Intern Summer | Summer | Wickliffe, OH | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702540-engineering-intern-summer-2027) |
+| MacLean-Fogg | 702537 Engineering Intern Summer | Summer | Sterling, IL | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702537-engineering-intern-summer-2027) |
 | MacLean-Fogg | 702530 Engineering Intern Summer | Summer | Pierceton, IN | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702530-engineering-intern-summer-2027) |
-| MacLean-Fogg | 702525 Engineering Intern Summer | Summer | Plymouth, MI | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702525-engineering-intern-summer-2027) |
+| MacLean-Fogg | 702529 Engineering Intern Summer | Summer | Mundelein, IL | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702529-engineering-intern-summer-2027) |
+| MacLean-Fogg | 702528 Engineering Intern Summer | Summer | Saegertown, PA | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702528-engineering-intern-summer-2027) |
+| MacLean-Fogg | 702523 Engineering Intern Summer | Summer | Mooresville, NC | $28.00/hr | 71d | [apply](https://careers.macleanfogg.com/jobs/702523-engineering-intern-summer-2027) |
 | Motrex | 2027 Summer Intern - Engineering | Summer 2027 | Columbus, IN | — | 71d | [apply](https://external-stryten.icims.com/jobs/5803/login) |
 | TSI Engineering | Shoreview Engineering Technician Intern MN 55126 | — | Shoreview, MN | — | 71d | [apply](https://careers.tsi.com/job/Shoreview-Engineering-Technician-Intern-MN-55126/1431567300/) |
 | AQR Capital Management | 2027 Research and Portfolio Management Engineering Summer Analyst | 2027 | Greenwich, CT | — | 71d | [apply](https://careers.aqr.com/jobs?gh_jid=7957728&gh_jid=7957728) |
 | AQR Capital Management | 2027 Engineering Summer Analyst | 2027 | Greenwich, CT | — | 71d | [apply](https://careers.aqr.com/jobs?gh_jid=7926647&gh_jid=7926647) |
-| Intermountain Electronics | Engineering Intern | — | Price, UT | — | 71d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4509624/f21db9ee-c8ff-4f57-96df-4aa596d074d9) |
+| Intermountain Electronics | Engineering Intern | — | Price, UT | — | 72d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4509624/f21db9ee-c8ff-4f57-96df-4aa596d074d9) |
 | igus Bearings | Engineering Intern- Fall 2026 | Fall 2026 | Rumford, RI | — | 72d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782af7d1-fb4e-48d6-ad4e-f58cfbec1133&jobId=9201848231296_1&lang=en_US) |
 | Southwire | Engineering Intern | — | Carrollton, GA | — | 72d | [apply](https://careers.southwire.com/job/Carrollton-Engineering-Intern-GA-30116/1430306500/) |
 | Healy Tibbitts Builders | Westlake Field Engineer Intern Kiewit Water Facilities South Summer 2027 TX | Summer 2027 | Westlake, TX | — | 72d | [apply](https://kiewitcareers.kiewit.com/job/Westlake-Field-Engineer-Intern-Kiewit-Water-Facilities-South-Summer-2027-TX/1412876900/) |
@@ -364,7 +366,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Enercon Services | Intern- Pipe Stress Engineer - Nuclear Design Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4509/login) |
 | Enercon Services | Intern- Mechanical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4234/login) |
 | Enercon Services | Intern- Electrical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4233/login) |
-| Kanadevia Inova | Engineering Data Analyst-Energy Industry (Intern) | — | Remote | — | 72d | [apply](https://jobs.smartrecruiters.com/KanadeviaInova/744000150310513) |
+| Kanadevia Inova | Engineering Data Analyst-Energy Industry (Intern) | — | Remote | — | 73d | [apply](https://jobs.smartrecruiters.com/KanadeviaInova/744000150310513) |
 | Hyundai Motor Group Metaplant America | Montgomery 2027 Summer Internship %28Non Engineering%29 AL 36101 | Summer 2027 | Montgomery, AL | — | 73d | [apply](https://careers-americas.hyundai.com/hmma/job/Montgomery-2027-Summer-Internship-%28Non-Engineering%29-AL-36101/1425016100/) |
 | AtriCure | Engineering Intern | — | Pleasanton, CA | — | 73d | [apply](https://job-boards.greenhouse.io/atricure/jobs/4339615009) |
 | AtriCure | Engineering Co-op Spring 2027 | Spring 2027 | Mason, OH +1 | — | 73d | [apply](https://job-boards.greenhouse.io/atricure/jobs/4397630009) |
@@ -377,7 +379,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Terex Services | Design Engineer Intern | — | Watertown, SD | — | 73d | [apply](https://terex.wd1.myworkdayjobs.com/terexcareers/job/US-SD-Watertown/Design-Engineer-Intern_REQ-14324) |
 | Alstom | Engineering Intern (Spring 2027) | Spring 2027 | West Mifflin, PA | — | 74d | [apply](https://jobsearch.alstom.com/job/West-Mifflin-Engineering-Intern-%28Spring-2027%29-PA/1437727033/) |
 | Decagon | Engineering Intern (Summer 2027) | Summer 2027 | San Francisco, CA | — | 74d | [apply](https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b) |
-| Davies Molding | Construction Design Engineer Internship Concrete Construction Denver CO | — | Denver, CO | — | 74d | [apply](https://careers.heicocompanies.com/us/en/job/CONST013473/Construction-Design-Engineer-Internship-Concrete-Construction-Denver-CO) |
+| Davis Safety Systems | Construction Design Engineer Internship Concrete Construction Denver CO | — | Denver, CO | — | 74d | [apply](https://careers.heicocompanies.com/us/en/job/CONST013473/Construction-Design-Engineer-Internship-Concrete-Construction-Denver-CO) |
 | Amentum | Engineering Technician Intern | — | Tullahoma, TN | — | 74d | [apply](https://veterans.amentumcareers.com/jobs/engineering-technician-intern/C94769BB2BB44B15A48122D8E459BC91) |
 | Rocket Lab | Propulsion Analyst Intern Summer 2027 | Summer 2027 | Long Beach, CA | — | 74d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
 | Rocket Lab | Propulsion Analyst Intern Spring 2027 | Spring 2027 | Long Beach, CA | — | 74d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986824003) |
@@ -393,7 +395,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | ICM | Intern - Field Engineer | — | Colwich, KS | — | 75d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201128262790_1&lang=en_US) |
 | Resonetics | Lightspeed Engineering Co-op | — | Dayton, OH | — | 75d | [apply](https://careers-resonetics.icims.com/jobs/5454/lightspeed-engineering-co-op/job?in_iframe=1) |
 | Pursuit Aerospace | Intern, Engineering | — | Stuart, FL | — | 75d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3f003dc7-1976-44db-b5e0-0c1851def895&jobId=9201039610159_1&lang=en_US) |
-| Flat Iron Construction | Engineering Intern | — | Concord, CA | — | 75d | [apply](https://careers-fdcorp.icims.com/jobs/9339/engineering-intern/job?in_iframe=1) |
+| Flatiron Construction | Engineering Intern | — | Concord, CA | — | 75d | [apply](https://careers-fdcorp.icims.com/jobs/9339/engineering-intern/job?in_iframe=1) |
 | Syar Industries | Engineering Intern | — | Birmingham, AL | — | 75d | [apply](https://careers.vulcanmaterials.com/hcmUI/CandidateExperience/en/sites/careers/job/1077) |
 | Moog | Intern, Engineering | — | Buffalo, NY | — | 75d | [apply](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Engineering_R-26-19391) |
 | Garmin | CMF Engineering Intern | — | Olathe, KS | — | 75d | [apply](https://careers-garmin.icims.com/jobs/20124/login) |
@@ -401,11 +403,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Dominion Energy | Herndon Intern ET Field Engineer (lincoln Park) VA | — | HERNDON, VA | — | 75d | [apply](https://careers.dominionenergy.com/job/HERNDON-Intern-ET-Field-Engineer-%28Lincoln-Park%29-VA-20171/1426095100/) |
 | Tank Connection | Engineering Intern | — | Parsons, KS | — | 75d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=22f66d67-61ff-46d3-b0f6-919a747c65f3&jobId=9201853458082_1&lang=en_US) |
 | RAYTHEON | Structures Engineer Intern Summer 2027 Onsite | Summer 2027 | middletown, CT | — | 75d | [apply](https://careers.rtx.com/global/en/job/01885172/Structures-Engineer-Intern-Summer-2027-Onsite) |
-| Solstice Advanced Materials | Intern, Engineering | — | Geismar, LA | — | 75d | [apply](https://ibzdjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SolsticeAdvanced/job/107888) |
+| Solstice Advanced Materials | Intern, Engineering | — | Geismar, LA | — | 76d | [apply](https://ibzdjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SolsticeAdvanced/job/107888) |
 | Beyond New Horizons | Summer 2027 Engineering &amp; Technical Internships | Summer 2027 | Arnold AFB, TN | — | 76d | [apply](https://careers-bnh.icims.com/jobs/24995/summer-2027-engineering-%26-technical-internships/job?in_iframe=1) |
 | Healy Tibbitts Builders | Omaha Field Engineer Intern Heavy Civil Kiewit Foundations Summer 2027 NE 68046 | Summer 2027 | Omaha, NE | — | 76d | [apply](https://kiewitcareers.kiewit.com/job/Omaha-Field-Engineer-Intern-Heavy-Civil-Kiewit-Foundations-Summer-2027-NE-68046/1429341300/) |
 | Matrix PDM Engineering | Engineering Intern | — | Tulsa, OK | — | 76d | [apply](https://recruiting2.ultipro.com/MAT1001MATRX/JobBoard/e2066553-1aa4-4be3-8ce9-1c277556c696/OpportunityDetail?opportunityId=75863233-a87b-450d-9bc0-cacdddceebf7) |
-| Raxium | Silicon Engineering Intern, PhD, Summer 2027 | Summer 2027 | Sunnyvale, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/136529930677560006) |
+| Google | Silicon Engineering Intern, PhD, Summer 2027 | Summer 2027 | Sunnyvale, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/136529930677560006) |
 | Monroe Local | Engineering Intern - TWB Monroe | — | Monroe, MI | — | 76d | [apply](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/43188) |
 | Worthington Steel | Engineering Intern - TWB Monroe | — | Monroe, MI | — | 76d | [apply](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WorthingtonSteelCareers/job/43188) |
 | Pepsi Northwest Beverages | 2027 Summer Intern - Plano HQ Engineering - Undergrad | Summer 2027 | Plano, TX | — | 77d | [apply](https://uscampus-pepsico.icims.com/jobs/473082/login) |
@@ -419,7 +421,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Scaled Composites | Summer 2027 Engineering Intern | Summer 2027 | Mojave, CA | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d39389b-a511-4a22-95a1-3d47c44a08f2&jobId=9201203736219_1&lang=en_US) |
 | Rockford Heath | Field Engineer Intern - Rockford Corporation | — | Heath, TX | — | 77d | [apply](https://recruiting2.ultipro.com/PRI1028PSC/JobBoard/a908860d-c2d3-4d3f-9a9d-a1f47c3246dd/OpportunityDetail?opportunityId=211ff077-ecbc-4488-90dc-10de060ef38a) |
 | Center Plant | Engineering Intern | — | Center, ND | — | 77d | [apply](https://recruiting2.ultipro.com/MIN1012MINN/JobBoard/5e8ec8dc-3487-4ee1-a162-bc6cfe3b0d11/OpportunityDetail?opportunityId=74449be7-640c-4337-8b44-c8976b3f133b) |
-| Flat Iron Construction | Field Engineer Intern-Sacramento Projects | — | Sacramento, CA | — | 77d | [apply](https://careers-fdcorp.icims.com/jobs/9192/field-engineer-intern-sacramento-projects/job?in_iframe=1) |
+| Flatiron Construction | Field Engineer Intern-Sacramento Projects | — | Sacramento, CA | — | 77d | [apply](https://careers-fdcorp.icims.com/jobs/9192/field-engineer-intern-sacramento-projects/job?in_iframe=1) |
 | Dragados USA | Field Engineer Intern - High Speed Rail | — | Selma, CA | — | 77d | [apply](https://careers-fdcorp.icims.com/jobs/9248/field-engineer-intern---high-speed-rail/job?in_iframe=1) |
 | ABSG Consulting | Engineering Intern (Summer 2027) | Summer 2027 | Houston, TX | — | 77d | [apply](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4767) |
 | eti Conformity Services | Engineering Intern (Summer 2027) | Summer 2027 | Delaware, OH | — | 77d | [apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279132) |
@@ -446,12 +448,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Freudenberg Sealing Technologies | Engineering Co-Op | — | Plymouth, MI | — | 77d | [apply](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Plymouth-MI/Engineering-Co-Op_R_00107019) |
 | Union Pacific Railroad | Omaha Summer Intern Engineering NE 68000 | Summer | Omaha, NE | — | 77d | [apply](https://up.jobs/job/Omaha-Summer-Intern-Engineering-NE-68000/1429322100/) |
 | H3X Technologies | Electromagnetics Engineering Intern (Spring) | Spring | Louisville, CO | — | 77d | [apply](https://jobs.ashbyhq.com/h3x-technologies/930b8250-4c6d-4df0-a326-892fd594759a) |
-| Ditch Witch | Engineering Intern Exmark | — | Beatrice, NE | — | 77d | [apply](https://jobs.thetorocompany.com/job/beatrice/engineering-intern-exmark/40062/100453827776) |
-| Gemma Power Systems | Mechanical Field Engineer Intern | — | Austin, TX | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ca99f9a-3fd7-4b09-855b-aa57a535e31d&jobId=9203157286570_1&lang=en_US) |
-| Gemma Power Systems | Civil Field Engineer Intern | — | Austin, TX | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ca99f9a-3fd7-4b09-855b-aa57a535e31d&jobId=9203157280568_1&lang=en_US) |
-| New York | Summer 2027 Engineering Internship | Summer 2027 | Little Falls, NY | — | 77d | [apply](https://recruiting.ultipro.com/TWI1003TRPCL/JobBoard/549d8e05-4389-4190-918a-67a08cb620d8/OpportunityDetail?opportunityId=c61dfc7c-d9ad-4e45-b5a3-f2f920235da0) |
-| Nidec Mobility America | Nidec Aerospace Internship & Graduate Opportunities | — | Atlanta, GA | — | 77d | [apply](https://nidec.wd1.myworkdayjobs.com/Nidec/job/Atlanta-GA/Nidec-Aerospace-Internship-Opportunities_R0010414) |
-| Lewis Energy Group | Engineering Intern | — | Encinal, TX | — | 77d | [apply](https://uscareers-lewisenergy.icims.com/jobs/12258/engineering-intern/job?in_iframe=1) |
+| Ditch Witch | Engineering Intern Exmark | — | Beatrice, NE | — | 78d | [apply](https://jobs.thetorocompany.com/job/beatrice/engineering-intern-exmark/40062/100453827776) |
+| Gemma Power Systems | Mechanical Field Engineer Intern | — | Austin, TX | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ca99f9a-3fd7-4b09-855b-aa57a535e31d&jobId=9203157286570_1&lang=en_US) |
+| Gemma Power Systems | Civil Field Engineer Intern | — | Austin, TX | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ca99f9a-3fd7-4b09-855b-aa57a535e31d&jobId=9203157280568_1&lang=en_US) |
+| New York | Summer 2027 Engineering Internship | Summer 2027 | Little Falls, NY | — | 78d | [apply](https://recruiting.ultipro.com/TWI1003TRPCL/JobBoard/549d8e05-4389-4190-918a-67a08cb620d8/OpportunityDetail?opportunityId=c61dfc7c-d9ad-4e45-b5a3-f2f920235da0) |
+| Nidec Mobility America | Nidec Aerospace Internship & Graduate Opportunities | — | Atlanta, GA | — | 78d | [apply](https://nidec.wd1.myworkdayjobs.com/Nidec/job/Atlanta-GA/Nidec-Aerospace-Internship-Opportunities_R0010414) |
+| Lewis Energy Group | Engineering Intern | — | Encinal, TX | — | 78d | [apply](https://uscareers-lewisenergy.icims.com/jobs/12258/engineering-intern/job?in_iframe=1) |
 | Duke Energy | Engineering Co-op Spring 2027 | Spring 2027 | Charlotte, NC | — | 79d | [apply](https://dukeenergy.wd1.myworkdayjobs.com/search/job/Charlotte-NC/Engineering-Co-op-Spring-2027_R41227) |
 | MITRE | Internships In Systems Mechanical Aerospace Engineering Or Physics | — | McLean, VA | — | 78d | [apply](https://careers.mitre.org/us/en/job/R117310/Internships-in-Systems-Mechanical-Aerospace-Engineering-or-Physics) |
 | Accurate Screw Machine | Engineering Intern | — | Fairfield, NJ | — | 78d | [apply](https://recruiting.ultipro.com/MWI1001MWIN/JobBoard/31c673ef-dbf2-4ef4-a89d-c6fdcb21e3d8/OpportunityDetail?opportunityId=3fc9d4e1-937c-4d7d-b81c-925330c2df27) |
@@ -514,7 +516,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Robert Bosch Semiconductor | Engineering Intern | — | Plymouth, MI | — | 79d | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000148591127) |
 | Greenheck Group | Engineering Co-op Opportuntities (WI) | — | Schofield, WI | — | 79d | [apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Engineering-Co-op-Opportuntities--WI-_JR104346) |
 | Greenheck Group | Engineering Co-op Opportunities (OK) | — | Tulsa, OK | — | 79d | [apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Tulsa-OK/Engineering-Co-op-Opportunities--OK-_JR104348) |
-| Greenheck Group | Engineering Co-op Opportunities (NC) | — | Shelby, NC | — | 79d | [apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Shelby-NC/Engineering-Co-op-Opportunities--NC-_JR104349) |
 | Greenheck Group | Engineering Co-op Opportunities (MN) | — | Minneapolis, MN | — | 79d | [apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Minneapolis-MN/Engineering-Co-op-Opportunities--MN-_JR104350) |
 | Bosch Group | Design Engineer Intern | — | Vernon Hills, IL | — | 79d | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000148252267) |
 | Wabtec | Summer 2027 Engineering Internship | Summer 2027 | Erie, PA | — | 79d | [apply](https://jobs.smartrecruiters.com/Wabtec/3743990014652807) |
@@ -526,9 +527,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Hermeus | Propulsion Engineering Intern - Spring/Fall 2027 | Spring 2027 | Los Angeles, CA | — | 79d | [apply](https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86) |
 | Rocket Lab | Propulsion Design Intern Summer 2027 | Summer 2027 | Long Beach, CA | — | 79d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986816003) |
 | Rocket Lab | Propulsion Design Intern Spring 2027 | Spring 2027 | Long Beach, CA | — | 79d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987110003) |
+| Red Dragon Run | Naval Architect Intern (Summer 2027) | Summer 2027 | Austin, TX | — | 79d | [apply](https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411) |
 | CEI | MEP Engineering Internships - Summer 2027 | Summer 2027 | Albany, NY | — | 79d | [apply](https://jobs-challp.icims.com/jobs/7798/mep-engineering-internships---summer-2027/job?in_iframe=1) |
 | General Mills | Internship - Manufacturing & Engineering Associate | — | Belvidere, IL | — | 79d | [apply](https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Belvidere-IL/Internship---Manufacturing---Engineering-Associate_10128707) |
 | Shimmick | Field Engineer Intern- Summer 2027 | Summer 2027 | CA | — | 79d | [apply](https://careers-shimmick.icims.com/jobs/3091/field-engineer-intern--summer-2027/job?in_iframe=1) |
+| Shimmick | Field Engineer Intern | — | CA | — | 79d | [apply](https://careers-shimmick.icims.com/jobs/2890/field-engineer-intern/job?in_iframe=1) |
 | Enviva | Engineering and Operations Internship | — | Cottondale, FL | — | 79d | [apply](https://job-boards.greenhouse.io/enviva/jobs/7871647003) |
 | Bascom Hunter | Engineering Technician/ Assembly Intern - (St. Louis, MO) | — | O&apos;Fallon, MO | — | 79d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2cc1abe5-fdf4-41ed-b82d-9b34c651ef79&jobId=9201467559219_1&lang=en_US) |
 | Bascom Hunter | Engineering Technician/ Assembly Intern - (Phoenix, AZ) | — | Glendale, AZ | — | 79d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2cc1abe5-fdf4-41ed-b82d-9b34c651ef79&jobId=9201467711206_1&lang=en_US) |
@@ -542,7 +545,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Shaw Industries | Engineering Internship/Co-op Summer 2027 | Summer 2027 | Dalton, GA | — | 79d | [apply](https://shawinc.wd1.myworkdayjobs.com/External/job/Shaw-Plant-7C-2208-S-Hamilton-Street-Dalton-GA-30721-USA/Engineering-Internship-Co-op-Summer-2027_R-156325) |
 | Shaw Industries | Engineering Internship/Co-op Spring 2027 | Spring 2027 | Dalton, GA | — | 79d | [apply](https://shawinc.wd1.myworkdayjobs.com/External/job/Shaw-Plant-7C-2208-S-Hamilton-Street-Dalton-GA-30721-USA/Engineering-Internship-Co-op-Spring-2027_R-156324) |
 | Niagara Bottling | Engineering & Technical Intern | — | Corp-Main - Diamond Bar, CA | — | 79d | [apply](https://niagarawater.wd5.myworkdayjobs.com/Niagara/job/Corp-Main---Diamond-Bar-CA/Engineering---Technical-Intern_R56356-1) |
-| E2 Consulting Engineers | Substation Design Engineer Intern | — | Pasadena, CA | — | 79d | [apply](https://careers-e2.icims.com/jobs/6300/substation-design-engineer-intern/job?in_iframe=1) |
+| E2 Consulting Engineers | Substation Design Engineer Intern | — | Pasadena, CA | — | 80d | [apply](https://careers-e2.icims.com/jobs/6300/substation-design-engineer-intern/job?in_iframe=1) |
 | GE Aerospace | Unison Engineering Intern Spring | Spring | Jacksonville, FL | — | 80d | [apply](https://careers.geaerospace.com/de/de/job/R5037093/Unison-Engineering-Intern-Spring-2027) |
 | GE Aerospace | Unison Engineering Intern Fall | Fall | Jacksonville, FL | — | 80d | [apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5037092EXTERNALENGLOBAL/Unison-Engineering-Intern-Fall-2027) |
 | Barnhart Crane & Rigging | Field Engineer Co-Op | — | Oak Ridge, TN | — | 80d | [apply](https://barnhart-crane-rigging.breezy.hr/p/0bb7b20daa11-field-engineer-co-op) |

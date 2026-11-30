@@ -1,14 +1,17 @@
 # 📊 Data & Analytics
 
-**492 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**482 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (26 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (15 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
+| NetApp | Morrisville Intern Data Analyst NC 27560 | — | Morrisville, NC | — | today | [apply](https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/) |
+| NetApp | Morrisville Intern Business Analyst NC 27560 | — | Morrisville, NC | — | today | [apply](https://jobs.netapp.com/job/Morrisville-Intern-Business-Analyst-NC-27560/1450621100/) |
 | Evinova | Summer 2027 Quantitative Intern Phd | Summer 2027 | Boston, MA | — | today | [apply](https://careers.astrazeneca.com/job/boston/summer-2027-quantitative-intern-phd/43991/103224735536) |
+| Noblis | Summer 2027 - Data Science and Innovation Intern | Summer 2027 | Reston, VA | — | today | [apply](https://jobs-noblis.icims.com/jobs/28097/login) |
 | United Concordia Dental | Summer 2027 Enterprise Data Warehouse Systems Engen Undergraduate Intern | Summer 2027 | Pittsburgh, PA | — | today | [apply](https://careers.highmarkhealth.org/summer-2027-enterprise-data-warehouse-systems-engen-undergraduate-intern/job/J289826) |
 | United Concordia Dental | Summer 2027 Enterprise Data Governance Engen Undergraduate Internship | Summer 2027 | Pittsburgh, PA | — | today | [apply](https://careers.highmarkhealth.org/summer-2027-enterprise-data-governance-engen-undergraduate-internship/job/J289807) |
 | United Concordia Dental | Summer 2027 Digital Operations Business Analyst Engen Undergraduate Intern | Summer 2027 | Pittsburgh, PA | — | today | [apply](https://careers.highmarkhealth.org/summer-2027-digital-operations-business-analyst-engen-undergraduate-intern/job/J289843) |
@@ -48,11 +51,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Itron | Intern - Data Analytics and Automation, Finance | — | Liberty Lake, WA | — | today | [apply](https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Analytics-and-Automation--Finance_JR103020-1) |
 | L3Harris Technologies | Huntsville Intern%2C Data Architect AL 35806 | — | Huntsville, AL | — | today | [apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Data-Architect-AL-35806/1448613300/) |
 | Advance Auto Parts | Data Science Intern | — | Raleigh, NC | — | today | [apply](https://jobs.advanceautoparts.com/us/en/job/R-0620261/Data-Science-Intern) |
-| VetJobs | Summer 2027 Intern - Quality Data Analytics | Summer 2027 | Frisco, TX | — | today | [apply](https://jobs.vetjobs.org/jobs/summer-2027-intern-quality-data-analytics/1854FB85A3604FC7867BF058F1732E12) |
 | Ondavi | Intern, Data Science | — | Rochester, NY | — | today | [apply](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) |
 | Allianz Life | Data Science Intern | — | Richmond, VA | — | today | [apply](https://careers.allianz.com/fr/fr/job/109958/Data-Science-Intern) |
 | Allianz Life | Business Analyst Intern | — | Richmond, VA | — | today | [apply](https://careers.allianz.com/fr/fr/job/110686/Business-Analyst-Intern) |
-| VetJobs | 2027 Configuration Management Data Analyst Intern - Falls Church VA | 2027 | Falls Church, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/2027-configuration-management-data-analyst-intern-falls-church-va/6CAAD9246B194A899BE18B9E1ECA0821) |
 | SharkNinja | Summer 2027: Data Science Intern (May to August) | Summer 2027 | Needham, MA | — | today | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) |
 | QuEra Computing | Internship – Data Management | — | Boston, MA | — | today | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | ZOOX | Data Scientist Intern [Summer 2027] | Summer 2027 | Foster City, CA | — | today | [apply](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
@@ -65,7 +66,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Takeda | 2027 Summer Internship Program Applied Ai For Formulation Data Science Intern | Summer 2027 | Lexington, MA | $22.00/hr–$34.10/hr | today | [apply](https://jobs.takeda.com/job/lexington/2027-summer-internship-program-applied-ai-for-formulation-data-science-intern/1113/103549269072) |
 | Piedmont Airlines | Safety Data Analytics Intern | — | Charlotte, NC | — | today | [apply](https://aaregional.wd503.myworkdayjobs.com/Search/job/Charlotte-NC/Safety-Data-Analytics-Intern_R1014590) |
 | Sheetz | Business Intelligence Analytics Intern | — | PITTSBURGH, PA | — | today | [apply](https://corporatecareers-sheetz.icims.com/jobs/86015/login) |
-| VetJobs | 2027 Summer Law Intern - Data Privacy | Summer 2027 | Sleepy Hollow, NY | — | today | [apply](https://jobs.vetjobs.org/jobs/2027-summer-law-intern-data-privacy/85EEACEC67C6430888E2FA7969B81698) |
 | FedEx Office | Summer Intern 2027 Engineering Automation Data Analytics | Summer | Miami, FL | — | today | [apply](https://careers.fedex.com/summer-intern-2027-engineering-automation-data-analytics/job/P25-394663-2) |
 | LOCKHEED MARTIN | Cloud Infrastructure Intern - Summer 2027 | Summer 2027 | King of Prussia, PA | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477758730) |
 | Corporate Center | Business Analyst Intern-Summer 2027 | Summer 2027 | Madison, WI | — | today | [apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=bf5f1510-3c9e-42a9-b942-974bde64f213) |
@@ -74,18 +74,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | VIZIO | Summer 2027 Intern: Intern: Sr Data Science | Summer 2027 | Bentonville, AR | $26.00/hr–$51.00/hr | today | [apply](https://careers.walmart.com/us/en/jobs/R-2630032) |
 | AstraZeneca | Network Planning And Data Analytics Intern | — | Tarzana, CA | — | today | [apply](https://careers.astrazeneca.com/job/los-angeles/network-planning-and-data-analytics-intern/7684/103089145472) |
 | WGI | Intern - Business Development &amp; Market Intelligence | — | San Antonio, TX | — | today | [apply](https://careers-wginc.icims.com/jobs/3840/intern---business-development-%26-market-intelligence/job?in_iframe=1) |
-| VetJobs | Data Scientist / Data Analyst Intern | — | Remote | — | today | [apply](https://jobs.vetjobs.org/jobs/data-scientist-data-analyst-intern/40696B90210E49DC9DFA4D4500DA1892) |
-| VetJobs | Data Analyst Intern | — | Moorestown, NJ +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/data-analyst-intern/9DEB9AEBE88A4A719E9D269AAC040F04) |
-| VetJobs | Data Scientist Intern - Water (Summer 2027) | Summer 2027 | San Diego, CA +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/data-scientist-intern-water-summer-2027/C8477D8064334F10B139893A016C4970) |
 | DISH TV | Data Science & Analytics Intern | — | Englewood, CO | — | today | [apply](https://jobs.dish.com/jobs/112045?lang=en-us) |
 | The Association of Professional Football Analysis | Data Analytics Intern | — | Los Angeles, CA | — | today | [apply](https://jobsinfootball.com/job/135451/data-analytics-intern/) |
 | Gulf Coast Bank and Trust | Intern - Business Analyst | — | Covington, LA | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4651575/442dab1b-267a-4074-8180-1101b085ab5d) |
 | Verisk | Data Science/AI Intern \| 2027 Summer Internship Program | Summer 2027 | Lehi, UT | — | today | [apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5184) |
 | University of Miami | Data Science AI Intern | — | Miami, FL | — | today | [apply](https://careers.miami.edu/us/en/job/R100102144/Data-Science-AI-Intern) |
 | Intercontinental Exchange | Summer Internship Program 2027 - Data Science Intern | Summer | New York, NY | — | today | [apply](https://careers-ice.icims.com/jobs/14113/summer-internship-program-2027---data-science-intern/job?in_iframe=1) |
-| VetJobs | Summer 2027 Analytic Enablement Graduate Intern | Summer 2027 | Jackson, MS +8 | — | today | [apply](https://jobs.vetjobs.org/jobs/summer-2027-analytic-enablement-graduate-intern/857C789A9A5A4837B644748C3AE92C1E) |
 | PODS | Intern Operations Data Science | — | Clearwater, FL | — | today | [apply](https://careers.pods.com/us/en/job/INTER007147/Intern-Operations-Data-Science) |
-| VetJobs | Manufacturing Engineering Data Analytics Intern Spring 2027 | Spring 2027 | Columbus, MS | — | today | [apply](https://jobs.vetjobs.org/jobs/manufacturing-engineering-data-analytics-intern-spring-2027/6EC8FE0E7C31439E902B2F4FE4A0E1BD) |
 | Syngenta | Data Science Intern | — | Greensboro, NC | — | today | [apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000162383708) |
 | Genentech | 2027 Summer Intern Product Development Data Sciences | Summer 2027 | Boston, MA | — | today | [apply](https://careers.gene.com/us/en/job/202611-128802/2027-Summer-Intern-Product-Development-Data-Sciences) |
 | Genentech | 2027 Summer Intern Biostatistics And Analytical Data Sciences | Summer 2027 | South San Francisco, CA | — | today | [apply](https://careers.gene.com/us/en/job/202611-128787/2027-Summer-Intern-Biostatistics-and-Analytical-Data-Sciences) |
@@ -166,8 +161,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Micron | Intern - HBM Data Scientist | — | Richardson, TX | — | 33d | [apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---HBM-Data-Scientist_JR115127) |
 | FedEx Office | Intern Finance Data Science | — | Plano, TX | — | 33d | [apply](https://careers.fedex.com/intern-finance-data-science/job/P25-391072-1) |
 | Motion | Microsoft Sql Server Dba Intern | — | BIRMINGHAM, AL | — | 33d | [apply](https://jobs.genpt.com/job/birmingham/microsoft-sql-server-dba-intern/505/102477333952) |
-| First Federal Bank of Kansas City | 2027 Summer Internship Program - OAS Business Analyst | Summer 2027 | Atlanta, GA | — | 33d | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---OAS-Busines-Analyst_R-0000033888) |
-| Genuine Parts | Microsoft SQL Server DBA Intern | — | Birmingham, AL | — | 33d | [apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Microsoft-SQL-Server-DBA-Intern_R26_0000035870) |
+| First Federal Bank of Kansas City | 2027 Summer Internship Program - OAS Business Analyst | Summer 2027 | Atlanta, GA | — | 34d | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---OAS-Busines-Analyst_R-0000033888) |
+| Genuine Parts | Microsoft SQL Server DBA Intern | — | Birmingham, AL | — | 34d | [apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Microsoft-SQL-Server-DBA-Intern_R26_0000035870) |
 | Citizens School of Nursing | Summer 2027 Predictive Modeling & Data Science Graduate Intern | Summer 2027 | Working at Home Pennsylvania, PA | — | 34d | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Predictive-Modeling---Data-Science-Graduate-Intern_J288333) |
 | Citizens School of Nursing | Summer 2027 Applied Gen AI/Data Scientist Graduate Intern | Summer 2027 | Working at Home Pennsylvania, PA | — | 34d | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Applied-Gen-AI-Data-Scientist-Graduate-Intern_J288007) |
 | Mayo Clinic | Intern Graduate Data Analytics Temporary | — | Rochester, MN | — | 34d | [apply](https://jobs.mayoclinic.org/job/rochester/intern-graduate-data-analytics-temporary/33647/102468408832) |
@@ -182,8 +177,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | National Life | Data Science Intern – Summer 2027 | Summer 2027 | Addison, TX | — | 35d | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4449670009) |
 | WSFS Bank | 2027 Summer Internship - Business Systems Analyst | Summer 2027 | Wilmington, DE | — | 35d | [apply](https://wsfsbank.wd1.myworkdayjobs.com/wsfscareers/job/Wilmington-DE/XMLNAME-2027-Summer-Internship---Business-Systems-Analyst_R-104162-2) |
 | InfiniteQuant | Quantitative Researcher - Internship - Summer 2027 | Summer 2027 | New York, NY | — | 36d | [apply](https://jobs.smartrecruiters.com/InfiniteQuant/744000157170821) |
-| The Manitowoc | Summer 2027 Intern - Data Analyst - Aftermarket | Summer 2027 | Shady Grove, PA | — | 36d | [apply](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3371) |
-| Citizens Energy Group | Meter Services Data Analytics Intern | — | Indianapolis, IN | — | 36d | [apply](https://careers-citizensenergygroup.icims.com/jobs/3458/meter-services-data-analytics-intern/job?in_iframe=1) |
+| The Manitowoc | Summer 2027 Intern - Data Analyst - Aftermarket | Summer 2027 | Shady Grove, PA | — | 37d | [apply](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3371) |
+| Citizens Energy Group | Meter Services Data Analytics Intern | — | Indianapolis, IN | — | 37d | [apply](https://careers-citizensenergygroup.icims.com/jobs/3458/meter-services-data-analytics-intern/job?in_iframe=1) |
 | Whataburger | Data Scientist Intern | — | San Antonio, TX | — | 37d | [apply](https://careers.whataburger.com/us/en/job/JR10014201/Data-Scientist-Intern) |
 | New York Stock Exchange | Summer Internship Program 2027 - Title Data Analyst Intern | Summer | Jacksonville, FL | — | 37d | [apply](https://careers-ice.icims.com/jobs/14089/login) |
 | New York Stock Exchange | Summer Internship Program 2027 - Network & Cloud Infrastructure Intern | Summer | Atlanta, GA | — | 37d | [apply](https://careers-ice.icims.com/jobs/14068/login) |
@@ -194,8 +189,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Oracle | GDI Business Analyst Intern - OVIP | — | Austin, TX | — | 37d | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/334390) |
 | Auto-Owners Insurance | Business Intelligence Developer Internship - Summer 2027 | Summer 2027 | Lansing, MI | — | 37d | [apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14772) |
 | Delta Dental of Iowa | Operations Business Analyst Intern - Summer 2027 (Potential Insure Your Future) | Summer 2027 | Johnston, IA | — | 37d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4498059/aac2a503-7f38-4705-a190-4c9cc43a0794) |
-| Veterinary United | Data Analyst Internship (UNPAID) | — | Clinton Township, MI | — | 37d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&jobId=9201107416724_1&lang=en_US) |
-| Veterinary United | Data Analyst Intern - Academic Credit Opportunity | — | Clinton Township, MI | — | 37d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&jobId=9201106021981_1&lang=en_US) |
+| Veterinary United | Data Analyst Internship (UNPAID) | — | Clinton Township, MI | — | 38d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&jobId=9201107416724_1&lang=en_US) |
+| Veterinary United | Data Analyst Intern - Academic Credit Opportunity | — | Clinton Township, MI | — | 38d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&jobId=9201106021981_1&lang=en_US) |
 | Pattern | Data Science Internship | — | Lehi, UT | — | 38d | [apply](https://jobs.lever.co/pattern/ad978732-7171-473d-9400-0a6fc9e23cf7) |
 | Genentech | 2027 Spring Intern Data Science Machine Learning | Spring 2027 | South San Francisco, CA | — | 38d | [apply](https://careers.gene.com/us/en/job/202609-124657/2027-Spring-Intern-Data-Science-Machine-Learning) |
 | Spectrum Electrical Services | 2027 Summer Intern Business Systems Analyst Customer Operations | Summer 2027 | Stamford, CT | — | 38d | [apply](https://jobs.spectrum.com/job/town-of-stamford/2027-summer-intern-business-systems-analyst-customer-operations/4673/102308229056) |
@@ -226,8 +221,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Citizens School of Nursing | Summer 2027 Data Science R&D Graduate Intern | Summer 2027 | Working at Home Pennsylvania, PA | — | 41d | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Data-Science-R-D-Graduate-Intern_J287175) |
 | PacLease - PACCAR Leasing | Kirkland Summer 2027 Dealer Development Marketing Data Analytics Intern WA | Summer 2027 | Kirkland, WA | — | 41d | [apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Dealer-Development-Marketing-Data-Analytics-Intern-WA-98033/1449209833/) |
 | Grande Cheese | Data Analytics Science Intern | — | Fond du Lac, WI | — | 41d | [apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=f391f7f1-578e-4c9a-bbae-60a30c049444) |
-| caa | CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO) | Summer 2027 | Denver, CO | — | 41d | [apply](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) |
+| CAA ICON | CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO) | Summer 2027 | Denver, CO | — | 41d | [apply](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) |
 | Legend Biotech | Data Intern | — | Bridgewater, NJ | — | 41d | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4745118005) |
+| Noblis | Summer 2027 - Data Innovations Intern | Summer 2027 | Reston, VA | — | 41d | [apply](https://jobs-noblis.icims.com/jobs/28005/login) |
 | Genmab | External Data Management Intern | — | Princeton, NJ | — | 41d | [apply](https://careers.genmab.com/global/en/job/R18164/External-Data-Management-Intern) |
 | Genmab | Clinical Statistical Programming Intern | — | Princeton, NJ | — | 41d | [apply](https://careers.genmab.com/global/en/job/R18173/Clinical-Statistical-Programming-Intern) |
 | Genmab | Clinical Development Data Science Intern | — | Princeton, NJ | — | 41d | [apply](https://careers.genmab.com/global/en/job/R18165/Clinical-Development-Data-Science-Intern) |
@@ -242,7 +238,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Oldcastle APG | Tell City Intern Data Analytics IN | — | Tell City, IN | — | 44d | [apply](https://jobs.crh.com/job/Tell-City-Intern-Data-Analytics-IN-47586/1448634633/) |
 | Aldevron | CCM Data Governance Intern Summer | Summer | Logan, UT | — | 44d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1318977EXTERNALENGLOBAL/CCM-Data-Governance-Intern-Summer-2027) |
 | CarMax | Business Analyst Intern - Atlanta, GA | — | Kennesaw, GA | — | 44d | [apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/Business-Analyst-Intern---Atlanta--GA_JR-188143/apply) |
-| LMCU | Business Intelligence Intern | — | Grand Rapids, MI | — | 44d | [apply](https://lmcu.wd5.myworkdayjobs.com/lmcucareersite/job/Grand-Rapids-MI/Business-Intelligence-Intern_REQ-2026-6972) |
+| LMCU | Business Intelligence Intern | — | Grand Rapids, MI | — | 45d | [apply](https://lmcu.wd5.myworkdayjobs.com/lmcucareersite/job/Grand-Rapids-MI/Business-Intelligence-Intern_REQ-2026-6972) |
 | Angel City Football Club | Data Analytics Intern | — | Los Angeles, CA | — | 45d | [apply](https://job-boards.greenhouse.io/wfclainc/jobs/6226220004) |
 | Eli Lilly | Intern - CI&A Data Analyst | — | Lilly Bengaluru, IN | — | 45d | [apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/IN-Lilly-Bengaluru/Intern---CI-A-Data-Analyst_R-113282) |
 | Metro by T Mobile Authorized Retailer | Summer 2027 Data Analyst Internship | Summer 2027 | Bellevue, WA | — | 45d | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Data-Analyst-Internship_REQ383588/apply) |
@@ -273,8 +269,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Charles River Associates | (2028 Bachelor's/Master's graduates) Data Analytics Consulting Analyst/Associate Intern (Summer 2027) | 2028 | New York, NY | — | 52d | [apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8263475) |
 | Farmers Mutual Hail Insurance | Data Architect Intern | — | West Des Moines, IA | — | 52d | [apply](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4422262009) |
 | TWG Global | AI Data Science Intern (UK) | — | Remote | — | 52d | [apply](https://apply.workable.com/twgai/j/1206BF981C/) |
-| Meta | Data Scientist Intern, Product Analytics (Summer 2027) | Summer 2027 | Menlo Park, CA | — | 52d | [apply](https://www.metacareers.com/jobs/1633096478817942/) |
-| Meta | Data Scientist Intern, Product Analytics (PhD) (Summer 2027) | Summer 2027 | Menlo Park, CA | — | 52d | [apply](https://www.metacareers.com/jobs/929757023499411/) |
+| Meta | Data Scientist Intern, Product Analytics (Summer 2027) | Summer 2027 | Menlo Park, CA | — | 53d | [apply](https://www.metacareers.com/jobs/1633096478817942/) |
+| Meta | Data Scientist Intern, Product Analytics (PhD) (Summer 2027) | Summer 2027 | Menlo Park, CA | — | 53d | [apply](https://www.metacareers.com/jobs/929757023499411/) |
 | Dominion Energy | Richmond Intern Corporate Intelligence Analyst VA | — | RICHMOND, VA | — | 53d | [apply](https://careers.dominionenergy.com/job/RICHMOND-Intern-Corporate-Intelligence-Analyst-VA-23219/1437841600/) |
 | Amazon Science | Data Engineer Internship - 2027 (US) | 2027 | Seattle, WA | — | 53d | [apply](https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) |
 | Amazon Science | Business Intelligence Engineer Internship - 2027 (US) | 2027 | Seattle, WA | — | 53d | [apply](https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us) |
@@ -285,7 +281,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | SAS | Data Science Research Internship | — | Bloomington, MN | — | 53d | [apply](https://ideas-sas.icims.com/jobs/42645/data-science-research-internship/job?hub=9&amp;in_iframe=1) |
 | Axos Bank | Data Analyst Intern | — | Omaha, NE | — | 54d | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642) |
 | Liberty Mutual | 2027 Data Science Summer Internship Program - Current Master&#039;s | 2027 | Boston, MA | $47.00/hr–$60.00/hr | 54d | [apply](https://campus-libertymutual.icims.com/jobs/95486/2027-data-science-summer-internship-program---current-master%27s/job?in_iframe=1) |
+| Lyft | PhD Machine Learning Software Engineer Intern (Summer 2027) | Summer 2027 | San Francisco, CA | — | 54d | [apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) |
 | Syar Industries | 2027 Summer Internship- Data & Analytics (Irving, TX) | Summer 2027 | Dallas, TX | — | 54d | [apply](https://careers.vulcanmaterials.com/hcmUI/CandidateExperience/en/sites/careers/job/1259) |
+| Syar Industries | 2027 Summer Internship- Data & Analytics (Bham) | Summer 2027 | Birmingham, AL | — | 54d | [apply](https://careers.vulcanmaterials.com/hcmUI/CandidateExperience/en/sites/careers/job/1256) |
 | Dow | Data Engineer / Data Platform Engineer Internship Spring 2027 Semester at the Dow Delivery Center at UIUC (Champaign, IL) | Spring 2027 | Champaign, IL | — | 55d | [apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Kankakee-IL-USA/Data-Engineer---Data-Platform-Engineer-Internship-Spring-2027-Semester-at-the-Dow-Delivery-Center-at-UIUC--Champaign--IL-_R2068792) |
 | Vertex Pharmaceuticals | Spring Co-Op 2027, Supply Chain Master Data Management | Spring | Boston, MA | — | 55d | [apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1) |
 | SHARON-MUTUAL | 2027 Data Science Summer Internship Program Current Master S Boston | 2027 | Boston, MA | — | 55d | [apply](https://searchjobs.libertymutualgroup.com/careers/job/618519159490-2027-data-science-summer-internship-program-current-master-s-boston-massachusetts-united-states) |
@@ -303,7 +301,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Delta Dental of Michigan | Internship - Encounter Data | — | Okemos, MI | — | 60d | [apply](https://rhsc.wd5.myworkdayjobs.com/Delta_Dental_of_Michigan/job/Okemos-MI/Internship---Encounter-Data_JR101473) |
 | CAI | Business Analyst Intern | — | CAI NEWARK, DE | — | 60d | [apply](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/DE-CAI-NEWARK/Business-Analyst-Intern_R8548) |
 | ITT | Data Analytics / AI Intern (Summer 2027) 🇺🇸 | Summer 2027 | Irvine, CA | — | 60d | [apply](https://careersenus-itt-inc.icims.com/jobs/17657/data-analytics---ai-intern-%28summer-2027%29/job?in_iframe=1) |
-| West Bend Insurance | Summer 2027 Internship - Data Scientist | Summer 2027 | West Bend, WI | $20.00/hr–$22.00/hr | 60d | [apply](https://careers-thesilverlining.icims.com/jobs/3785/summer-2027-internship---data-scientist/job?in_iframe=1) |
+| West Bend Insurance | Summer 2027 Internship - Data Scientist | Summer 2027 | West Bend, WI | $20.00/hr–$22.00/hr | 61d | [apply](https://careers-thesilverlining.icims.com/jobs/3785/summer-2027-internship---data-scientist/job?in_iframe=1) |
 | Meta | Data Engineer Intern, Product Analytics (Summer 2027) | Summer 2027 | Menlo Park, CA | — | 61d | [apply](https://www.metacareers.com/jobs/1373603594867455/) |
 | H&R Block | Embark Financial Services Data Analytics Intern - S | — | KANSAS CITY, MO | — | 61d | [apply](https://careers-hrblock.icims.com/jobs/76989/embark-financial-services-data-analytics-intern---s/job?in_iframe=1) |
 | Ditch Witch | Ecommerce Data Analytics Intern The Toro Company | — | Bloomington, MN | — | 61d | [apply](https://jobs.thetorocompany.com/job/bloomington/ecommerce-data-analytics-intern-the-toro-company/40062/101314139328) |
@@ -319,18 +317,17 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Cencora | Intern, Business Analyst | — | Conshohocken, PA | — | 62d | [apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Intern--Business-Analyst_R2613712) |
 | Cencora | Data Scientist Intern | — | Conshohocken, PA | — | 62d | [apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Data-Scientist-Intern_R2613623) |
 | MWI Animal Health | Data Scientist Intern | — | Conshohocken, PA | — | 62d | [apply](https://careers.cencora.com/ca/fr/job/R2613623/Data-Scientist-Intern) |
-| Southwire | IT Data Analyst Intern | — | Carrollton, GA | — | 62d | [apply](https://careers.southwire.com/job/Carrollton-IT-Data-Analyst-Intern-GA-30119/1432410100/) |
 | GreatAmerica | Data Governance Analyst Intern | — | Cedar Rapids, IA | — | 62d | [apply](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Data-Governance-Analyst-Intern_JR1242) |
 | CAI | Data Analyst Intern | — | CLIENT STATE, PA | — | 62d | [apply](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/PA-CLIENT-STATE/Data-Analyst-Intern_R8551) |
 | Corteva Agriscience | Business Intelligence Intern | — | Indianapolis, IN | — | 62d | [apply](https://corteva.eightfold.ai/careers/job/893397887733) |
-| Jones Lang LaSalle | Jr. Reliability & Asset Management Engineer - Summer 2027 Internship - New Brunswick, NJ | Summer 2027 | New Brunswick, NJ | — | 62d | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/North-Brunswick-NJ/Jr-Reliability---Asset-Management-Engineer---Summer-2027-Internship---New-Brunswick--NJ_REQ534202-1) |
+| Jones Lang LaSalle | Jr. Reliability & Asset Management Engineer - Summer 2027 Internship - New Brunswick, NJ | Summer 2027 | New Brunswick, NJ | — | 63d | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/North-Brunswick-NJ/Jr-Reliability---Asset-Management-Engineer---Summer-2027-Internship---New-Brunswick--NJ_REQ534202-1) |
 | Hays Electrical Services | Intern - Data Analyst | — | Houston, TX | — | 63d | [apply](https://hayselectricalservices.applytojob.com/apply/X0z5NLCjcR/Intern-Data-Analyst) |
 | Global Seamless | GDIT Summer Internship Program Summer 2027 AI ML Business Intelligence Development Internship | Summer | Bossier City, LA | — | 64d | [apply](https://opportunities.ledfaststart.com/global/en/job/RQ228935/GDIT-Summer-Internship-Program-Summer-2027-AI-ML-Business-Intelligence-Development-Internship) |
 | Global Seamless | GDIT Summer Internship Program Summer 2027 AI ML Data Science And Engineering Internship | Summer | Bossier City, LA | — | 64d | [apply](https://opportunities.ledfaststart.com/global/en/job/RQ228936/GDIT-Summer-Internship-Program-Summer-2027-AI-ML-Data-Science-and-Engineering-Internship) |
-| Cerus Endovascular | Summer 2027 Internship - Statistical Programming - California | Summer 2027 | Irvine, CA | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Irvine-California/Summer-2027-Internship---Statistical-Programming---California_R572769) |
-| Vertos Medical | Summer 2027 Internship - Data Science - Remote | Summer 2027 | Virtual, FL | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Florida-Virtual-Address/Data-Science-Intern_R572731) |
-| Cerus Endovascular | Summer 2027 Internship - Data Analytics - Michigan | Summer 2027 | Portage, MI | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Data-Analytics---Michigan_R572601) |
-| Cerus Endovascular | Summer 2027 Internship - Data Analytics - Customer One - Illinois | Summer 2027 | Cary, IL | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/Customer-One-Intern--Data-Analyst----Cary--IL_R572734) |
+| Cerus Endovascular | Summer 2027 Internship - Statistical Programming - California | Summer 2027 | Irvine, CA | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Irvine-California/Summer-2027-Internship---Statistical-Programming---California_R572769) |
+| Vertos Medical | Summer 2027 Internship - Data Science - Remote | Summer 2027 | Virtual, FL | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Florida-Virtual-Address/Data-Science-Intern_R572731) |
+| Cerus Endovascular | Summer 2027 Internship - Data Analytics - Michigan | Summer 2027 | Portage, MI | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Data-Analytics---Michigan_R572601) |
+| Cerus Endovascular | Summer 2027 Internship - Data Analytics - Customer One - Illinois | Summer 2027 | Cary, IL | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/Customer-One-Intern--Data-Analyst----Cary--IL_R572734) |
 | American Century Investments | Enterprise Data Intern | — | Kansas City, MO | — | 65d | [apply](https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/Kansas-City-Missouri/Enterprise-Data-Intern_R0005751) |
 | Kwik Trip | Finance Data Analytics Intern 1 | — | Deforest, WI | — | 65d | [apply](https://jobs.kwiktrip.com/us/en/job/230637/Finance-Data-Analytics-Intern-1-799) |
 | Kwik Trip | Finance Data Analytics Intern | — | Onalaska, WI | — | 65d | [apply](https://jobs.kwiktrip.com/us/en/job/230640/Finance-Data-Analytics-Intern) |
@@ -338,8 +335,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Innovative Beauty Group | Procurement & SRM Data Management intern | — | Amsterdam Sloterdijk, NH | — | 65d | [apply](https://innovativebeautygroup.recruitee.com/o/procurement-srm-data-management-intern) |
 | Allergan Aesthetics, an AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | 2027 | North Chicago, IL | — | 65d | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990015679386) |
 | Allergan Aesthetics, an AbbVie | 2027 Business Technology Solutions Intern - Cloud Engineering (Undergraduate) | 2027 | North Chicago, IL | — | 65d | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990015679346) |
-| Plexus Scientific | Intern - IT Data Science (Summer 2027) | Summer 2027 | Neenah, WI | — | 65d | [apply](https://plexus.eightfold.ai/careers/job/1099555790355) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Business Analyst - Johnson City, TN | Summer 2027 | Johnson City, TN | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540506) |
+| Plexus Scientific | Intern - IT Data Science (Summer 2027) | Summer 2027 | Neenah, WI | — | 66d | [apply](https://plexus.eightfold.ai/careers/job/1099555790355) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Business Analyst - Johnson City, TN | Summer 2027 | Johnson City, TN | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540506) |
 | Biogen | Co-op, Data Science & AI Innovation | — | Remote | — | 66d | [apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Data-Science---AI-Innovation_REQ24209) |
 | Interstate Rock Products | Business Intelligence Intern | — | Orem, UT | — | 66d | [apply](https://fitdp-internships-careers-clydeinc.icims.com/jobs/34757/login) |
 | Waymo | 2027 Summer Intern Ms Phd Product Data Science San Francisco California United States | Summer 2027 | San Francisco, CA | — | 66d | [apply](https://careers.withwaymo.com/jobs/2027-summer-intern-ms-phd-product-data-science-san-francisco-california-united-states) |
@@ -359,11 +356,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | USAA | Data Scientist Intern | — | Plano, TX | — | 68d | [apply](https://www.usaajobs.com/job/plano/data-scientist-intern/1207/101009416944) |
 | Motorola Solutions | Business Systems Analyst Internship Summer 2027 | Summer 2027 | Chicago, IL | — | 68d | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Business-Systems-Analyst-Internship-Summer-2027_R68572) |
 | Headquarters | Data Analytics Summer 2027 Internship- Hybrid -Des Moines, Iowa | Summer 2027 | Des Moines, IA | — | 68d | [apply](https://recruiting.ultipro.com/AME1065/JobBoard/cdfdf806-e3aa-dfb4-4c6e-c7c656217b40/OpportunityDetail?opportunityId=c622c695-505a-404b-b357-8789aac87703) |
-| Quartz Health Solutions | Enterprise Data Management Intern | — | Madison, WI | — | 68d | [apply](https://careers-quartzbenefits.icims.com/jobs/2413/enterprise-data-management-intern/job?in_iframe=1) |
 | MITRE | Computer And Data Science Intern | — | Bellevue, NE | — | 68d | [apply](https://careers.mitre.org/us/en/job/R117565/Computer-and-Data-Science-Intern) |
 | Waymo | 2027 Summer Intern Phd Data Science Mountain View California United States San Francisco | Summer 2027 | Mountain View, CA | — | 68d | [apply](https://careers.withwaymo.com/jobs/2027-summer-intern-phd-data-science-mountain-view-california-united-states-san-francisco) |
 | Amazon Music | 2027 Data Science Internship - United States, PhD or Masters Student | 2027 | Seattle, WA | — | 68d | [apply](https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) |
-| Radiometer | IT Data Analyst Intern | — | Brea, CA | — | 68d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1316675EXTERNALENGLOBAL/IT-Data-Analyst-Intern) |
+| Danaher | IT Data Analyst Intern | — | Brea, CA | — | 68d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1316675EXTERNALENGLOBAL/IT-Data-Analyst-Intern) |
 | GM Financial | Intern - Data Science | — | Fort Worth, TX | — | 68d | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839) |
 | GM Financial | Intern - Business Systems Analyst | — | Arlington, TX | — | 68d | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260815) |
 | Ditch Witch | Crm Business Analyst Intern The Toro Company | — | Bloomington, MN | — | 68d | [apply](https://jobs.thetorocompany.com/job/bloomington/crm-business-analyst-intern-the-toro-company/40062/100989531472) |
@@ -379,7 +375,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Commerce Trust | Intern Data Science Summer | Summer | Kansas City, MO | — | 69d | [apply](https://careers.commercebank.com/us/en/job/38483/Intern-Data-Science-Summer-2027) |
 | Inmar Intelligence | Data, Analytics & AI Internships, Summer 2027 | Summer 2027 | Winston-Salem, NC | — | 69d | [apply](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Data--Analytics---AI-Internships--Summer-2027_JY2627632) |
 | Dolese Bros | Construction Management Engineer - Internship Summer 2027 | Summer 2027 | Oklahoma City, OK | — | 69d | [apply](https://dolese.wd1.myworkdayjobs.com/DoleseBros/job/Oklahoma-City-OK/Construction-Management-Engineer---Internship-Summer-2027_R3843) |
-| ALLDATA | AutoZone 2027 Summer Internship – Data Science | Summer 2027 | Memphis, TN | — | 69d | [apply](https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155461) |
+| ALLDATA | AutoZone 2027 Summer Internship – Data Science | Summer 2027 | Memphis, TN | — | 70d | [apply](https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155461) |
 | Shure | Web Analytics Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/5027/web-analytics-intern/job?in_iframe=1) |
 | URBN | URBN Data Science Intern | — | Philadelphia, PA | — | 70d | [apply](https://homeoffice-na-urbn.icims.com/jobs/30444/urbn-data-science-intern/job?in_iframe=1) |
 | Elire | Summer 2027 AI Data Science Consulting Internship | Summer 2027 | Minneapolis, MN | — | 70d | [apply](https://jobs.jobvite.com/elire/job/oppLAfwT) |
@@ -405,12 +401,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Continental Properties | Paid Data Governance Intern | — | Menomonee Falls, WI | — | 75d | [apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
 | HSB - Hartford Steam Boiler | Business Analyst Intern Na Integrated Analytics 2027 Summer New York | Summer 2027 | New York, NY | — | 75d | [apply](https://careers.munichre.com/en/job/new-york/business-analyst-intern-na-integrated-analytics-2027-summer-new-york/3342/44660124224) |
 | Nuuly | URBN Data Science Intern | — | Philadelphia, PA | — | 76d | [apply](https://homeoffice-na-urbn.icims.com/jobs/30444/urbn-data-science-intern/job?hub=15&amp;in_iframe=1) |
-| Raxium | Data Scientist, Research Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/89965613241246406) |
-| Raxium | Business Data Scientist Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/134577198026629830) |
+| Google | Data Scientist, Research Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/89965613241246406) |
+| Google | Business Data Scientist Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 76d | [apply](https://www.google.com/about/careers/applications/jobs/results/134577198026629830) |
 | Amgen | Undergrad Intern – Machine Learning Engineer – Technology, AI & Data (Summer 2027) | Summer 2027 | Remote | — | 77d | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Machine-Learning-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255709) |
 | Amgen | Undergrad Intern – Data Scientist – Technology, AI & Data (Summer 2027) | Summer 2027 | Remote | — | 77d | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Data-Scientist---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255704) |
 | Amgen | Grad Intern – Machine Learning Engineer – Technology, AI & Data (Summer 2027) | Summer 2027 | Remote | — | 77d | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Machine-Learning-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255743) |
 | Amgen | Grad Intern – Data Scientist – Technology, AI & Data (Summer 2027) | Summer 2027 | Remote | — | 77d | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Data-Scientist---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255722) |
+| Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Summer 2027 | San Francisco, CA +1 | — | 77d | [apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft | Data Analyst Intern (Summer 2027) | Summer 2027 | New York, NY | — | 77d | [apply](https://app.careerpuck.com/job-board/lyft/job/8802198002?gh_jid=8802198002) |
 | Pepsi Northwest Beverages | 2027 Summer Intern: Technology Data & Analytics, Data Engineer & Data Science | Summer 2027 | Plano, TX | — | 77d | [apply](https://uscampus-pepsico.icims.com/jobs/466508/login) |
 | Pepsi Northwest Beverages | 2027 Summer Intern: Technology Business Analyst & Project Coordination | Summer 2027 | Plano, TX | — | 77d | [apply](https://uscampus-pepsico.icims.com/jobs/466506/login) |
@@ -429,25 +426,25 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Home Depot | 2027 Summer Internship - Data Science & Analytics | Summer 2027 | Atlanta, GA | — | 77d | [apply](https://careers.homedepot.com/job/23778685/2027-summer-internship-data-science-analytics-atlanta-ga/) |
 | Applied Materials Korea | Summer 2027 Global Technical Learning Center Data Analyst Intern Bachelor S Master S Albany Ny | Summer 2027 | Albany, NY | — | 77d | [apply](https://jobs.appliedmaterials.com/job/albany/summer-2027-global-technical-learning-center-data-analyst-intern-bachelor-s-master-s-albany-ny/95/100202468352) |
 | Premier | Data Science Intern | — | Charlotte, NC | — | 77d | [apply](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Charlotte-NC/Data-Science-Intern_R0008481) |
+| Danaher | Data Analytics Intern Summer | Summer | Logan, UT | — | 79d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1317525EXTERNALENGLOBAL/Data-Analytics-Intern-Summer-2027) |
 | Global Seamless | Intern Data Engineers AI Analytics | — | BATON ROUGE, LA | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/128818/Intern-Data-Engineers-AI-Analytics-2027) |
 | Global Seamless | Intern Data Engineer Data Services | — | MONROE, LA +1 | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/128823/Intern-Data-Engineer-Data-Services-2027) |
 | Global Seamless | Intern Data Engineer AI Analytics | — | MONROE, LA | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/129628/Intern-Data-Engineer-AI-Analytics-2027) |
 | Global Seamless | Business Analyst Intern Summer Internship Program CGI | Summer | Lafayette, LA | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/18480/Business-Analyst-Intern-Summer-Internship-Program-CGI) |
 | Global Seamless | Business Analyst Intern Summer Internship Program | Summer | Lafayette, LA | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/J0826-1554/Business-Analyst-Intern-Summer-Internship-Program) |
-| Alden | Data Analytics Internship | — | Alden, IA | — | 77d | [apply](https://recruiting2.ultipro.com/SUM1014GMT/JobBoard/848c311b-0dc4-4f9d-868b-de7e2c4c7493/OpportunityDetail?opportunityId=4a51cb78-c871-4ffb-b4bf-fa3ee0d74fef) |
-| Cardinal Partners | Data Analytics Internship Summer | Summer | Dublin, OH | — | 77d | [apply](https://jobs.cardinalhealth.com/search/jobdetails/data--analytics-internship-summer-2027/8fd48cd3-dd51-4403-a8eb-8c9383796d36) |
-| Ekimetrics | 6 months Internship in Strategy & Data Science \| New York | — | NY | — | 77d | [apply](https://jobs.lever.co/ekimetrics/d8f0b664-ad5b-4111-a1dc-a8143934bf24) |
-| Transcard | 2027 - SQL Database Administrator Intern | 2027 | Chattanooga, TN | — | 77d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3888602/acf634cc-bb17-43ff-950e-ad7dfb8b47de) |
-| BreakthroughFuel | Data Science Intern | — | Appleton, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8101/Data-Science-Intern) |
-| U.S. AutoForce | Data Analytics Intern Breakthrough | — | Green Bay, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8152/Data-Analytics-Intern-Breakthrough) |
-| U.S. AutoForce | Data Analytics Engineer Intern Breakthrough | — | Green Bay, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8572/Data-Analytics-Engineer-Intern-Breakthrough) |
-| Daikin/Goodman Manufacturing | Data Analyst Intern, Summer 2027 | Summer 2027 | WALLER, TX | — | 77d | [apply](https://recruiting2.ultipro.com/GOO1038GOMN/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87) |
+| Alden | Data Analytics Internship | — | Alden, IA | — | 78d | [apply](https://recruiting2.ultipro.com/SUM1014GMT/JobBoard/848c311b-0dc4-4f9d-868b-de7e2c4c7493/OpportunityDetail?opportunityId=4a51cb78-c871-4ffb-b4bf-fa3ee0d74fef) |
+| Cardinal Partners | Data Analytics Internship Summer | Summer | Dublin, OH | — | 78d | [apply](https://jobs.cardinalhealth.com/search/jobdetails/data--analytics-internship-summer-2027/8fd48cd3-dd51-4403-a8eb-8c9383796d36) |
+| Ekimetrics | 6 months Internship in Strategy & Data Science \| New York | — | NY | — | 78d | [apply](https://jobs.lever.co/ekimetrics/d8f0b664-ad5b-4111-a1dc-a8143934bf24) |
+| Transcard | 2027 - SQL Database Administrator Intern | 2027 | Chattanooga, TN | — | 78d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3888602/acf634cc-bb17-43ff-950e-ad7dfb8b47de) |
+| BreakthroughFuel | Data Science Intern | — | Appleton, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8101/Data-Science-Intern) |
+| U.S. AutoForce | Data Analytics Intern Breakthrough | — | Green Bay, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8152/Data-Analytics-Intern-Breakthrough) |
+| U.S. AutoForce | Data Analytics Engineer Intern Breakthrough | — | Green Bay, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8572/Data-Analytics-Engineer-Intern-Breakthrough) |
+| Daikin/Goodman Manufacturing | Data Analyst Intern, Summer 2027 | Summer 2027 | WALLER, TX | — | 78d | [apply](https://recruiting2.ultipro.com/GOO1038GOMN/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87) |
 | MITRE | Internships In Data Science Math Statistics Or Operations Research | — | McLean, VA | — | 78d | [apply](https://careers.mitre.org/us/en/job/R117312/Internships-in-Data-Science-Math-Statistics-or-Operations-Research) |
 | Gemini Motor Transport | Hr Data Analytics Intern Summer | Summer | Oklahoma City, OK | — | 78d | [apply](https://jobs.loves.com/es/hr-data-analytics-intern-summer-2027/job/488781) |
 | Concord Group Insurance | Business Systems Analyst Intern | — | Bedford, NH | — | 78d | [apply](https://aoins.wd5.myworkdayjobs.com/Concord/job/Bedford-NH/Business-Systems-Analyst-Intern_R_14503) |
 | ERCOT | Intern - IT, Enterprise Data & AI Administration | — | Taylor, TX | — | 78d | [apply](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Taylor-TX/Intern---IT--Enterprise-Data---AI-Administration_R2478) |
 | Sargento | Data Analytics AI Intern | — | Plymouth, WI | — | 78d | [apply](https://careers.sargento.com/us/en/job/SFINUSDATAA004900EXTERNALENUS/Data-Analytics-AI-Intern) |
-| Danaher | Data Analytics Intern Summer | Summer | Logan, UT | — | 79d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1317525EXTERNALENGLOBAL/Data-Analytics-Intern-Summer-2027) |
 | Audax Group | Data Analytics Co-Op | — | Boston, MA | — | 78d | [apply](https://job-boards.greenhouse.io/audaxgroup/jobs/4722880005) |
 | Lorain County Community College | Part Time Intern - Data Analytics Talent and Business Innovation/Ohio TechNet | — | Elyria, OH | — | 78d | [apply](https://ccyj.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2051) |
 | Acuity Insurance | Data Analytics Intern (Data Science) | — | Sheboygan, WI | — | 78d | [apply](https://recruiting2.ultipro.com/HER1001ACFIN/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=3d8a72b0-b464-4ff8-bd58-555a1e640ef7) |

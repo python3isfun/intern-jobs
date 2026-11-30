@@ -1,14 +1,14 @@
 # 🖥️ IT & Infrastructure
 
-**425 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**420 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (35 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (17 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
-| Flat Iron Construction | IT Intern | — | Los Angeles, CA | — | today | [apply](https://careers-fdcorp.icims.com/jobs/9632/it-intern/job?in_iframe=1) |
+| Flatiron Construction | IT Intern | — | Los Angeles, CA | — | today | [apply](https://careers-fdcorp.icims.com/jobs/9632/it-intern/job?in_iframe=1) |
 | First Financial Federal Credit Union of Maryland | IT Intern | — | Sparks Glencoe, MD | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17283487-3309-4218-8bce-ba5c86839bb6&jobId=9200696105132_6&lang=en_US) |
 | Amazon Music | Data Center Infrastructure Engineer Intern, Summer 2027 - East | Summer 2027 | Herndon, VA | — | today | [apply](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) |
 | General Dynamics Ordnance | Intern, Technical Support (Tool &amp; Design) | — | Lincoln, NE | — | today | [apply](https://careers-gd-ots.icims.com/jobs/37561/intern%2c-technical-support-%28tool-%26-design%29/job?in_iframe=1) |
@@ -20,7 +20,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Kaeser Compressors | Technical Support Intern | — | Fredericksburg, VA | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=421cafef-b1d5-4066-9fab-e9476fad2ab6&jobId=9201315911931_104&lang=en_US) |
 | Intercontinental Exchange | Summer Internship Program 2027 - End User Computing (EUC) Intern | Summer | Jacksonville, FL +1 | — | today | [apply](https://careers-ice.icims.com/jobs/14073/summer-internship-program-2027---end-user-computing-%28euc%29-intern/job?in_iframe=1) |
 | Insmed | Summer Intern – Support Engineer | Summer | Corporate Headquarters, NJ | — | today | [apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Support-Engineer_R3941) |
-| VetJobs | Summer Intern - Support Engineer | Summer | Bridgewater, NJ | — | today | [apply](https://jobs.vetjobs.org/jobs/summer-intern-support-engineer/ADDA512A83EA4A7291E80C5D2492B424) |
 | Allient | Solutions Engineer Intern | — | Williamsville, NY | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e4f6ff38-1bcd-40e3-b778-ec98a30f2192&jobId=9207470723403_15&lang=en_US) |
 | Esri | Information Technology Internship - Systems Engineer | — | Redlands, CA | — | today | [apply](https://job-boards.greenhouse.io/studentprogram/jobs/5230680007) |
 | Esri | Information Technology Internship - Service Delivery | — | Redlands, CA | — | today | [apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286580007) |
@@ -36,7 +35,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | TruStage | Information Technology - Quality Engineering Intern (Hybrid) | — | Madison, WI | — | today | [apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Quality-Engineering-Intern--Hybrid-_R-012330) |
 | Healy Tibbitts Builders | Omaha Cloud Security Intern Kiewit Technology Group %28Spring 2027%29 NE 68046 | 2027 | Omaha, NE | — | today | [apply](https://kiewitcareers.kiewit.com/job/Omaha-Cloud-Security-Intern-Kiewit-Technology-Group-%28Spring-2027%29-NE-68046/1453478600/) |
 | LOCKHEED MARTIN | Network Infrastructure Engineer - Intern | — | Moorestown, NJ | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477801763) |
-| VetJobs | IT Intern | — | Truman, MN +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/it-intern/45BDC611DEE845F4BEC9C086A10736E3) |
 | NBCUniversal | Universal Film Production IT Support Internships – Summer 2027 | Summer 2027 | Universal City, CA | — | today | [apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000161876175) |
 | General Dynamics Mission Systems | Systems Intern (Cybersecurity and Linux Administration) | — | San Antonio, TX | — | today | [apply](https://careers-gdms.icims.com/jobs/76103/systems-intern-%28cybersecurity-and-linux-administration%29/job?in_iframe=1) |
 | SharkNinja | Spring 2027: Service Desk Co-op (January to June) | Spring 2027 | Needham, MA | — | today | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727535006) |
@@ -52,12 +50,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Silvi Materials | IT Intern | — | Fairless Hills, PA | — | today | [apply](https://careers-silvi.icims.com/jobs/3629/it-intern/job?in_iframe=1) |
 | LOCKHEED MARTIN | Cyber Intelligence Intern - Summer 2027 | Summer 2027 | Colorado Springs, CO | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477410466) |
 | Westinghouse Electric | Warrendale Summer Intern ICS Cyber Security OR | Summer | Warrendale, PA | — | today | [apply](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-ICS-Cyber-Security-OR/1448123600/) |
-| VetJobs | Cybersecurity Analyst Intern | — | Trenton, NJ +12 | — | today | [apply](https://jobs.vetjobs.org/jobs/cybersecurity-analyst-intern/01098F2CCEAB4AF39613AB1840C8A2BE) |
 | ParetoHealth | Information Technology Summer Intern | Summer | Philadelphia, PA | — | today | [apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725319006) |
 | DISH TV | Information Technology Intern | — | Englewood, CO | — | today | [apply](https://jobs.dish.com/jobs/112107?lang=en-us) |
 | SAP Taulia | IT Support Intern | — | Salt Lake City, UT | — | today | [apply](https://careers.taulia.com/job/Salt-Lake-City-IT-Support-Intern-UT-84121/1452697100/) |
 | KCI | IT Intern | — | Rock Hill, SC | — | today | [apply](https://careers-kci.icims.com/jobs/8344/it-intern/job?in_iframe=1) |
-| VetJobs | Summer 2027 Network Cybersecurity Engineer Undergraduate Intern | Summer 2027 | Atlanta, GA +5 | — | today | [apply](https://jobs.vetjobs.org/jobs/summer-2027-network-cybersecurity-engineer-undergraduate-intern/F318461DF35744EB979724F29AA790D2) |
 | First Quality | INTERN OR CO-OP - Information Technology | — | Anderson, SC | — | today | [apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403) |
 | Camping World | IT Support Intern | — | Chicago, IL | — | today | [apply](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/IT-Support-Intern_26_09289) |
 | Arch Capital Group | IT Intern | — | Jersey City, NJ | — | today | [apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Jersey-City-NJ-United-States-of-America/IT-Intern_R26_1092) |
@@ -69,17 +65,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Little Caesars | Intern, Cyber Security | — | Detroit, MI | — | today | [apply](https://ilitch.wd5.myworkdayjobs.com/LC/job/Detroit-MI/Intern--Cyber-Security_R9669) |
 | Steel Dynamics | Information Security Internship | — | Fort Wayne, IN | — | today | [apply](https://careers-steeldynamics.icims.com/jobs/8490/information-security-internship/job?in_iframe=1) |
 | Sierra Nevada | IT Support Technician Intern | — | Vandalia, OH | — | today | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Vandalia-OH/IT-Support-Technician-Intern_R0031330) |
-| VetJobs | Information Security Analyst Intern | — | San Diego, CA | — | today | [apply](https://jobs.vetjobs.org/jobs/information-security-analyst-intern/ACC1912C33634D0E98E8191E73FAD92A) |
-| VetJobs | IT Support Intern | — | Chicago, IL | — | today | [apply](https://jobs.vetjobs.org/jobs/it-support-intern/49D0E46DC35B4F8DBE243B08193FB349) |
 | Wolf & | Service Desk Intern - Summer 2027 | Summer 2027 | Boston, MA | $26.00/hr | today | [apply](https://career-portal-wolfandco.icims.com/jobs/1601/service-desk-intern---summer-2027/job?in_iframe=1) |
 | Broan-NuTone | IT Intern | — | Hartford, WI | — | today | [apply](https://nortekinc.wd503.myworkdayjobs.com/Broan-NuTone/job/Hartford-WI/IT-Intern_JR101368) |
 | Arch Capital Group | Originations Portal IT Intern | — | Greensboro, NC | — | today | [apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135) |
-| VetJobs | Network Infrastructure Engineer - Intern | — | Moorestown, NJ | — | today | [apply](https://jobs.vetjobs.org/jobs/network-infrastructure-engineer-intern/DA7A94732CE24786926336A0441790BE) |
-| VetJobs | Information Technology Intern | — | Brewster, MN | — | today | [apply](https://jobs.vetjobs.org/jobs/information-technology-intern/D24EA2D7262142CAB74B4F0266AF7091) |
 | Lucid Motors | Intern, Simulation & Virtualization Engineer, Summer 2027 | Summer 2027 | Newark, CA | — | today | [apply](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
 | Lucid Motors | Intern, IT Help Desk Level 3, Summer 2027 | Summer 2027 | Casa Grande, AZ | — | today | [apply](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
 | Lucid Motors | Intern, ADAS Systems, Summer 2027 | Summer 2027 | Newark, CA | — | today | [apply](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| Berkley Life Sciences | IT Intern | — | Irving, TX | — | today | [apply](https://careers-berkley.icims.com/jobs/15309/it-intern/job?in_iframe=1) |
+| W. R. Berkley | IT Intern | — | Irving, TX | — | today | [apply](https://careers-berkley.icims.com/jobs/15309/it-intern/job?in_iframe=1) |
 | IMMI | 2027 Summer IT Help Desk Intern | Summer 2027 | High Point, NC | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1d1e88e1-a8b7-41cc-9055-f4289d6074bd&jobId=9201272018263_39&lang=en_US) |
 | Medical Diagnostic Laboratories | It Summer Intern | Summer | Secaucus, NJ +1 | — | today | [apply](https://careers.questdiagnostics.com/job/secaucus/it-summer-intern/38852/102899746560) |
 | MedXM | IT Summer Intern | Summer | Secaucus, NJ +1 | — | today | [apply](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73436) |
@@ -100,7 +92,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Simon Contractors | SIMON \| IT Intern (AI Focus) | — | CHEYENNE, WY | — | 30d | [apply](https://colas.jobs.hr.cloud.sap/job/CHEYENNE-SIMON-IT-Intern-%28AI-Focus%29-WY-82007/1376338357/) |
 | Great American Insurance Group | IT Intern - Summer 2027 | Summer 2027 | Cincinnati, OH | — | 30d | [apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Intern---Summer-2027_R9816-1) |
 | NORTHROP GRUMMAN | 2027 Intern Engineer - Product Support | 2027 | Melbourne, FL | — | 30d | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Engineer---Product-Support_R10258530) |
-| Kinsale Insurance | 2027 Information Technology Internship | 2027 | Richmond, VA | — | 30d | [apply](https://recruiting.ultipro.com/KIN1009KINMA/JobBoard/6aefd236-d009-4627-bfe3-a26e76467d51/OpportunityDetail?opportunityId=f1702f5b-6cdf-4d6c-92f2-6143f63bc748) |
+| Kinsale Insurance | 2027 Information Technology Internship | 2027 | Richmond, VA | — | 31d | [apply](https://recruiting.ultipro.com/KIN1009KINMA/JobBoard/6aefd236-d009-4627-bfe3-a26e76467d51/OpportunityDetail?opportunityId=f1702f5b-6cdf-4d6c-92f2-6143f63bc748) |
 | Immigrant and Refugee Community Organization | IT Support Intern | — | Arlington, VA | — | 31d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=95b1fb83-92bd-4515-841c-8cadfdb3dc44&jobId=9201160837327_1&lang=en_US) |
 | American Battery Solutions | IT Co-op | — | Springboro, OH | — | 31d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b850b09a-85f3-45a3-9072-51b8e5da9e81&jobId=9201582599227_1&lang=en_US) |
 | Amazon Music | Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast | Summer 2027 | Austin, TX | — | 66d | [apply](https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast) |
@@ -125,7 +117,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Air Culinaire Worldwide | IT Intern | — | Tampa, FL | — | 36d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad821003-1acc-4960-a85b-9945dae07487&jobId=9201252511839_1&lang=en_US) |
 | PECO FOODS | IT Technician Internship Summer 2027 | Summer 2027 | Walnut Grove, MS | — | 36d | [apply](https://recruiting2.ultipro.com/PEC1000PECO/JobBoard/44876e5f-3984-4674-8436-6d844f965777/OpportunityDetail?opportunityId=6e573641-4522-4e97-84d1-f51691805a8d) |
 | Citi One Realty | Technology Cyber Security Summer Analyst Irving Usa | Summer | Irving, TX | — | 36d | [apply](https://jobs.citi.com/job/irving/technology-cyber-security-summer-analyst-irving-usa-2027/287/102340900160) |
-| AWG | Information Technology Intern | — | Kansas City, KS | — | 36d | [apply](https://fa-etwq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2162) |
+| AWG | Information Technology Intern | — | Kansas City, KS | — | 37d | [apply](https://fa-etwq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2162) |
 | Aero | 2027 Defensive Cyber Operations Undergrad Intern 🇺🇸 | 2027 | El Segundo, CA | — | 37d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011) |
 | Concurrent Technologies | Technical Intern - Cyber Security | — | Johnstown, PA | — | 37d | [apply](https://concurrent-technologies-corporation.breezy.hr/p/a8b346409c4f-technical-intern-cyber-security) |
 | New York Stock Exchange | Summer Internship Program 2027 - End User Computing (EUC) Intern | Summer | Jacksonville, FL +1 | — | 37d | [apply](https://careers-ice.icims.com/jobs/14073/login) |
@@ -170,7 +162,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | LOCKHEED MARTIN | IT Intern | — | Remote | — | 39d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477474122) |
 | NFP, an Aon | 2027 IT / Cybersecurity Engineer Intern - Chicago, IL | 2027 | Chicago, IL | — | 39d | [apply](https://nfpus-careers-aon.icims.com/jobs/110098/2027-it---cybersecurity-engineer-intern---chicago%2c-il/job?in_iframe=1) |
 | Hargrove Controls & Automation | IT Intern | — | Mobile, AL | — | 39d | [apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/IT-Intern_2026-001254) |
-| Pennsy Supply | Intern - IT | — | Tell City, IN | — | 40d | [apply](https://jobs.crh.com/job/Tell-City-Intern-IT-IN-47586/1448634633/) |
 | H.I.G. Capital | Intern, IT Service Desk | — | New York, NY | — | 41d | [apply](https://higcapital.wd5.myworkdayjobs.com/LinkedIn/job/New-York/Intern--IT-Service-Desk_JOBREQ-394) |
 | Werner Enterprises | Information Security Intern | — | Omaha, NE | — | 41d | [apply](https://werner.wd501.myworkdayjobs.com/Werner/job/Omaha-NE/Information-Security-Intern_JR23746) |
 | Harris Health | Information Technology Intern | — | Bellaire, TX | — | 42d | [apply](https://recruiting.harrishealth.org/psc/hrext/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?SiteId=1&Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=181467&SiteId=1&PostingSeq=1) |
@@ -178,9 +169,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Inter Miami CF | Intern, IT \| Sprint Season | — | Miami, FL | — | 43d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4592101/4ec3259e-b119-41ed-9958-51fba03e38ab) |
 | Nederlander Organization - West Coast HR | IT Internship | — | New York, NY | — | 44d | [apply](https://recruiting.ultipro.com/NED1000NEDE/JobBoard/e7b33ed9-42e0-4099-ba3c-e1b6fb24621e/OpportunityDetail?opportunityId=3d73c91f-49b2-4d30-8cfa-76064c3311c0) |
 | BAE Systems | Technical Intern 3 Service Desk | — | Clearfield, UT | — | 44d | [apply](https://jobs.baesystems.com/global/en/job/131300BR/Technical-Intern-3-Service-Desk) |
+| 84 Lumber | IT Intern-Service Desk | — | Eighty Four, PA | — | 44d | [apply](https://careers-84lumber.icims.com/jobs/26179/login) |
+| 84 Lumber | IT (Business Intelligence) Internship | — | Eighty Four, PA | — | 44d | [apply](https://careers-84lumber.icims.com/jobs/26178/login) |
+| Wells | Internship - IT - Summer 2027 | Summer 2027 | Le Mars, IA | — | 45d | [apply](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209703) |
 | Hendrick Health | Intern IT | — | Abilene, TX | — | 45d | [apply](https://careers.hendrickhealth.org/us/en/job/HHSHHSUS35735EXTERNALENUS/Intern-IT) |
 | Dow | 2026–2027 Campus Internship – Information Technology | 2026 | Midland, MI | — | 45d | [apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Information-Technology_R2068953) |
 | Five Star Bank | Summer Associate - Information Technology | Summer | Rochester, NY | — | 45d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4eb28d17-fd54-44ef-903a-5c168d78f591&jobId=9201373548710_1&lang=en_US) |
+| Akela Engineering & Consulting | IT Support Desk Intern | — | Moon Township, PA | — | 46d | [apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310031) |
 | MITRE | Communications Network Engineering Intern | — | McLean, VA | — | 46d | [apply](https://careers.mitre.org/us/en/job/R117790/Communications-Network-Engineering-Intern) |
 | Viserion Grain | IT Intern | — | Visalia, CA | — | 46d | [apply](https://careers-viseriongrain.icims.com/jobs/6372/it-intern/job?in_iframe=1) |
 | Milliman | Information Technology Support Spring 2027 Intern (Part-time) - Omaha (CMH Health) | Spring 2027 | Omaha, NE | — | 46d | [apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=b3e982db-c815-490c-b58a-9a94cc038aee) |
@@ -205,12 +200,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Crystal Lake Bank and Trust Company, National Association | Wintrust 2027 Summer Internship: Information Technology | Summer 2027 | Rosemont, IL | — | 52d | [apply](https://wintrust.wd1.myworkdayjobs.com/Search/job/Rosemont-IL/Wintrust-2027-Summer-Internship--Information-Technology_261943) |
 | West Bend Insurance | Summer 2027 Internship - Information Security | Summer 2027 | West Bend, WI | $20.00/hr–$22.00/hr | 52d | [apply](https://careers-thesilverlining.icims.com/jobs/3792/summer-2027-internship---information-security/job?in_iframe=1) |
 | Enerfab | IT Internship - Spring 2027 | Spring 2027 | Blue Ash, OH | — | 52d | [apply](https://enerfab.applytojob.com/apply/AK3WT2UDpd/IT-Internship-Spring-2027) |
-| iSpace | 2027 Summer Internship - IT Support | Summer 2027 | Englewood, CO | — | 52d | [apply](https://jobs.lever.co/ispace-inc/82a22878-8955-4626-a778-5c246faae222) |
+| iSpace | 2027 Summer Internship - IT Support | Summer 2027 | Englewood, CO | — | 53d | [apply](https://jobs.lever.co/ispace-inc/82a22878-8955-4626-a778-5c246faae222) |
 | Aero | 2027 Network Systems Grad Intern | 2027 | El Segundo, CA | — | 53d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Network-Systems-Grad-Intern_R016836) |
 | Sentinel | IT Intern | — | Downers Grove, IL | — | 53d | [apply](https://careers-sentinel.icims.com/jobs/5124/it-intern/job?in_iframe=1) |
 | MITRE | AI Solutions Architect Intern | — | McLean, VA | — | 53d | [apply](https://careers.mitre.org/us/en/job/R117733/AI-Solutions-Architect-Intern) |
 | Wellabe | Information Security Summer 2027 Internship- Onsite, Des Moines | Summer 2027 | Des Moines, IA | — | 53d | [apply](https://recruiting.ultipro.com/AME1065/JobBoard/cdfdf806-e3aa-dfb4-4c6e-c7c656217b40/OpportunityDetail?opportunityId=7310c785-9e31-4e61-91cb-f1fe1e6a4f6e) |
-| Trustmark | Co-Op Associate - IT; June 2027 | 2027 | Ridgeland, MS | — | 53d | [apply](https://jobs-trustmark.icims.com/jobs/19891/co-op-associate---it--june-2027/job?in_iframe=1) |
+| Trustmark | Co-Op Associate - IT; June 2027 | 2027 | Ridgeland, MS | — | 54d | [apply](https://jobs-trustmark.icims.com/jobs/19891/co-op-associate---it--june-2027/job?in_iframe=1) |
 | Encova Insurance | Intern, Service Desk Analyst | — | Columbus, OH | — | 54d | [apply](https://encova.wd1.myworkdayjobs.com/Search/job/Columbus-OH/Intern--Service-Desk-Analyst_R002096) |
 | Rural King | Internship - IT | — | Mattoon, IL | — | 54d | [apply](https://careers-ruralking.icims.com/jobs/41331/internship---it/job?in_iframe=1) |
 | Sentinel | Network Operations Internship | — | Downers Grove, IL | — | 54d | [apply](https://careers-sentinel.icims.com/jobs/5128/network-operations-internship/job?in_iframe=1) |
@@ -234,22 +229,24 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Motion | Cloud Sre Intern | — | BIRMINGHAM, AL | — | 61d | [apply](https://jobs.genpt.com/job/birmingham/cloud-sre-intern/505/101313139920) |
 | Motion | Business Application Support Engineer Intern | — | BIRMINGHAM, AL | — | 61d | [apply](https://jobs.genpt.com/job/birmingham/business-application-support-engineer-intern/505/101313139824) |
 | Lifetime Benefit Solutions | College Intern Summer 2027 End User Computing | Summer 2027 | Rochester, NY | — | 61d | [apply](https://careers.lifetimebenefitsolutions.com/us/en/job/LBSOUSJR104020EXTERNALENUS/College-Intern-Summer-2027-End-User-Computing) |
+| MacLean-Fogg | 709010 Information Technology It Intern Summer | Summer | Sterling, IL | $28.00/hr | 62d | [apply](https://careers.macleanfogg.com/jobs/709010-information-technology-it-intern-summer-2027) |
 | Intact Insurance Specialty Solutions | IT Intern (Hybrid) | — | Canton, MA | — | 62d | [apply](https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=8fb70768-3cee-463f-a0b6-aa47d57a1c62) |
 | Excellus BCBS | College Intern Summer 2027 End User Computing | Summer 2027 | Rochester, NY | — | 62d | [apply](https://careers.excellusbcbs.com/us/en/job/EXBCUSJR104020EXTERNALENUS/College-Intern-Summer-2027-End-User-Computing) |
 | VEGA Americas | IT Co-Op - Spring 2027 | Spring 2027 | Mason, OH | — | 62d | [apply](https://job-boards.greenhouse.io/vegaamericas/jobs/4715490006) |
-| COMSO | SkillBridge Internship- IT Support Specialist/Junior Systems Administrator | — | Columbia, MD | — | 62d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4447965/f9d567a4-e73d-4bac-adbe-c003434a19b8) |
+| COMSO | SkillBridge Internship- IT Support Specialist/Junior Systems Administrator | — | Columbia, MD | — | 63d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4447965/f9d567a4-e73d-4bac-adbe-c003434a19b8) |
 | URBN | URBN Information Security Intern | — | Philadelphia, PA | — | 63d | [apply](https://homeoffice-na-urbn.icims.com/jobs/32262/urbn-information-security-intern/job?in_iframe=1) |
 | Relay | Solutions Engineer Intern (Summer 2027 Opportunity) | Summer 2027 | Raleigh, NC | — | 63d | [apply](https://job-boards.greenhouse.io/relaypro/jobs/8214334) |
 | Ibotta | Information Security Intern | — | Denver, CO | — | 63d | [apply](https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582) |
-| General Dynamics Ordnance | Intern, Technical Support (QA Engineer) | — | Lincoln, NE | — | 64d | [apply](https://careers-gd-ots.icims.com/jobs/37220/intern%2c-technical-support-%28qa-engineer%29/job?in_iframe=1) |
+| General Dynamics Ordnance | Intern, Technical Support (QA Engineer) | — | Lincoln, NE | — | 65d | [apply](https://careers-gd-ots.icims.com/jobs/37220/intern%2c-technical-support-%28qa-engineer%29/job?in_iframe=1) |
 | Saab | Co-Op, IT Support Professional Summer 2027 | Summer 2027 | East Syracuse, NY | — | 65d | [apply](https://saabusa.wd1.myworkdayjobs.com/Saab_careers/job/East-Syracuse-NY-Collamer/Co-Op--IT-Support-Professional-Summer-2027_R-03294-1) |
 | Saab | Co-Op, IT Support Professional Spring 2027 | Spring 2027 | East Syracuse, NY | — | 65d | [apply](https://saabusa.wd1.myworkdayjobs.com/Saab_careers/job/East-Syracuse-NY-Collamer/Co-Op--IT-Support-Professional-Spring-2027_R-03289-1) |
 | Hylant | Summer 2027 Information Technology Intern | Summer 2027 | Toledo, OH | — | 65d | [apply](https://hylant.wd503.myworkdayjobs.com/Hylant/job/OH---Toledo/Summer-2027-Information-Technology-Intern_JR2026-123) |
 | Johns Hopkins Applied Physics Laboratory | 2027 Internship – Wireless Communications Engineer – Wireless Cyber Capabilities | 2027 | Laurel, MD | — | 65d | [apply](https://studentcareers-jhuapl.icims.com/jobs/59865/login) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Information Technology - Fort Worth, TX | Summer 2027 | Fort Worth, TX | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540401) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Information Technology - Hunt Valley, MD | 2027 | MD | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539914) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Information Technology - Fort Worth, TX | Summer 2027 | Fort Worth, TX | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540401) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Information Technology - Hunt Valley, MD | 2027 | MD | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539914) |
 | Palantir Technologies | Forward Deployed Infrastructure Engineer, Internship - US Government | — | Palo Alto, CA | — | 66d | [apply](https://jobs.lever.co/palantir/8f362a1f-1eff-4327-94c1-ff46e2101c69) |
 | Interstate Rock Products | Cyber Security Intern | — | Orem, UT | — | 66d | [apply](https://fitdp-internships-careers-clydeinc.icims.com/jobs/26907/login) |
+| Milliman | IT Support Intern - Milwaukee Property and Casualty - Onsite, Milwaukee WI | — | Brookfield, WI | — | 66d | [apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=650b4b1c-03f7-4fa7-b8c4-ece46fdb3e99) |
 | Land 'N' Sea Distributing | Lowrance Technical Support Intern | — | Tulsa, OK | — | 66d | [apply](https://brunswick.wd1.myworkdayjobs.com/search/job/Tulsa-OK/Lowrance-Technical-Support-Intern_JR-051732) |
 | Cummins | Information Technology Summer Internship Positions | Summer | Columbus, IN | — | 66d | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437764) |
 | Nuuly | URBN Information Security Intern | — | Philadelphia, PA | — | 66d | [apply](https://homeoffice-na-urbn.icims.com/jobs/32262/urbn-information-security-intern/job?hub=15&amp;in_iframe=1) |
@@ -273,7 +270,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Wisconsin | Information Technology Intern - Summer 2027 | Summer 2027 | Neenah, WI | — | 69d | [apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=845d88f8-0ab3-4629-9eba-691ed264f90a) |
 | OnePoint Patient Care | IT Intern | — | LOUISVILLE, KY | — | 69d | [apply](https://careers-brightspring.icims.com/jobs/196570/it-intern/job?in_iframe=1) |
 | Old Dominion Mechanical | Intern-Network Services - Columbia SC | — | CAYCE, SC | — | 69d | [apply](https://careers.dominionenergy.com/job/CAYCE-Intern-Network-Services-Columbia-SC-SC-29033/1431108200/) |
-| ALLDATA | AutoZone 2027 Summer Internship – Information Technology | Summer 2027 | Memphis, TN | — | 69d | [apply](https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155451) |
+| ALLDATA | AutoZone 2027 Summer Internship – Information Technology | Summer 2027 | Memphis, TN | — | 70d | [apply](https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155451) |
 | Shure | Information Security Governance, Risk &amp; Compliance Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/4997/information-security-governance%2c-risk-%26-compliance-intern/job?in_iframe=1) |
 | Shure | Cloud Operations Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/4952/cloud-operations-intern/job?in_iframe=1) |
 | Shure | Application Systems Development Intern (Motive Mix) | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/5021/application-systems-development-intern-%28motive-mix%29/job?in_iframe=1) |
@@ -284,7 +281,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Geauga County | College Internship Information Technology (20097565) | — | Franklin County-Columbus, OH | — | 70d | [apply](https://dasstateoh.taleo.net/careersection/oh_ext/jobdetail.ftl?job=144679) |
 | Geauga County | College Intern - Information Technology - IT Help Desk | — | Franklin County-Columbus, OH | — | 70d | [apply](https://dasstateoh.taleo.net/careersection/oh_ext/jobdetail.ftl?job=146182) |
 | Keros therapeutics | Information Technology (IT) Co-Op | — | Lexington, MA | — | 71d | [apply](https://kerostx.com/current-opportunities?gh_jid=4728073005) |
-| The Mennel Milling | Information Technology Intern - 2027 | 2027 | Fostoria, OH | — | 71d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=137cf12a-ed51-4d64-a5bf-7cc3bbf54990&jobId=9201126830609_1&lang=en_US) |
+| The Mennel Milling | Information Technology Intern - 2027 | 2027 | Fostoria, OH | — | 72d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=137cf12a-ed51-4d64-a5bf-7cc3bbf54990&jobId=9201126830609_1&lang=en_US) |
 | Butterball | 2027 Summer IT Site Admin Intern | Summer 2027 | Garner, NC | — | 72d | [apply](https://careers.butterball.com/us/en/job/2026S003860/2027-Summer-IT-Site-Admin-Intern) |
 | Pepperidge Farm | Information Technology Internship Program - Summer 2027 | Summer 2027 | Camden, NJ | — | 72d | [apply](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193/apply) |
 | PECO | 2027 Summer Internship - Cyber Security (Owings Mills, Maryland) | Summer 2027 | OWINGS MILLS, MD | — | 72d | [apply](https://careers-exeloncorp.icims.com/jobs/30147/login) |
@@ -296,13 +293,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Simple, a Netsmart solution | IT System Administrator Intern (Summer 2027 Internship) | Summer 2027 | Overland Park, KS | — | 73d | [apply](https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/IT-System-Administrator-Intern---Summer-2027-Internship-_R015666) |
 | Simple, a Netsmart solution | Cloud Engineer Future (Summer 2027 Internship) | Summer 2027 | Overland Park, KS | — | 73d | [apply](https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Cloud-Engineer-Future---Summer-2027-Internship-_R015668) |
 | Henderson Hospital | Information Security Analyst Intern* | — | TREDYFFRIN, PA | — | 73d | [apply](https://careers-uhsinc.icims.com/jobs/367246/login) |
-| Merrick & | Civil Infrastructure Engineer Intern | — | Charlotte, NC | — | 73d | [apply](https://careers-merrick.icims.com/jobs/8467/login) |
-| Goodyear | 2027 IT Spring &Fall Arizona Co-op | 2027 | Goodyear, AZ | — | 73d | [apply](https://recruiting2.ultipro.com/SUB1000SUBZ/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=ec2fc232-0699-43fe-996c-8c39f51dd0ee) |
+| Merrick & | Civil Infrastructure Engineer Intern | — | Charlotte, NC | — | 74d | [apply](https://careers-merrick.icims.com/jobs/8467/login) |
+| Goodyear | 2027 IT Spring &Fall Arizona Co-op | 2027 | Goodyear, AZ | — | 74d | [apply](https://recruiting2.ultipro.com/SUB1000SUBZ/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=ec2fc232-0699-43fe-996c-8c39f51dd0ee) |
 | Rocket Lab | Security Analyst Intern Summer 2027 | Summer 2027 | Middle River, MD +3 | — | 74d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986963003) |
 | Rocket Lab | Security Analyst Intern Spring 2027 | Spring 2027 | Middle River, MD +3 | — | 74d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986965003) |
 | Moldaw Residences | IT Service Desk Intern | — | Des Moines, IA | — | 74d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MoldawResidences/job/40000) |
 | Blakehurst Senior Living | IT Service Desk Intern | — | Des Moines, IA | — | 74d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Blakehurst/job/40000) |
-| Folsom Lake Toyota Collision Center | IT Intern | — | Houston, TX | — | 74d | [apply](https://careers-group1auto.icims.com/jobs/36876/it-intern/job?in_iframe=1) |
+| Tustin Lexus Service Center | IT Intern | — | Houston, TX | — | 74d | [apply](https://careers-group1auto.icims.com/jobs/36876/it-intern/job?in_iframe=1) |
 | Clarendale West End | IT Service Desk Intern | — | Des Moines, IA | — | 74d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ClarendaleWestEnd/job/40000) |
 | Carillon Senior Living | IT Service Desk Intern | — | Des Moines, IA | — | 74d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Carillon/job/40000) |
 | Clarendale Six Corners | IT Service Desk Intern | — | Des Moines, IA | — | 74d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ClarendaleSixCorners/job/40000) |
@@ -333,8 +330,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Texas Instruments | Information Technology Intern – Data Engineering | — | Dallas, TX | — | 75d | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017978) |
 | Tank Connection | IT Intern | — | Parsons, KS | — | 75d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=22f66d67-61ff-46d3-b0f6-919a747c65f3&jobId=9201853460825_1&lang=en_US) |
 | Dominion Energy | GLEN Allen Graduate Intern Engineer ET Operations Enginering Support VA | — | GLEN ALLEN, VA | — | 75d | [apply](https://careers.dominionenergy.com/job/GLEN-ALLEN-Graduate-Intern-Engineer-ET-Operations-Enginering-Support-VA-23060/1429755900/) |
-| The Western and Southern Life Insurance | Investment Information Technology Intern (Full Year 2027) | 2027 | CINCINNATI, OH | — | 75d | [apply](https://careers-westernsouthern.icims.com/jobs/25233/investment-information-technology-intern-%28full-year-2027%29/job?in_iframe=1) |
-| Quartz Health Solutions | IT Service Desk Intern | — | Madison, WI | — | 76d | [apply](https://careers-quartzbenefits.icims.com/jobs/2407/it-service-desk-intern/job?in_iframe=1) |
+| The Western and Southern Life Insurance | Investment Information Technology Intern (Full Year 2027) | 2027 | CINCINNATI, OH | — | 76d | [apply](https://careers-westernsouthern.icims.com/jobs/25233/investment-information-technology-intern-%28full-year-2027%29/job?in_iframe=1) |
 | Pepsi Northwest Beverages | 2027 Summer Intern: Technology Cyber Security | Summer 2027 | Plano, TX | — | 77d | [apply](https://uscampus-pepsico.icims.com/jobs/466507/login) |
 | Land O Lakes Parts/Shipping & Receiving | IT Intern | — | Arden Hills, MN | — | 77d | [apply](https://landolakes.wd1.myworkdayjobs.com/LandOLakes/job/Arden-Hills-MN-USA/IT-Intern_R-40138) |
 | Zachry Group | Cyber Security Specialist I - Intern | — | Stonington, CT | — | 77d | [apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15624) |
@@ -345,7 +341,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | SC Fuels | Program Intern, Network Operations | — | Knoxville, TN | — | 77d | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000148572860-program-intern-network-operations?oga=true) |
 | SC Fuels | Program Intern, End User Service Desk | — | Knoxville, TN | — | 77d | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000148574954-program-intern-end-user-service-desk?oga=true) |
 | SC Fuels | Program Intern, Cloud Operations | — | Knoxville, TN | — | 77d | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000148578069-program-intern-cloud-operations?oga=true) |
-| QUES | IT Intern | — | Aurora, CO | — | 77d | [apply](https://careers-quanta.icims.com/jobs/18079/it-intern/job?hub=15&amp;in_iframe=1) |
+| PJ Helicopters | IT Intern | — | Aurora, CO | — | 77d | [apply](https://careers-quanta.icims.com/jobs/18079/it-intern/job?hub=15&amp;in_iframe=1) |
 | Five Star Credit Union | IT Internship | — | Dothan, AL | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4f336a88-f715-4aec-8104-bb052aa6d832&jobId=9201226253737_1&lang=en_US) |
 | PPG | Service Desk Intern | — | Remote | — | 77d | [apply](https://careers.ppg.com/it/it/job/PIIPIIUSJR2610350EXTERNALITIT/Service-Desk-Intern) |
 | L3 Harris | Rf Wireless Engineer Intern | — | Salt Lake City, UT | — | 77d | [apply](https://careers.l3harris.com/en/job/salt-lake-city/rf-wireless-engineer-intern/4832/100436628688) |
@@ -360,15 +356,14 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Springs Window Fashions | Information Technology Internship - summer 2027 | Summer 2027 | MIDDLETON, WI | — | 77d | [apply](https://careers-springswindowfashions.icims.com/jobs/12908/information-technology-internship---summer-2027/job?in_iframe=1) |
 | Springs Window Fashions | Information Technology - AI Internship - summer 2027 | Summer 2027 | MIDDLETON, WI | — | 77d | [apply](https://careers-springswindowfashions.icims.com/jobs/12945/information-technology---ai-internship---summer-2027/job?in_iframe=1) |
 | Elsewhere Entertainment | Activision 2027 Summer Internships IT Desktop Support | Summer 2027 | Santa Monica, CA | — | 77d | [apply](https://careers.activision.com/job/ACPUUSR028079EXTERNAL/Activision-2027-Summer-Internships-IT-Desktop-Support) |
-| Campbell Group International | Information Technology Internship Program Summer | Summer | Camden, NJ | — | 77d | [apply](https://careers.thecampbellscompany.com/information-technology-internship-program-summer-2027/job/7A9D54DDDFAD582AB3C862CB6756EF81) |
 | Covestro | IT&D Intern | — | Pittsburgh, PA | — | 77d | [apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/IT-D-Intern_JR-2026-01869) |
-| DEKALB MEMORIAL HOSPITAL | Information Technology Intern AS NEEDED - 1st shift (Local College or University) | — | Huntsville, AL | — | 77d | [apply](https://careers-hhsys.icims.com/jobs/69394/information-technology-intern--as-needed---1st-shift-%28local-college-or-university%29/job?in_iframe=1) |
-| Alden | IT Technician Internship | — | Alden, IA | — | 77d | [apply](https://recruiting2.ultipro.com/SUM1014GMT/JobBoard/848c311b-0dc4-4f9d-868b-de7e2c4c7493/OpportunityDetail?opportunityId=73c3d283-c07e-41d7-8a59-59c8031b240a) |
-| Pennsylvania State University-Penn State Erie-Behrend College | Systems Administrator Intern | — | State College, PA | — | 77d | [apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Systems-Administrator-Intern_REQ_0000080162-1) |
-| BreakthroughFuel | Network Engineer Intern | — | Appleton, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8105/Network-Engineer-Intern) |
-| U.S. AutoForce | Information Security Intern | — | Appleton, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8099/Information-Security-Intern) |
-| Parkson Corporation Sdn Bhd | IT Intern | — | Golden, CO | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=34b470d7-d416-49b6-8cf5-158c687f4cbb&jobId=274389135620_1&lang=en_US) |
-| BreakthroughFuel | Cloud Engineer Intern | — | Appleton, WI | — | 77d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8104/Cloud-Engineer-Intern) |
+| DEKALB MEMORIAL HOSPITAL | Information Technology Intern AS NEEDED - 1st shift (Local College or University) | — | Huntsville, AL | — | 78d | [apply](https://careers-hhsys.icims.com/jobs/69394/information-technology-intern--as-needed---1st-shift-%28local-college-or-university%29/job?in_iframe=1) |
+| Alden | IT Technician Internship | — | Alden, IA | — | 78d | [apply](https://recruiting2.ultipro.com/SUM1014GMT/JobBoard/848c311b-0dc4-4f9d-868b-de7e2c4c7493/OpportunityDetail?opportunityId=73c3d283-c07e-41d7-8a59-59c8031b240a) |
+| Pennsylvania State University-Penn State Erie-Behrend College | Systems Administrator Intern | — | State College, PA | — | 78d | [apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Systems-Administrator-Intern_REQ_0000080162-1) |
+| BreakthroughFuel | Network Engineer Intern | — | Appleton, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8105/Network-Engineer-Intern) |
+| U.S. AutoForce | Information Security Intern | — | Appleton, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8099/Information-Security-Intern) |
+| Parkson Corporation Sdn Bhd | IT Intern | — | Golden, CO | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=34b470d7-d416-49b6-8cf5-158c687f4cbb&jobId=274389135620_1&lang=en_US) |
+| BreakthroughFuel | Cloud Engineer Intern | — | Appleton, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8104/Cloud-Engineer-Intern) |
 | Arkansas Electric Cooperative | Little Rock 2027 Intern Network Operations Arka Arkansas | 2027 | AR | — | 78d | [apply](https://careers.aecc.com/job/Little-Rock-2027-Intern-Network-Operations-Arka-Arkansas/1429078800/) |
 | MITRE | Internships In Cybersecurity And Information Security | — | McLean, VA | — | 78d | [apply](https://careers.mitre.org/us/en/job/R117314/Internships-in-Cybersecurity-and-Information-Security) |
 | Saab | Co-Op, Information Security (Spring - Summer 2027) | Spring | East Syracuse, NY | — | 78d | [apply](https://saabusa.wd1.myworkdayjobs.com/Saab_careers/job/East-Syracuse-NY-Collamer/Co-Op--Information-Security--Spring---Summer-2027-_R-03409-1) |
@@ -393,6 +388,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Andersen | IT Intern | — | Oak Park Heights, MN | — | 78d | [apply](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Oak-Park-Heights-MN/IT-Intern_R-8116) |
 | Arena | Intern, IT | — | Miami, FL | — | 78d | [apply](https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=78c0da17-bd42-42af-a698-2c5819e4aef6) |
 | Entegris | Cybersecurity Engineer Co-Op | — | Chaska, MN | — | 78d | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Cybersecurity-Engineer-Co-Op_REQ-14472-1) |
+| Lumilens | IT Specialist Intern | — | San Jose, CA | — | 78d | [apply](https://jobs.ashbyhq.com/lumilens/885efe23-c892-486e-8bb4-52070169b7a4) |
 | The Church of Jesus Christ of Latter-day Saints | 2026 Technical Support Rep Technical Intern (Jan and May 2027 hires) | 2026 | Salt Lake City, UT | — | 78d | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/376539) |
 | The Church of Jesus Christ of Latter-day Saints | 2026 Information Security Operations Center Analyst Technical Intern (Jan and May 2027 hires) | 2026 | Riverton, UT | — | 78d | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/376507) |
 | Tanium | Technical Support Engineer (TSE) Intern | — | Addison, TX +1 | — | 78d | [apply](https://job-boards.greenhouse.io/tanium/jobs/8176322) |
@@ -416,12 +412,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Faith Technologies | IT Internships -Summer 2027 | Summer 2027 | Menasha, WI | — | 79d | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/IT-Internship-Summer-2027_R12062-1) |
 | C.H. Robinson | Cyber Security Internship 2027 | 2027 | Remote | — | 79d | [apply](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Security-Internship-2027_R49322) |
 | Wabtec | Summer 2027 LEAD Information Technology Intern | Summer 2027 | Pittsburgh, PA | — | 79d | [apply](https://jobs.smartrecruiters.com/Wabtec/3743990014653716) |
+| Red Dragon Run | Information Technology Intern (Summer 2027) | Summer 2027 | Austin, TX | — | 79d | [apply](https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f) |
 | La-Z-Boy | Information Technology Intern | — | Monroe, MI | — | 79d | [apply](https://lazboy.wd1.myworkdayjobs.com/LZBCareers/job/Monroe-MI/Information-Technology-Intern_JR134414) |
 | Great American Insurance Group | Information Technology (IT) Audit Intern | — | Cincinnati, OH | — | 79d | [apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Information-Technology--IT--Audit-Intern_R9392) |
 | Belden | IT Internship | — | Richmond, IN | — | 79d | [apply](https://careers.belden.com/job/Richmond-IT-Internship-IN-47374/1426110600/) |
 | Federated Insurance | IT Intern - Summer 2027 | Summer 2027 | Owatonna, MN | — | 79d | [apply](https://careers-federatedinsurance.icims.com/jobs/5718/it-intern---summer-2027/job?in_iframe=1) |
 | Directive | IT Intern (Remote MEX) | — | Remote | — | 79d | [apply](https://jobs.ashbyhq.com/directive/7e25b575-23ed-4466-baf2-03851967ffc6) |
-| Summit Line Construction | IT Intern | — | Aurora, CO | — | 79d | [apply](https://careers-quanta.icims.com/jobs/18079/it-intern/job?in_iframe=1) |
+| Irby Construction | IT Intern | — | Aurora, CO | — | 79d | [apply](https://careers-quanta.icims.com/jobs/18079/it-intern/job?in_iframe=1) |
 | CEI | Digital &amp; Information Technology Internships - Summer 2027 | Summer 2027 | Albany, NY | — | 79d | [apply](https://jobs-challp.icims.com/jobs/7800/digital-%26-information-technology-internships---summer-2027/job?in_iframe=1) |
 | Bedrock Robotics | 2027 Internship Onboard Infrastructure Engineer, ML Inference | 2027 | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8) |
 | Shaw Industries | Information Technology Internship/Co-op Summer 2027 | Summer 2027 | Remote | — | 79d | [apply](https://shawinc.wd1.myworkdayjobs.com/External/job/Shaw-Plant-7C-2208-S-Hamilton-Street-Dalton-GA-30721-USA/Information-Technology-Internship-Co-op-Summer-2027_R-156327-1) |

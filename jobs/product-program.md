@@ -1,8 +1,8 @@
 # 📋 Product & Program
 
-**646 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**638 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (114 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (97 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
@@ -11,7 +11,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Teradata | Tera Agents Software Engineering Intern | — | San Diego, CA | — | today | [apply](https://careers.teradata.com/jobs/220851/tera-agents-software-engineering-intern) |
 | Teradata | Software Engineering Intern Fabric Agentic Integration | — | San Diego, CA | — | today | [apply](https://careers.teradata.com/jobs/220848/software-engineering-intern-fabric-agentic-integration) |
 | Teradata | Software Engineering Intern Ai Observability | — | San Diego, CA | — | today | [apply](https://careers.teradata.com/jobs/220846/software-engineering-intern-ai-observability) |
-| Xona | Software Engineering (Engineering Productivity) Intern | — | Burlingame, CA | $40.00/hr–$45.00/hr | today | [apply](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab) |
+| Xona | Software Engineering (Engineering Productivity) Intern 🇺🇸 | — | Burlingame, CA | $40.00/hr–$45.00/hr | today | [apply](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab) |
 | Reliable Robotics | Reliability Engineering Intern (Summer 2027) | Summer 2027 | Mountain View, CA | $105,000 | today | [apply](https://jobs.ashbyhq.com/reliable-robotics/9e609f4f-cf1c-4171-9140-54e05c5195de) |
 | Texas Instruments | Systems Engineering Intern - Power | — | Dallas, TX | — | today | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016343) |
 | Texas Instruments | Systems Engineering Intern - MEMS | — | Santa Clara, CA | — | today | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340) |
@@ -59,7 +59,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Vital Lyfe | Software Engineering Internship - Spring 2027 | Spring 2027 | Los Angeles, CA | $30.00/hr–$33.00/hr | today | [apply](https://jobs.ashbyhq.com/vital-lyfe/c39b72aa-9ad5-43e7-a3fd-8ef2e152ee4b) |
 | First Resonance HQ | Software Engineering Intern, Platform (Summer 2027) | Summer 2027 | Los Angeles, CA | $30.00/hr–$35.00/hr | today | [apply](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7) |
 | Elsewhere Entertainment | Activision 2027 Summer Internships Game Systems Engineering | Summer 2027 | Middleton, WI | — | today | [apply](https://careers.activision.com/job/ACPUUSR028106EXTERNAL/Activision-2027-Summer-Internships-Game-Systems-Engineering) |
-| Finance 500 | 1919 Internship – Investment Processes and Project Management | — | Cincinnati, OH | $25.00/hr | today | [apply](https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job?in_iframe=1) |
+| Stifel Financial | 1919 Internship – Investment Processes and Project Management | — | Cincinnati, OH | $25.00/hr | today | [apply](https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job?in_iframe=1) |
 | Truveta | Winter Software Engineering Intern | Winter | Seattle, WA | — | today | [apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
 | ProPetro | Supply Chain Analyst Intern | — | Midland, TX | — | today | [apply](https://propetroservices.wd5.myworkdayjobs.com/ProPetro_Careers/job/Midland-TX/Supply-Chain-Analyst-Intern_R-101194) |
 | Best Egg | Software Engineering Summer Intern | Summer | Wilmington, DE | — | today | [apply](https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392) |
@@ -96,26 +96,18 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Walbec Group | Technical Services Internship | — | Waukesha, WI +2 | — | today | [apply](https://walbecgroup.wd501.myworkdayjobs.com/WalbecGroup/job/Waukesha-WI/Technical-Services-Internship_JR100716-1) |
 | Two Six Technologies | Systems Software Engineering Intern | — | Arlington, VA | — | today | [apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004) |
 | LOCKHEED MARTIN | Software Engineering- Intern | — | Uniondale, NY | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477801986) |
-| VetJobs | Software Engineering Intern (Summer 2027) | Summer 2027 | Fort Wayne, IN +3 | — | today | [apply](https://jobs.vetjobs.org/jobs/software-engineering-intern-summer-2027/75F16EE4763C4BCEA0B6C659D0FA14E7) |
 | LOCKHEED MARTIN | IT Infrastructure Intern - Summer 2027 | Summer 2027 | King of Prussia, PA | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477721195) |
 | RAYTHEON | Systems Engineering Intern Spring | Spring | tucson, AZ | — | today | [apply](https://careers.rtx.com/global/en/job/01887633/Systems-Engineering-Intern-Spring-2027) |
 | RAYTHEON | Systems Engineering Intern BMC2 Onsite | — | st petersburg, FL | — | today | [apply](https://careers.rtx.com/global/en/job/01885577/Systems-Engineering-Intern-BMC2-Onsite) |
 | Turner & Townsend | Project Management - Internship 2027 | 2027 | San Francisco, CA | — | today | [apply](https://jobs.smartrecruiters.com/turnertownsend/744000163274479) |
-| VetJobs | Project Management - Internship 2027 | 2027 | San Francisco, CA | — | today | [apply](https://jobs.vetjobs.org/jobs/project-management-internship-2027/6CDA09D1C3884F55B8257C3395280305) |
 | Volvo Financial Services | Dublin Intern Logistics Engineer Cab Factory VA 24084 | — | Dublin, VA | — | today | [apply](https://jobs.volvogroup.com/job/Dublin-Intern-Logistics-Engineer-Cab-Factory-VA-24084/1376353955/) |
 | DISH TV | Software Engineering Intern | — | Englewood, CO | — | today | [apply](https://jobs.dish.com/jobs/112108?lang=en-us) |
 | McShane Construction | Project Management Intern - Construction | — | Nashville, TN +2 | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4663928/4755b52f-fefe-48b7-9578-93f1453ded56) |
 | General Dynamics | Information Systems/System Engineering Intern Engineer (Project Management) | — | Manassas, VA | — | today | [apply](https://careers-gdms.icims.com/jobs/75137/information-systems-system-engineering-intern-engineer-%28project-management%29/job?in_iframe=1) |
 | USF Health | IAE Software Engineering Internship – Spring 2027 | Spring 2027 | Tampa, FL | — | today | [apply](https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/USF/job/44733) |
 | RAYTHEON | Digital Technologies Project Management Office Operations Intern Summer | Summer | harrisburg, PA | — | today | [apply](https://careers.rtx.com/ca/fr/job/01884834/Digital-Technologies-Project-Management-Office-Operations-Intern-Summer-2027) |
-| VetJobs | Tera Agents Software Engineering Intern | — | Raleigh, NC +4 | — | today | [apply](https://jobs.vetjobs.org/jobs/tera-agents-software-engineering-intern/89C5BB40BE144ACEBF1103DEEB4A837A) |
 | LOCKHEED MARTIN | Systems Engineering - Intern | — | Palmdale, CA | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477806176) |
-| VetJobs | Software Engineering Intern — AI Observability | — | Austin, TX +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/software-engineering-intern-ai-observability/7CD0FCFAC7DE4A8CA181A4EE8E8AE14A) |
-| VetJobs | Software Engineering Intern - Fabric Agentic Integration | — | Harrisburg, PA +2 | — | today | [apply](https://jobs.vetjobs.org/jobs/software-engineering-intern-fabric-agentic-integration/B69EB9FDB5034DA3941E115FE20C47DB) |
-| VetJobs | Software Engineering Intern - Data Platforms | — | Hartford, CT +3 | — | today | [apply](https://jobs.vetjobs.org/jobs/software-engineering-intern-data-platforms/737EDF33F196415DA5F58BFA0D3626EC) |
 | Carpenter Technology | Reliability Engineering Intern | — | Reading, PA | — | today | [apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976) |
-| VetJobs | Systems Engineering Intern (GaN) | — | Dallas, TX | — | today | [apply](https://jobs.vetjobs.org/jobs/systems-engineering-intern-gan/E4E031DC02C24CF28C3D4EDFF458759D) |
-| VetJobs | Intern, Materials & Inventory Analyst | — | Barberton, OH | — | today | [apply](https://jobs.vetjobs.org/jobs/intern-materials-inventory-analyst/D32F27DC60D5403FAEAB5814A8E0FA36) |
 | PODS | Intern Logistics Analyst | — | Clearwater, FL | — | today | [apply](https://careers.pods.com/us/en/job/INTER007149/Intern-Logistics-Analyst) |
 | Veolia | Project Management Intern | — | Glen Allen, VA | — | today | [apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000159676644) |
 | Evermont Group | Project Management Intern | — | New York, NY | — | today | [apply](https://cumminggroup.wd1.myworkdayjobs.com/CGC/job/New-York-NY/Project-Management-Intern_JR104143) |
@@ -125,7 +117,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | RAYTHEON | Systems Engineering Intern 2027 Tac Comm Onsite | 2027 | cedar rapids, IA | — | today | [apply](https://careers.rtx.com/global/en/job/01888309/Systems-Engineering-Intern-2027-Tac-Comm-Onsite) |
 | RAYTHEON | Systems Engineering Intern | — | burnsville, MN +1 | — | today | [apply](https://careers.rtx.com/global/en/job/01881462/Systems-Engineering-Intern) |
 | Exowatt | Supply Chain & Manufacturing Spring Intern - Manufacturing (Austin) | Spring | Austin, TX | — | today | [apply](https://jobs.lever.co/exowatt/4897f64b-552e-4426-a315-43feb605c672) |
-| For Eyes | New York Project Management Summer 2027 Intern | Summer 2027 | New York, NY | — | today | [apply](https://careers.essilorluxottica.com/job/New-York-New-York-Project-Management-Summer-2027-Intern-NY-10018/1458992533/) |
+| Walman | New York Project Management Summer 2027 Intern | Summer 2027 | New York, NY | — | today | [apply](https://careers.essilorluxottica.com/job/New-York-New-York-Project-Management-Summer-2027-Intern-NY-10018/1458992533/) |
 | Veolia | Project Management Office Co-Op | — | Boston, MA | — | today | [apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905) |
 | Warner Bros. Discovery | WB Games Software Engineering Co-op: Needham, MA - January-May 2027 | 2027 | Needham, MA | — | today | [apply](https://warnerbros.wd5.myworkdayjobs.com/global/job/MA-Needham-117-Kendrick-St/WB-Games-Engineering-Co-op--Needham--MA---January-May-2027_R000109901) |
 | RAYTHEON | Software Engineering Intern ISET IN 2 | — | sterling, VA | — | today | [apply](https://careers.rtx.com/global/en/job/01888017/Software-Engineering-Intern-ISET-IN-2) |
@@ -197,9 +189,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Parallel Systems | Software Engineering Intern (Embedded, Backend, Fullstack) | — | Los Angeles, CA | — | 33d | [apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) |
 | Michelin | 2027 Summer Supply Chain Engineer Intern (Peosta, IA) | Summer 2027 | PEOSTA, IA | — | 34d | [apply](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/PEOSTA-IA/XMLNAME-2027-Summer-Supply-Chain-Engineer-Intern---Peosta--IA-_R-2026030726) |
 | Niantic | Software Engineering Intern (Summer 2027) - Native SDK & Mobile Platforms | Summer 2027 | San Francisco, CA | $48.00/hr–$70.00/hr | 34d | [apply](https://jobs.ashbyhq.com/niantic-spatial/ed68b062-4dcb-4deb-9cc0-ed38030f6e43) |
-| Magnaflux | R D Technical Services Intern | — | Danvers, MA | — | 34d | [apply](https://careers.itw.com/us/en/job/JR10836/R-D-Technical-Services-Intern) |
+| ZIP-PAK an ITW | R D Technical Services Intern | — | Danvers, MA | — | 34d | [apply](https://careers.itw.com/us/en/job/JR10836/R-D-Technical-Services-Intern) |
 | Moody's | Global Real Estate Project Management Summer Intern | Summer | New York, NY | — | 34d | [apply](https://careers.moodys.com/en/job/new-york/global-real-estate-project-management-summer-intern/49841/102480633936) |
 | General Dynamics Mission Systems | Systems Engineering Intern (SONAR) | — | Manassas, VA | — | 34d | [apply](https://careers-gdms.icims.com/jobs/75796/intern-engineer/job?in_iframe=1) |
+| Burns Engineering | Systems Engineering Intern - Summer 2027 | Summer 2027 | Pittsburgh, PA | — | 34d | [apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467869009) |
+| Burns Engineering | Software Engineering Intern - Summer 2027 | Summer 2027 | Pittsburgh, PA | — | 34d | [apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) |
 | L3 Harris | Software Engineering Intern | — | Salt Lake City, UT +6 | — | 34d | [apply](https://careers.l3harris.com/en/job/salt-lake-city/software-engineering-intern/4832/102477049360) |
 | Charles Schwab | 2027 Model Risk Software Engineering Intern (Southlake Only) | 2027 | Southlake, TX | — | 34d | [apply](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job?in_iframe=1) |
 | L3Harris Technologies | Salt Lake City Software Engineering Intern UT 84116 | — | Salt Lake City, UT | — | 34d | [apply](https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1443735400/) |
@@ -216,7 +210,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Citi One Realty | Technology Application Development Summer Analyst Tampa Usa | Summer | Tampa, FL | — | 36d | [apply](https://jobs.citi.com/job/tampa/technology-application-development-summer-analyst-tampa-usa-2027/287/102340905296) |
 | Citi One Realty | Technology Application Development Summer Analyst Jacksonville Usa | Summer | Jacksonville, FL | — | 36d | [apply](https://jobs.citi.com/job/jacksonville/technology-application-development-summer-analyst-jacksonville-usa-2027/287/102348284384) |
 | Citi One Realty | Technology Application Development Summer Analyst Irving Usa | Summer | Irving, TX | — | 36d | [apply](https://jobs.citi.com/job/irving/technology-application-development-summer-analyst-irving-usa-2027/287/102340905344) |
-| Active Minds Daycare & Learning Center | Spring 2027 Development Intern | Spring 2027 | Remote | $18.00/hr | 36d | [apply](https://activeminds.applytojob.com/apply/duCInQkiZZ/Spring-2027-Development-Intern) |
+| Active Minds Daycare & Learning Center | Spring 2027 Development Intern | Spring 2027 | Remote | $18.00/hr | 37d | [apply](https://activeminds.applytojob.com/apply/duCInQkiZZ/Spring-2027-Development-Intern) |
 | Vontier | Engineering Intern Software Engineering Summer | Summer | Simsbury, CT | — | 37d | [apply](https://careers.vontier.com/us/en/job/GIL012338/Engineering-Intern-Software-Engineering-Summer-2027) |
 | Ameren | Engineering/Project Management Spring Co-Op | Spring | Collinsville, IL | — | 37d | [apply](https://ameren.wd1.myworkdayjobs.com/External/job/Collinsville-IL/Engineering-Project-Management-Spring-Co-Op_034450-1) |
 | New York Stock Exchange | Summer Internship Program 2027 - Software Engineering Intern, Java | Summer | Jacksonville, FL | — | 37d | [apply](https://careers-ice.icims.com/jobs/14078/login) |
@@ -247,15 +241,16 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Light & Wonder | Intern Software Engineering | — | Las Vegas, NV +1 | — | 39d | [apply](https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982) |
 | General Dynamics Mission Systems | Reliability Engineering Intern 🇺🇸 | — | Pittsfield, MA | — | 39d | [apply](https://careers-gdms.icims.com/jobs/75689/reliability-engineering-intern/job?in_iframe=1) |
 | Integrate | Software Engineering Intern (Summer 2027) | Summer 2027 | Seattle, WA | $45.00/hr | 39d | [apply](https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3) |
-| Duro-Last | Hubbard Project Management Intern %28Summer 2027%29 TX 76648 | 2027 | Hubbard, TX | — | 39d | [apply](https://careers.amrize.com/amrize/job/Hubbard-Project-Management-Intern-%28Summer-2027%29-TX-76648/1427749300/) |
+| Amrize Building Envelope | Hubbard Project Management Intern %28Summer 2027%29 TX 76648 | 2027 | Hubbard, TX | — | 75d | [apply](https://careers.amrize.com/Amrize/job/Hubbard-Project-Management-Intern-%28Summer-2027%29-TX-76648/1427749300/) |
 | Smith+Nephew | Intern Systems Engineering | — | Andover, MA | — | 40d | [apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Systems-Engineering_R92955-1) |
 | Smith+Nephew | Intern Agentic AI Software Engineering | — | Andover, MA | — | 40d | [apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953) |
 | Smith+Nephew | Co-Op Systems Engineering | — | Andover, MA | — | 40d | [apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Co-Op-Systems-Engineering_R92954) |
 | PCT | Software Engineering Co-op | — | Lawrence, MA | — | 40d | [apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309) |
 | Sierra Nevada | Systems Engineering Intern (Summer 2027) | Summer 2027 | Lone Tree, CO +2 | — | 40d | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Systems-Engineering-Intern--Summer-2027-_R0031180) |
 | Legend Biotech | Site Project Management Office Intern | — | Raritan, NJ | — | 40d | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4745151005) |
-| Meta | Production Systems Engineering Intern | — | Menlo Park, CA | — | 40d | [apply](https://www.metacareers.com/jobs/4536253699919879/) |
+| Meta | Production Systems Engineering Intern | — | Menlo Park, CA | — | 41d | [apply](https://www.metacareers.com/jobs/4536253699919879/) |
 | First Federal Bank of Kansas City | Project Management /Engineering Construction Co-Op | — | Philadelphia, PA | — | 41d | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Philadelphia-PA/Electrical-Engineer---Project-Management---Co-Op--hourly-non-benefit-_R-0000033755) |
+| Patreon | Software Engineering Intern - Summer 2027 | Summer 2027 | New York City, NY +1 | $55.00/hr | 41d | [apply](https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c) |
 | Sierra Nevada | Project Management Intern (For SNC Summer Interns Only) | Summer | Lone Tree, CO | — | 41d | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Project-Management-Intern--For-SNC-Summer-Interns-Only-_R0031063) |
 | GlobalFoundries | AI/ML Systems Engineering Intern (Summer 2027) | Summer 2027 | Richardson, TX | — | 41d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505798) |
 | Bosch Group | Software Engineering Co-Op - Spring 2027 | Spring 2027 | Fountain Inn, SC | — | 41d | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000156311682) |
@@ -269,16 +264,17 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Sierra Nevada | Systems Engineering Intern - Summer 2027 (For SNC Summer 2026 Interns Only) | Summer 2027 | Lone Tree, CO | — | 44d | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Systems-Engineering-Intern---Summer-2027--For-SNC-Summer-2026-Interns-Only-_R0031097) |
 | General Dynamics | Software Engineering Intern | — | Manassas, VA | — | 44d | [apply](https://careers-gdms.icims.com/jobs/74880/software-engineering-intern/job?in_iframe=1) |
 | American Lung Association | Development Intern - Spring 2027 | Spring 2027 | San Diego, CA +1 | — | 44d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7a358090-87fa-4b88-894c-c8241573392d&jobId=9200898553443_1&lang=en_US) |
-| Assurant | Summer 2027 Intern: Software Engineering Intern | Summer 2027 | Atlanta, GA | — | 44d | [apply](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/Summer-2027-Intern--Software-Engineering-Intern_R-115727-1) |
-| Rhombus | Software Engineering Intern - Summer 2027 | Summer 2027 | Sacramento, CA | — | 44d | [apply](https://jobs.lever.co/rhombus-systems/59e7a5f3-b457-491d-af08-b629ad35e380) |
-| L3 Harris | Systems Engineering Intern | — | Huntsville, AL +4 | — | 44d | [apply](https://careers.l3harris.com/en/job/huntsville/systems-engineering-intern/4832/102022604976) |
+| GE Aerospace | Manufacturing Supply Chain Intern Hooksett NH Summer | Summer | Hooksett, NH | — | 44d | [apply](https://careers.geaerospace.com/de/de/job/R5041386/Manufacturing-Supply-Chain-Intern-Hooksett-NH-Summer-2027) |
+| Assurant | Summer 2027 Intern: Software Engineering Intern | Summer 2027 | Atlanta, GA | — | 45d | [apply](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/Summer-2027-Intern--Software-Engineering-Intern_R-115727-1) |
+| Rhombus | Software Engineering Intern - Summer 2027 | Summer 2027 | Sacramento, CA | — | 45d | [apply](https://jobs.lever.co/rhombus-systems/59e7a5f3-b457-491d-af08-b629ad35e380) |
+| L3 Harris | Systems Engineering Intern | — | Huntsville, AL +4 | — | 45d | [apply](https://careers.l3harris.com/en/job/huntsville/systems-engineering-intern/4832/102022604976) |
 | L3Harris Technologies | Huntsville Systems Engineering Intern AL 35806 | — | Huntsville, AL | — | 45d | [apply](https://jobs.l3harris.com/job/Huntsville-Systems-Engineering-Intern-AL-35806/1440734300/) |
 | H&R Block | Embark Software Engineering Intern - S | — | KANSAS CITY, MO | — | 45d | [apply](https://careers-hrblock.icims.com/jobs/76987/embark-software-engineering-intern---s/job?in_iframe=1) |
 | H&R Block | Embark Information Systems Management Intern - S | — | KANSAS CITY, MO | — | 45d | [apply](https://careers-hrblock.icims.com/jobs/76990/embark-information-systems-management-intern---s/job?in_iframe=1) |
 | WIKIMEDIA FOUNDATION ORG | Software Engineering Internship Program (2027) | 2027 | Remote | — | 45d | [apply](https://job-boards.greenhouse.io/wikimedia/jobs/8268853) |
 | Muon Space | Ground Software Engineering Intern (Summer 2027) | Summer 2027 | San Jose, CA | — | 45d | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5266679007) |
 | ProLogis | Development Intern | — | Austin, TX +1 | — | 45d | [apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Austin-Texas/Development-Intern_R6847) |
-| BAE Systems | Systems Engineering Internship Summer | Summer | Hudson, NH | — | 46d | [apply](https://jobs.baesystems.com/global/en/job/132795BR/Systems-Engineering-Internship-Summer-2027) |
+| BAE Systems | Software Engineering Intern III Summer 2027 Onsite | Summer 2027 | Fort Wayne, IN | — | 46d | [apply](https://jobs.baesystems.com/global/en/job/131092BR/Software-Engineering-Intern-III-Summer-2027-Onsite) |
 | BAE Systems | Software Engineering Intern II Summer 2027 Onsite | Summer 2027 | Totowa, NJ | — | 46d | [apply](https://jobs.baesystems.com/global/en/job/130817BR/Software-Engineering-Intern-II-Summer-2027-Onsite) |
 | Bayer | External Supply Management Engineering Intern Indianola | — | Indianola, PA | — | 46d | [apply](https://talent.bayer.com/careers/job/562949978684844-external-supply-management-engineering-intern-indianola-pennsylvania-united-states) |
 | ATOMS | Software Engineering Intern - 2027 Winter Term | Winter 2027 | Los Angeles, CA | — | 46d | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8888411002) |
@@ -302,16 +298,16 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Pall - Aerospace | Software Engineering Intern | — | Vista, CA | — | 51d | [apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Software-Engineering-Intern_R1315719) |
 | CHS | It Infrastructure Intern | — | Inver Grove Heights, MN | — | 51d | [apply](https://jobs.chsinc.com/job/inver-grove-heights/it-infrastructure-intern/34006/101749202320) |
 | Quantum Signal AI | Software Engineering Intern – Tools and Prototypes | — | Saline, MI | $29.00/hr | 51d | [apply](https://quantumsignalai.applytojob.com/apply/MWrhQD8Hn9/Software-Engineering-Intern-Tools-And-Prototypes) |
-| Radiometer | Software Engineering Intern | — | Vista, CA | — | 51d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1315719EXTERNALENGLOBAL/Software-Engineering-Intern) |
+| Danaher | Software Engineering Intern | — | Vista, CA +1 | — | 51d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1315719EXTERNALENGLOBAL/Software-Engineering-Intern) |
 | Primient | Iproof Bioeconomy Development Intern Summer | Summer | Decatur, IL | — | 52d | [apply](https://careers.primient.com/job/decatur/iproof-bioeconomy-development-intern-summer-2027/50395/101714655152) |
 | L3Harris Technologies | Sunrise Software Engineering Intern FL 33323 | — | Rochester, NY | — | 52d | [apply](https://jobs.l3harris.com/job/Sunrise-Software-Engineering-Intern-FL-33323/1435085400/) |
 | L3Harris Technologies | San Diego Software Engineering Intern CA 92123 | — | San Diego, CA | — | 52d | [apply](https://jobs.l3harris.com/job/San-Diego-Software-Engineering-Intern-CA-92123/1428452400/) |
 | Ingredion | Reliability Engineering Intern | — | Winston-Salem, NC | — | 52d | [apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Winston-Salem-NC/Reliability-Engineering-Intern_Req-40355-1) |
 | Moog | Intern, Software Engineering | — | Mineral Wells, TX +1 | — | 52d | [apply](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Mineral-Wells-TX/Intern--Software-Engineering_R-26-19965) |
 | Novonesis | Reliability Engineering Intern | — | Blair, NE | — | 52d | [apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Blair/Reliability-Engineering-Intern_JR113699) |
-| U.S. Hunger | Spring 2027 Software Engineering & Innovation Intern | Spring 2027 | Longwood, FL | — | 52d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4483512/e3a02fb5-17cc-43d8-a9ac-ae34246b67a2) |
-| U.S. Hunger | Spring 2027 Backend Software Engineering Intern | Spring 2027 | Longwood, FL | — | 52d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4483508/e3a02fb5-17cc-43d8-a9ac-ae34246b67a2) |
-| Meta | Software Engineering Intern | — | Bellevue, WA | — | 52d | [apply](https://www.metacareers.com/jobs/1952991802037374/) |
+| U.S. Hunger | Spring 2027 Software Engineering & Innovation Intern | Spring 2027 | Longwood, FL | — | 53d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4483512/e3a02fb5-17cc-43d8-a9ac-ae34246b67a2) |
+| U.S. Hunger | Spring 2027 Backend Software Engineering Intern | Spring 2027 | Longwood, FL | — | 53d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4483508/e3a02fb5-17cc-43d8-a9ac-ae34246b67a2) |
+| Meta | Software Engineering Intern | — | Bellevue, WA | — | 53d | [apply](https://www.metacareers.com/jobs/1952991802037374/) |
 | L3 Harris | Software Engineering Intern Rochester Ny | — | Rochester, NY | — | 53d | [apply](https://careers.l3harris.com/en/job/rochester/software-engineering-intern-rochester-ny/4832/100436622800) |
 | IDEMIA Public Security | Software Engineering Internship | — | Reston, VA | — | 53d | [apply](https://uscareers-idemia.icims.com/jobs/8657/software-engineering-internship/job?in_iframe=1) |
 | Regal | Program/Project Management Summer Intern | Summer | Downers Grove, IL | — | 53d | [apply](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Downers-Grove-Illinois-United-States/Business-Sales-Development-Summer-Intern_R26_05264-1) |
@@ -347,7 +343,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | General Dynamics Mission Systems | Software Engineering Intern | — | Canonsburg, PA +1 | — | 59d | [apply](https://careers-gdms.icims.com/jobs/75269/software-engineering-intern/job?in_iframe=1) |
 | Cencora | Intern, Implementation Project Manager | — | Remote | — | 60d | [apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern--Implementation-Project-Manager_R2613743) |
 | MWI Animal Health | Intern Implementation Project Manager | — | Remote | — | 60d | [apply](https://careers.cencora.com/ca/fr/job/R2613743/Intern-Implementation-Project-Manager) |
-| Magnaflux | Summer 2027 Software Engineering Intern | Summer 2027 | Eden Prairie, MN | — | 60d | [apply](https://careers.itw.com/us/en/job/JR10261/Summer-2027-Software-Engineering-Intern) |
+| ZIP-PAK an ITW | Summer 2027 Software Engineering Intern | Summer 2027 | Eden Prairie, MN | — | 60d | [apply](https://careers.itw.com/us/en/job/JR10261/Summer-2027-Software-Engineering-Intern) |
 | Stanley Access Technologies | Summer Intern - Software Engineering - Quality Assurance | Summer | Golden, CO | — | 60d | [apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Summer-Intern---Software-Engineering---Quality-Assurance_JR37856-1) |
 | Basis Set | Software Engineering Intern | — | New York, NY | — | 60d | [apply](https://jobs.ashbyhq.com/claylabs/5b7eced2-36bd-4265-a2a8-da0f786e47aa) |
 | Bose | Supply Chain & Data Analytics - Analyst Co-op | — | Atlanta, GA | — | 60d | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29240) |
@@ -356,8 +352,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Dandy Clear Aligners | Summer 2027 Internship - Software Engineering Intern | Summer 2027 | Remote | $60.00/hr | 60d | [apply](https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099) |
 | RFL ) | 2027 Summer Intern: Data & Systems Management | Summer 2027 | Portsmouth, NH | — | 60d | [apply](https://careers.hubbell.com/job/Portsmouth-2027-Summer-Intern-Data-&amp;-Systems-Management-NH-03801/1421045300/) |
 | Robert Bosch Semiconductor | Commercial Project Management & AI Innovation Intern | — | Plymouth, MI | — | 60d | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000152706359) |
-| Innovative Systems | Intern/Co-op-Spring 2027 - Software Engineering | Spring 2027 | Pittsburgh, PA | — | 60d | [apply](https://innovativesystems.applytojob.com/apply/wJuSCjOOqx/InternCoopSpring-2027-Software-Engineering) |
-| Innovative Systems | Intern/Co-op- Summer 2027 - Software Engineering | Summer 2027 | Pittsburgh, PA | — | 60d | [apply](https://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering) |
+| Innovative Systems | Intern/Co-op-Spring 2027 - Software Engineering | Spring 2027 | Pittsburgh, PA | — | 61d | [apply](https://innovativesystems.applytojob.com/apply/wJuSCjOOqx/InternCoopSpring-2027-Software-Engineering) |
+| Innovative Systems | Intern/Co-op- Summer 2027 - Software Engineering | Summer 2027 | Pittsburgh, PA | — | 61d | [apply](https://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering) |
 | Amca | Supply Chain Engineering Intern (Summer 2027) | Summer 2027 | El Segundo, CA | — | 61d | [apply](https://job-boards.greenhouse.io/amca/jobs/4425344009) |
 | Amca | Software Engineering Internship (Summer 2027) 🇺🇸 | Summer 2027 | El Segundo, CA | — | 61d | [apply](https://job-boards.greenhouse.io/amca/jobs/4425120009) |
 | Muon Space | GNC Software Engineering Intern (Summer 2027) | Summer 2027 | Mountain View, CA | — | 61d | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5252680007) |
@@ -376,21 +372,21 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Rheem Manufacturing | Systems Engineering Intern | — | Montgomery, AL | — | 62d | [apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4439) |
 | TTM | Software Engineering Intern - Summer 2027 | Summer 2027 | Syracuse, NY | — | 62d | [apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253) |
 | XCimer Energy | Summer 2027 Internship - Controls Systems Engineering | Summer 2027 | Denver, CO | — | 62d | [apply](https://jobs.lever.co/xcimer/4b031cd4-5f45-4d53-9332-dd23bc349480) |
-| Varian, A Siemens Healthineers | Software Engineering Co-op - Hoffman Estates, IL | — | Hoffman Estates, IL | — | 62d | [apply](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/HES/Software-Engineering-Co-op---Hoffman-Estates--IL_R-30649) |
+| Varian, A Siemens Healthineers | Software Engineering Co-op - Hoffman Estates, IL | — | Hoffman Estates, IL | — | 63d | [apply](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/HES/Software-Engineering-Co-op---Hoffman-Estates--IL_R-30649) |
 | Dynalectric Los Angeles | Summer 2027 Project Management College Internship | Summer 2027 | Jacksonville, FL | $22.00/hr | 64d | [apply](https://careers-emcorgroup.icims.com/jobs/51142/summer-2027-project-management-college-internship/job?in_iframe=1) |
-| Cerus Endovascular | Summer 2027 Internship - Software Engineering, Commercial Operations - Texas | Summer 2027 | Flower Mound, TX | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flower-Mound-Texas/Commercial-Operations-Software-Engineering-Intern---Flower-Mound--TX_R572941) |
-| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Michigan | Summer 2027 | Portage, MI | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Software-Engineering---Michigan_R572632-1) |
-| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Indiana | Summer 2027 | Fort Wayne, IN | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Wayne-Indiana/Summer-2027-Internship---Software-Engineering---Indiana_R572631) |
-| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Florida | Summer 2027 | Fort Lauderdale, FL | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Summer-2027-Internship---Software-Engineering---Florida_R572629-1) |
-| Cerus Endovascular | Summer 2027 Internship - Software Engineering - California | Summer 2027 | San Jose, CA | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/San-Jose-California/Summer-2027-Internship---Software-Engineering---California_R572624) |
-| Cerus Endovascular | Summer 2027 Internship - Project Management - Michigan | Summer 2027 | Portage, MI | — | 64d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Project-Management---Michigan_R572587-1) |
+| Cerus Endovascular | Summer 2027 Internship - Software Engineering, Commercial Operations - Texas | Summer 2027 | Flower Mound, TX | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flower-Mound-Texas/Commercial-Operations-Software-Engineering-Intern---Flower-Mound--TX_R572941) |
+| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Michigan | Summer 2027 | Portage, MI | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Software-Engineering---Michigan_R572632-1) |
+| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Indiana | Summer 2027 | Fort Wayne, IN | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Wayne-Indiana/Summer-2027-Internship---Software-Engineering---Indiana_R572631) |
+| Cerus Endovascular | Summer 2027 Internship - Software Engineering - Florida | Summer 2027 | Fort Lauderdale, FL | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Summer-2027-Internship---Software-Engineering---Florida_R572629-1) |
+| Cerus Endovascular | Summer 2027 Internship - Software Engineering - California | Summer 2027 | San Jose, CA | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/San-Jose-California/Summer-2027-Internship---Software-Engineering---California_R572624) |
+| Cerus Endovascular | Summer 2027 Internship - Project Management - Michigan | Summer 2027 | Portage, MI | — | 65d | [apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Project-Management---Michigan_R572587-1) |
 | Microsoft | Research Intern - Data Systems | — | Redmond, WA | — | 65d | [apply](https://apply.careers.microsoft.com/careers/job/1970393557008574) |
 | CesiumAstro | Summer 2027 - Systems Engineering Internship 🇺🇸 | Summer 2027 | El Segundo, CA +1 | — | 65d | [apply](https://jobs.lever.co/CesiumAstro/ecb287e0-376b-49fd-baef-fe08c0c0234c) |
 | Stanley Access Technologies | Summer Intern - Software Engineering | Summer | Golden, CO | — | 65d | [apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Engineering_JR37795-1) |
-| Plexus Scientific | Intern - Supply Chain Systems (Summer 2027) | Summer 2027 | Neenah, WI | — | 65d | [apply](https://plexus.eightfold.ai/careers/job/1099555386868) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Supply Chain Analyst - Fort Worth, TX | Summer 2027 | Fort Worth, TX | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539901) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Production Planner (Marine) - New Orleans, LA | 2027 | New Orleans, LA | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539831) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Logistics Analyst (Marine) - New Orleans, LA | 2027 | New Orleans, LA | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539774) |
+| Plexus Scientific | Intern - Supply Chain Systems (Summer 2027) | Summer 2027 | Neenah, WI | — | 66d | [apply](https://plexus.eightfold.ai/careers/job/1099555386868) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Summer Intern - Supply Chain Analyst - Fort Worth, TX | Summer 2027 | Fort Worth, TX | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539901) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Production Planner (Marine) - New Orleans, LA | 2027 | New Orleans, LA | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539831) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Intern - Logistics Analyst (Marine) - New Orleans, LA | 2027 | New Orleans, LA | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1539774) |
 | Technergetics | SkillBridge Project Management Internship | — | Remote | — | 66d | [apply](https://job-boards.greenhouse.io/technergetics/jobs/4345298006) |
 | Cummins | Technical Information Systems Summer Internship Positions | Summer | Columbus, IN | — | 66d | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437600) |
 | Cummins | Technical Information Systems - Co-Op Positions | — | Columbus, IN | — | 66d | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437765) |
@@ -414,15 +410,15 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Edison International | 2027 Summer Internship - Project Management (Pomona) | Summer 2027 | Pomona, CA | — | 67d | [apply](https://apply.edisoncareers.com/job/Pomona-2027-Summer-Internship-Project-Management-%28Pomona%29-CA-91768/1425170100/) |
 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Sensor Systems Engineering | 2027 | Laurel, MD | — | 67d | [apply](https://studentcareers-jhuapl.icims.com/jobs/59874/login) |
 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Mission Systems Engineering | 2027 | Laurel, MD | — | 67d | [apply](https://studentcareers-jhuapl.icims.com/jobs/59883/login) |
-| Bayshore on Hilton Head | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BayshoreonHiltonHead/job/40228) |
-| Pomperaug Woods | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/PomperaugWoods/job/40228) |
-| Carillon Senior Living | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Carillon/job/40228) |
-| Trillium Woods LCS | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/trilliumwoods/job/40228) |
-| Havenwood of Minnetonka | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Havenwoodofminnetonka/job/40228) |
-| COTTAGE GROVE COMMUNITY HOSPITAL FOUNDATION | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CottageGrovePlace/job/40228) |
-| Blakehurst Senior Living | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Blakehurst/job/40228) |
-| Clarendale Arcadia | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ClarendaleArcadia/job/40228) |
-| Freedom Plaza Sun City | Project Management Intern | — | Des Moines, IA | — | 67d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FreedomPlazaSunCityCenter/job/40228) |
+| Bayshore on Hilton Head | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BayshoreonHiltonHead/job/40228) |
+| Pomperaug Woods | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/PomperaugWoods/job/40228) |
+| Carillon Senior Living | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Carillon/job/40228) |
+| Trillium Woods LCS | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/trilliumwoods/job/40228) |
+| Havenwood of Minnetonka | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Havenwoodofminnetonka/job/40228) |
+| COTTAGE GROVE COMMUNITY HOSPITAL FOUNDATION | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CottageGrovePlace/job/40228) |
+| Blakehurst Senior Living | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Blakehurst/job/40228) |
+| Clarendale Arcadia | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ClarendaleArcadia/job/40228) |
+| Freedom Plaza Sun City | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FreedomPlazaSunCityCenter/job/40228) |
 | Clarendale of Chandler | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ClarendaleofChandler/job/40228) |
 | Lake Seminole Square | Project Management Intern | — | Des Moines, IA | — | 68d | [apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LakeSeminoleSquare/job/40228) |
 | KLA | Software Engineering Intern (C++, Unix) | — | Milpitas, CA | — | 68d | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325) |
@@ -451,8 +447,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Antares | Reactor Software Engineering Intern - Summer 2027 | Summer 2027 | Los Angeles, CA | $36.00/hr | 74d | [apply](https://jobs.ashbyhq.com/Antares/419ef2df-f0aa-4b68-994a-077e08a959e3) |
 | Eaton | Internship Software Engineering Franksville Wisconsin Usa | — | Franksville, WI | — | 68d | [apply](https://eaton.eightfold.ai/careers/job/687239256127-internship-software-engineering-franksville-wisconsin-usa-53126) |
 | Greenheck Group | Project Management Co-op | — | Schofield, WI | — | 68d | [apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Project-Management-Co-op_JR104720) |
-| Allen Control Systems | Systems Engineering Intern, 2027 | 2027 | Austin, TX | — | 68d | [apply](https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476) |
-| Allen Control Systems | Software Engineering Intern, 2027 | 2027 | Austin, TX | — | 68d | [apply](https://jobs.ashbyhq.com/allen-control-systems/ed5c58a7-6a3c-474b-aa07-43ff2051cb5c) |
+| Allen Control Systems | Systems Engineering Intern, 2027 | 2027 | Austin, TX | — | 69d | [apply](https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476) |
+| Allen Control Systems | Software Engineering Intern, 2027 | 2027 | Austin, TX | — | 69d | [apply](https://jobs.ashbyhq.com/allen-control-systems/ed5c58a7-6a3c-474b-aa07-43ff2051cb5c) |
 | Healthcare IT Resources | Summer 2027 Systems Engineering Internship | Summer 2027 | Salt Lake City, UT | — | 69d | [apply](https://careers.gehealthcare.com/de/de/job/GEVGHLGLOBALR4046627EXTERNALDEDE/Summer-2027-Systems-Engineering-Internship) |
 | Healthcare IT Resources | Software Engineering Summer Intern | Summer | Salt Lake City, UT | — | 69d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4046481EXTERNALENGLOBAL/Software-Engineering-Summer-Intern-2027) |
 | Cowboy Space | Intern, Software Engineering, 2027 🇺🇸 | 2027 | San Carlos, CA | — | 69d | [apply](https://jobs.ashbyhq.com/cowboyspace/56d1d7e4-fa7e-4c25-aa8b-6828447fc64a) |
@@ -468,15 +464,16 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | TELUS Digital | Software Engineering Intern (US) - Summer 2027 | Summer 2027 | Charlottesville, VA | $31.00/hr | 69d | [apply](https://jobs.ashbyhq.com/telus-digital/32ee6ede-d3cf-4827-b7af-f8d64f2bca11) |
 | X-Energy | Project Management Intern | — | Oak Ridge, TN | — | 69d | [apply](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Oak-Ridge-TN/Project-Management-Intern_R101306-1) |
 | Gecko Robotics | Software Engineering Intern | — | Pittsburgh, PA | — | 69d | [apply](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a) |
-| CAI | Proposal and Technical Solutions Analyst Intern | — | CLIENT STATE, PA | — | 69d | [apply](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/PA-CLIENT-STATE/Proposal-and-Technical-Solutions-Analyst-Intern_R8421) |
-| Florida | Energy Utility Project Management Intern - Summer 2027 | Summer 2027 | FL | — | 69d | [apply](https://recruiting.ultipro.com/CHE1002/JobBoard/b3619162-358a-7fa6-c781-f4c6bf2eda32/OpportunityDetail?opportunityId=eeae7faa-8921-4d21-b77b-2ec4cbf66fa4) |
+| CAI | Proposal and Technical Solutions Analyst Intern | — | CLIENT STATE, PA | — | 70d | [apply](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/PA-CLIENT-STATE/Proposal-and-Technical-Solutions-Analyst-Intern_R8421) |
+| Lowes | Exploratory Software Engineering Undergrad Internship Summer | Summer | Charlotte, NC | — | 70d | [apply](https://talent.lowes.com/us/en/job/JR-02623542/Exploratory-Software-Engineering-Undergrad-Internship-Summer-2027) |
+| Florida | Energy Utility Project Management Intern - Summer 2027 | Summer 2027 | FL | — | 70d | [apply](https://recruiting.ultipro.com/CHE1002/JobBoard/b3619162-358a-7fa6-c781-f4c6bf2eda32/OpportunityDetail?opportunityId=eeae7faa-8921-4d21-b77b-2ec4cbf66fa4) |
 | K2 Space | Software Engineering Intern – Summer 2027 | Summer 2027 | Los Angeles, CA | — | 70d | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5411920008) |
 | Viam | Software Engineering Intern (Summer 2027) | Summer 2027 | New York, NY | — | 70d | [apply](https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004) |
 | Shure | Software Engineering Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/4996/software-engineering-intern/job?in_iframe=1) |
 | K2 Space | Simulation Software Engineering Intern - Summer 2027 | Summer 2027 | Los Angeles, CA | — | 70d | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5418727008) |
 | Shure | Automated Test Software Engineering Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/4964/automated-test-software-engineering-intern/job?in_iframe=1) |
 | Shure | Application Software Engineering Intern | — | Niles, IL | — | 70d | [apply](https://careersus-shure.icims.com/jobs/4956/application-software-engineering-intern/job?in_iframe=1) |
-| Magnaflux | Software Engineering Intern | — | Rogers, MN +1 | — | 70d | [apply](https://careers.itw.com/us/en/job/JR10129/Software-Engineering-Intern) |
+| ZIP-PAK an ITW | Software Engineering Intern | — | Rogers, MN +1 | — | 70d | [apply](https://careers.itw.com/us/en/job/JR10129/Software-Engineering-Intern) |
 | URBN | URBN Software Engineering Intern | — | Remote | — | 70d | [apply](https://homeoffice-na-urbn.icims.com/jobs/30602/urbn-software-engineering-intern/job?in_iframe=1) |
 | Elire | Summer 2027 Technical Consulting Internship | Summer 2027 | Minneapolis, MN | — | 70d | [apply](https://jobs.jobvite.com/elire/job/o8KIAfwU) |
 | SEP | Software Engineering Intern (Summer 2027, In person) | Summer 2027 | Westfield, IN | — | 70d | [apply](https://jobs.lever.co/sep/4efbdbce-a753-41b5-8ed7-0661cd193178) |
@@ -490,9 +487,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Southwire | Project Management Intern | — | Carrollton, GA | — | 72d | [apply](https://careers.southwire.com/job/Carrollton-Project-Management-Intern-GA-30116/1427791200/) |
 | Southwire | HV Project Management Intern | — | Atlanta, GA | — | 72d | [apply](https://careers.southwire.com/job/Atlanta-HV-Project-Management-Intern-GA-30339/1430531500/) |
 | PECO | 2027 Summer Internship - Project Management (Various Exelon Locations) | Summer 2027 | Baltimore, MD | — | 72d | [apply](https://careers-exeloncorp.icims.com/jobs/30124/login) |
+| C&S Wholesale Grocers | National Project Management Office (NPMO) Intern- Summer 2027 | Summer 2027 | Keene, NH | — | 72d | [apply](https://careers.cswg.com/jobs/national-project-management-office-npmo-intern-summer-2027/6510A038F45549BFBA719ABD877388C1) |
 | The Fischer Group | IT INFRASTRUCTURE CO-OP/INTERNSHIP (Summer 2027) | Summer 2027 | Erlanger, KY | — | 72d | [apply](https://thefischergroup.com/careers/apply-now/?gh_jid=5920237003) |
 | Rocket Lab | Systems Engineering Intern Summer 2027 | Summer 2027 | Chantilly, VA +3 | — | 73d | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
-| SprintRay | 541430 Product Development Systems Engineering Intern | — | Los Angeles, CA | — | 73d | [apply](https://careers.sprintray.com/jobs/541430-product-development-systems-engineering-intern) |
+| SprintRay | 541430 Product Development Systems Engineering Intern | — | Los Angeles, CA | — | 74d | [apply](https://careers.sprintray.com/jobs/541430-product-development-systems-engineering-intern) |
 | General Dynamics | Systems Engineering Intern - Autonomous Maritime Platforms | — | Quincy, MA | — | 74d | [apply](https://careers-gdms.icims.com/jobs/74840/systems-engineering-intern---autonomous-maritime-platforms/job?in_iframe=1) |
 | TransPerfect Connect | Internship in Translation Project Management | — | Madrid, MD +1 | — | 74d | [apply](https://transperfect.com/o/internship-in-translation-project-management-5) |
 | Appian | 8041237 Software Engineering Intern 🛂 | — | McLean, VA | — | 74d | [apply](https://careers.appian.com/jobs/8041237-software-engineering-intern) |
@@ -507,25 +505,26 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Texas Instruments | Systems Engineering Intern(SEM) - A&D | — | Dallas, TX | — | 75d | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017921) |
 | CHS | Reliability Engineer Intern | — | McPherson, KS | — | 75d | [apply](https://jobs.chsinc.com/job/mcpherson/reliability-engineer-intern/34006/100634582640) |
 | General Dynamics Mission Systems | Intern Engineer - Software Engineering | — | Bloomington, MN | — | 75d | [apply](https://careers-gdms.icims.com/jobs/74953/intern-engineer---software-engineering/job?in_iframe=1) |
-| Lowe | Exploratory Software Engineering Undergrad Internship Summer | Summer | Charlotte, NC | — | 75d | [apply](https://talent.lowes.com/us/en/job/JR-02623542/Exploratory-Software-Engineering-Undergrad-Internship-Summer-2027) |
-| McCormick & Schmick's | HUNT Valley Supply Chain Engineering Summer Intern MD | Summer | HUNT VALLEY, MD | — | 75d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Summer-Intern-MD-21031/1429682000/) |
-| McCormick & Schmick's | HUNT Valley Supply Chain Engineering Internship MD | — | HUNT VALLEY, MD | — | 75d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Internship-MD-21031/1429682200/) |
-| Mccormick Industrial Abatement Services | HUNT VALLEY Supply Chain Engineering Summer Intern MD 21031 | Summer | HUNT VALLEY, MD | — | 75d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Summer-Intern-MD-21031/1429681800/) |
+| McCormick & Schmick's | HUNT Valley Supply Chain Engineering Summer Intern MD | Summer | HUNT VALLEY, MD | — | 76d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Summer-Intern-MD-21031/1429682000/) |
+| McCormick & Schmick's | HUNT Valley Supply Chain Engineering Internship MD | — | HUNT VALLEY, MD | — | 76d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Internship-MD-21031/1429682200/) |
+| Mccormick Industrial Abatement Services | HUNT VALLEY Supply Chain Engineering Summer Intern MD 21031 | Summer | HUNT VALLEY, MD | — | 76d | [apply](https://careers.mccormick.com/job/HUNT-VALLEY-Supply-Chain-Engineering-Summer-Intern-MD-21031/1429681800/) |
 | Nuuly | URBN Software Engineering Intern | — | Philadelphia, PA | — | 76d | [apply](https://homeoffice-na-urbn.icims.com/jobs/30602/urbn-software-engineering-intern/job?hub=15&amp;in_iframe=1) |
 | Scot Forge | Quality Systems Engineering Internship | — | Spring Grove, IL | — | 76d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3acf2f6d-63b9-49b7-b462-773fb5204bf0&jobId=9201468845369_1&lang=en_US) |
 | Alliance Laundry | Materials Project Management Intern | — | Ripon, WI | — | 76d | [apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13127/materials-project-management-intern/job?in_iframe=1) |
 | Alliance Laundry | Inventory Control Analyst Intern | — | Ripon, WI | — | 76d | [apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13145/inventory-control-analyst-intern/job?in_iframe=1) |
 | Cyvl | Software Engineering Intern - SWE/ML (Summer 2027) | Summer 2027 | Boston, MA | $20.00/hr–$35.00/hr | 76d | [apply](https://jobs.ashbyhq.com/cyvl/8bfc4116-b0bb-47f8-bca1-7069a37db328) |
-| Clorox | Supply Chain Intern - Technical Track (June 2027) | 2027 | Alpharetta, GA | — | 76d | [apply](https://clorox.wd1.myworkdayjobs.com/Clorox/job/Alpharetta-GA---USA/Supply-Chain-Intern---Technical-Track--June-2027-_JR23438-1) |
+| Clorox | Supply Chain Intern - Technical Track (June 2027) | 2027 | Alpharetta, GA | — | 77d | [apply](https://clorox.wd1.myworkdayjobs.com/Clorox/job/Alpharetta-GA---USA/Supply-Chain-Intern---Technical-Track--June-2027-_JR23438-1) |
 | GE HealthCare | LSS Software Engineering Co-op - Madison, WI | — | Madison, WI | — | 77d | [apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Madison/LSS-Software-Engineering-Co-op---Madison--WI_R4046263-1) |
 | Garmin | Reliability Engineering Intern - Operations | — | Olathe, KS | — | 77d | [apply](https://careers-garmin.icims.com/jobs/19990/login) |
+| KCRA 3 & My58 Television | Software Engineering Intern | — | Indianapolis, IN | — | 77d | [apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HTV/job/2027455) |
 | Sierra Nevada | Software Engineering Intern (Summer 2027) | Summer 2027 | Folsom, CA +5 | — | 77d | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Folsom-CA/Software-Engineering-Intern--Summer-2027-_R0030761-1) |
-| QUES | Project Management Intern | — | Portland, OR +13 | — | 77d | [apply](https://careers2-quanta.icims.com/jobs/18287/project-management-intern/job?hub=15&amp;in_iframe=1) |
+| PJ Helicopters | Project Management Intern | — | Portland, OR +9 | — | 77d | [apply](https://careers2-quanta.icims.com/jobs/18287/project-management-intern/job?hub=15&amp;in_iframe=1) |
+| QUES | Project Management Intern | — | Halethorpe, MD +3 | — | 77d | [apply](https://careers2-quanta.icims.com/jobs/18282/project-management-intern/job?hub=15&amp;in_iframe=1) |
 | TARGET | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | Summer | Minneapolis, MN | — | 77d | [apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Inventory-Analyst-Intern---Minneapolis--MN--Starting-Summer--2027-_R0000450965/apply) |
 | L3 Harris | Systems Engineering Intern Slc Ut | — | Salt Lake City, UT | — | 77d | [apply](https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern-slc-ut/4832/100436628768) |
 | Texas Instruments | Systems Engineering Intern - MS/PhD | — | Dallas, TX | — | 77d | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017542) |
 | Texas Instruments | Systems Engineering Intern | — | Dallas, TX | — | 77d | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017917) |
-| Raxium | Software Engineering Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 77d | [apply](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) |
+| Google | Software Engineering Intern, PhD, Summer 2027 | Summer 2027 | Mountain View, CA | — | 77d | [apply](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) |
 | L3 Harris | Software Engineering Intern Melbourne Fl | — | Melbourne, FL | — | 77d | [apply](https://careers.l3harris.com/en/job/melbourne/software-engineering-intern-melbourne-fl/4832/100436629008) |
 | Texas Instruments | Software Engineering Intern | — | Dallas, TX | — | 77d | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017573) |
 | Healy Tibbitts Builders | Lenexa Supply Chain Intern Kiewit Supply Network %28Summer 2027%29 KS | 2027 | Lenexa, KS | — | 77d | [apply](https://kiewitcareers.kiewit.com/job/Lenexa-Supply-Chain-Intern-Kiewit-Supply-Network-%28Summer-2027%29-KS/1426388900/) |
@@ -544,12 +543,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Westinghouse Electric | Rock Hill Summer Intern Technical Supply Chain &amp; Procurement SC 29730 | Summer | Rock Hill, SC | — | 77d | [apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Technical-Supply-Chain-&amp;-Procurement-SC-29730/1425161100/) |
 | Auld & White Constructors | Project Management Intern | — | Jacksonville, FL | — | 77d | [apply](https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5369733008) |
 | Aero | 2027 Digital Systems Engineering Graduate Intern | 2027 | El Segundo, CA | — | 77d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Digital-Systems-Engineering-Graduate-Intern_R016466) |
-| Auctor | Software Engineering Intern | — | New York City, NY | $80.00/hr | 77d | [apply](https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607) |
-| Atmus Filtration Technologies | Current Product Cost Reduction Engineering Co-op- Spring 2027 | Spring 2027 | Cookeville, TN | — | 77d | [apply](https://fa-ewfi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1885) |
+| Auctor | Software Engineering Intern | — | New York City, NY | $80.00/hr | 78d | [apply](https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607) |
+| Atmus Filtration Technologies | Current Product Cost Reduction Engineering Co-op- Spring 2027 | Spring 2027 | Cookeville, TN | — | 78d | [apply](https://fa-ewfi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1885) |
 | RIDC ASCS | Supply Chain Engineering Co-op | — | Pittsburgh, PA | — | 78d | [apply](https://recruiting.ultipro.com/ARM1006ARPA/JobBoard/52d9cac6-58d0-401d-a11a-1d09089cd8ee/OpportunityDetail?opportunityId=654af66b-46e9-4156-9400-952247d18379) |
+| iCrossing | Software Engineering Intern | — | Indianapolis, IN | — | 78d | [apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/icrossing/job/2027455) |
 | Advanced Space | 2027 Systems Engineering Summer Internship | 2027 | Westminster, CO | — | 78d | [apply](https://job-boards.greenhouse.io/advancedspace/jobs/4376394009) |
 | Advanced Space | 2027 Software Engineering Summer Internship | 2027 | Westminster, CO | — | 78d | [apply](https://job-boards.greenhouse.io/advancedspace/jobs/4324855009) |
-| Magnaflux | Software Engineering Intern PWS | — | Appleton, WI | — | 78d | [apply](https://careers.itw.com/us/en/job/JR9516/Software-Engineering-Intern-PWS) |
+| ZIP-PAK an ITW | Software Engineering Intern PWS | — | Appleton, WI | — | 78d | [apply](https://careers.itw.com/us/en/job/JR9516/Software-Engineering-Intern-PWS) |
 | Schweitzer Engineering Laboratories | Software Engineering Intern - Power Systems | — | Boise, ID | — | 78d | [apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineering-Intern---Power-Systems_2026-22933) |
 | Quadrillion Labs | Software Engineering Intern (Summer 2027) | Summer 2027 | New York City, NY | — | 78d | [apply](https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05) |
 | Blue Earth Diagnostics | Systems Engineering Co-op/Intern | — | Eden Prairie, MN | — | 78d | [apply](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Systems-Engineering-Co-op-Intern_JR100323) |
@@ -576,6 +576,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | The Church of Jesus Christ of Latter-day Saints | 2026 Project Management Technical Intern (Jan and May 2027 hires) | 2026 | Riverton, UT | — | 78d | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/376540) |
 | The Church of Jesus Christ of Latter-day Saints | 2026 Product Management Technical Intern (Jan and May 2027 hires) | 2026 | Riverton, UT | — | 78d | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/376542) |
 | Tanium | Software Engineering Intern – Summer 2027 | Summer 2027 | Durham, NC | — | 78d | [apply](https://job-boards.greenhouse.io/tanium/jobs/8181017) |
+| Hearst | Software Engineering Intern | — | Indianapolis, IN | — | 78d | [apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027455) |
 | Kroger | Spring 2027 Engineering Intern-Supply Chain | Spring 2027 | Cincinnati, OH | — | 78d | [apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/225554) |
 | APEX | Ground Software Engineering Internship (Spring or Summer 2027) | Spring | Los Angeles, CA | $45.00/hr | 78d | [apply](https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c) |
 | Microsoft | Software Engineering Intern - CTJ - TS | — | Reston, VA +1 | — | 79d | [apply](https://apply.careers.microsoft.com/careers/job/1970393556983223) |
@@ -598,10 +599,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Dominium | Southeast Development Intern - Summer 2027 - Atlanta Regional Office | Summer 2027 | Atlanta, GA | — | 79d | [apply](https://recruiting2.ultipro.com/DOM1001DOMMS/JobBoard/f2ecae96-94c0-46c5-9dbf-87e14f3008df/OpportunityDetail?opportunityId=03119081-0f8b-412f-9620-cd4df3a5223f) |
 | Dominium | Southeast Development Intern - Spring 2027 - Atlanta Regional Office | Spring 2027 | Atlanta, GA | — | 79d | [apply](https://recruiting2.ultipro.com/DOM1001DOMMS/JobBoard/f2ecae96-94c0-46c5-9dbf-87e14f3008df/OpportunityDetail?opportunityId=7b8a6022-cb3c-4bad-a90e-752681420269) |
 | Bascom Hunter | Software Engineering Intern - (Baton Rouge, LA/Frederick, MD) | — | Frederick, MD | — | 79d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2cc1abe5-fdf4-41ed-b82d-9b34c651ef79&jobId=9201467729358_1&lang=en_US) |
+| Circleback | Software Engineering Intern (Summer 2027) | Summer 2027 | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/circleback/2bb6be67-d1a8-42f7-bb1b-64ee36bf613f) |
 | Hermeus | Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027 | Spring 2027 | Los Angeles, CA | — | 79d | [apply](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936) |
 | Hermeus | Software Engineering Intern (HIL) - Spring/Summer 2027 | Spring 2027 | Atlanta, GA | — | 79d | [apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) |
 | Hermeus | Software Engineering Intern (Command & Control) - Summer 2027 | Summer 2027 | Atlanta, GA | — | 79d | [apply](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796) |
 | AfterQuery | Software Engineering Intern | — | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b) |
+| Droyd | Software Engineering Intern | — | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694) |
 | Hermeus | Mission Systems Engineering Intern - Spring/Summer 2027 | Spring 2027 | Atlanta, GA | — | 79d | [apply](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) |
 | Motorola Solutions | DSP (Digital Signal Processing) Software Engineering Intern - Summer 2027 | Summer 2027 | Plantation, FL | — | 79d | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/DSP--Digital-Signal-Processing--Software-Engineering-Intern---Summer-2027_R68734) |
 | Krci | Cost Estimating Engineering Intern (Summer 2027) | Summer 2027 | Duluth, GA | — | 79d | [apply](https://careers-kci.icims.com/jobs/8087/cost-estimating-engineering-intern-%28summer-2027%29/job?in_iframe=1) |
@@ -609,7 +612,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Motorola Solutions | 2027 Software Engineering Summer Internship | 2027 | Plantation, FL | — | 79d | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125) |
 | Analog Devices | Supply Chain Analyst Intern | — | Wilmington, MA | — | 80d | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Supply-Chain-Analyst-Intern_R265511) |
 | SCALE AI | Software Engineering Intern (Summer 2027) | Summer 2027 | San Francisco, CA | — | 80d | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) |
-| Aldevron | Software Engineering Intern | — | Chaska, MN | — | 80d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1318747EXTERNALENGLOBAL/Software-Engineering-Intern) |
 | Leica Microsystems | Software Engineering Intern | — | Chaska, MN | — | 80d | [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1316911EXTERNALENGLOBAL/Software-Engineering-Intern) |
 | Faith Technologies | Preconstruction and Project Management Internship | — | Clarksville, TN | — | 80d | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/TN---Clarksville/Preconstruction-and-Project-Management-Internship_R11922-1) |
 | Otis Elevator | Logistics Analyst Intern | — | Remote | — | 80d | [apply](https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Logistics-Analyst-Intern_20166993) |

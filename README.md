@@ -1,6 +1,6 @@
 # 🧑‍🎓 Tech & Engineering Internships — auto-updated daily
 
-**4,722 live internships** (6,682 postings) · last updated `2026-12-30 16:38 UTC`
+**4,284 live internships** (6,138 postings) · last updated `2026-12-31 16:37 UTC`
 
 Internships and co-ops for students still in school, at employers hiring in the United States. Every listing links straight to the employer's own application page — no aggregator reposts, no dead links: postings that have closed are removed on the next update.
 
@@ -10,27 +10,27 @@ Internships and co-ops for students still in school, at employers hiring in the 
 
 🔎 **Matched to your major and courses** at **[newjob.dev](https://newjob.dev?utm_source=github&utm_medium=repo&utm_campaign=listings)** — the same roles, ranked for what you study, with the campus courses each one uses.
 
-📬 **6,386 of these 6,682 postings (95%) are in neither [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships)'s nor [vanshb03](https://github.com/vanshb03/Summer2027-Internships)'s list** — matched by apply URL. This list is crawled from employers' own career sites, so it reaches the companies the community lists have not added.
+📬 **5,869 of these 6,138 postings (95%) are in neither [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships)'s nor [vanshb03](https://github.com/vanshb03/Summer2027-Internships)'s list** — matched by apply URL. This list is crawled from employers' own career sites, so it reaches the companies the community lists have not added.
 
-## 📌 Picked out of today's 4,722
+## 📌 Picked out of today's 4,284
 
-The newest roles whose posting says what it wants. Requirements are read from the posting itself — 1,152 of today's roles have them.
+The newest roles whose posting says what it wants. Requirements are read from the posting itself — 1,045 of today's roles have them.
 
-**[Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4)** · Fab2
+**[Subtractive Manufacturing Engineering Co-Op - Summer 2027](https://jobs.ashbyhq.com/rennscotmfg/0c0177de-1077-4567-93eb-ed1be70c0781)** · Rennscot MFG
 
-San Francisco, CA · Summer · $114,000–$131,000 · internship · bachelor's · posted today
+Woburn, MA · Summer 2027 · $18.50/hr–$24.00/hr · internship · bachelor's · posted today
 
-_Asks for:_ Bachelor's degree pursuit, Python, C, or C++, Low-level systems programming, Embedded systems knowledge
+_Asks for:_ Currently enrolled bachelor's student, Machining principles exposure, Engineering drawing interpretation, Foundational GD&T understanding
 
-**[Systems Engineering Intern - Onsite](https://palomarproducts.applytojob.com/apply/wtFFCLMcZi/Systems-Engineering-Intern-Onsite)** · Palomar Products
+**[Data Analytics/Business Intelligence Intern (Spring 2027)](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027)** · SWD
 
-Rancho Santa Margarita, CA · $22.00/hr–$25.00/hr · internship · bachelor's · posted 5d
+Addison, IL · Spring 2027 · $18.00/hr · internship · bachelor's · posted 1d
 
-_Asks for:_ Analytical problem-solving skills, Technical documentation interpretation, Engineering specification interpretation, Written communication
+_Asks for:_ Current junior or senior student, SQL proficiency, Python proficiency, Excel proficiency
 
 **[763897 Information Technology It Intern Summer](https://careers.macleanfogg.com/jobs/763897-information-technology-it-intern-summer-2027)** · MacLean-Fogg
 
-Mundelein, IL · Summer · $28.00/hr · internship · bachelor's · posted 7d
+Mundelein, IL · Summer · $28.00/hr · internship · bachelor's · posted 8d
 
 _Asks for:_ Bachelor's or master's enrollment, Troubleshooting methodical approach, Clear technical communication, Work organization and documentation
 
@@ -38,14 +38,14 @@ _Asks for:_ Bachelor's or master's enrollment, Troubleshooting methodical approa
 
 | Category | Open roles | New this week |
 |---|---:|---:|
-| [💻 Software Engineering](jobs/software-engineering.md) | 895 | 18 |
-| [📈 Quant & Trading](jobs/quant-trading.md) | 185 | 3 |
-| [🔌 Hardware & Electrical (ECE)](jobs/hardware-electrical.md) | 1,379 | 41 |
-| [📊 Data & Analytics](jobs/data-analytics.md) | 319 | 3 |
-| [📋 Product & Program](jobs/product-program.md) | 454 | 10 |
-| [🖥️ IT & Infrastructure](jobs/it-infrastructure.md) | 279 | 5 |
-| [🏗️ Civil & Environmental](jobs/civil-environmental.md) | 818 | 14 |
-| [✈️ Aerospace & Marine](jobs/aerospace-marine.md) | 393 | 9 |
+| [💻 Software Engineering](jobs/software-engineering.md) | 840 | 15 |
+| [📈 Quant & Trading](jobs/quant-trading.md) | 171 | 2 |
+| [🔌 Hardware & Electrical (ECE)](jobs/hardware-electrical.md) | 1,207 | 29 |
+| [📊 Data & Analytics](jobs/data-analytics.md) | 291 | 4 |
+| [📋 Product & Program](jobs/product-program.md) | 419 | 8 |
+| [🖥️ IT & Infrastructure](jobs/it-infrastructure.md) | 258 | 4 |
+| [🏗️ Civil & Environmental](jobs/civil-environmental.md) | 744 | 16 |
+| [✈️ Aerospace & Marine](jobs/aerospace-marine.md) | 354 | 11 |
 
 _Both columns count roles, deduplicated across cities._
 
@@ -57,90 +57,90 @@ At most 2 per employer, so one big hirer cannot fill the page.
 
 | Company | Role | Category | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|---|
-| Amazon Business | Startup Project Manager (Execution) Intern Spring and Summer 2027 (CA, CT, FL,TX) | 🏗️ Civil & Environmental | Spring | Fort Myers, FL | — | today | [apply](https://www.amazon.jobs/en/jobs/10534584/startup-project-manager-execution-intern-spring-and-summer-2027-ca-ct-fl-tx) |
-| Amazon Business | Data Center Infrastructure Engineer Intern, Summer 2027 - East | 🖥️ IT & Infrastructure | Summer 2027 | Herndon, VA | — | today | [apply](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) |
-| Duro-Last | Paulding Mechanical Engineer Intern %28Summer 2027%29 OH 45879 | 🔌 Hardware & Electrical (ECE) | 2027 | Paulding, OH | — | today | [apply](https://careers.amrize.com/amrize/job/Paulding-Mechanical-Engineer-Intern-%28Summer-2027%29-OH-45879/1457233200/) |
-| Allianz Life | Performance Analyst Intern | 💻 Software Engineering | — | Richmond, VA | — | today | [apply](https://careers.allianz.com/sk/sk/job/109902/Performance-Analyst-Intern) |
-| Fab2 | Process Engineering Intern - Summer | 🔌 Hardware & Electrical (ECE) | Summer | Austin, TX | $108,000–$126,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/c8c9b760-8c9f-4481-8566-27282f8c0a07) |
-| Fab2 | Mechanical Engineering Intern - Summer | 🔌 Hardware & Electrical (ECE) | Summer | Austin, TX | $108,000–$126,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/ada329fa-d8f5-4210-9722-82b1a33487df) |
-| Tractor Supply | Computer Engineering Spring Intern 🇺🇸 | 🔌 Hardware & Electrical (ECE) | Spring | Plymouth, MA | — | today | [apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
-| The Church of Jesus Christ of Latter-day Saints | Internship (part-time) - Data Privacy Office | 📊 Data & Analytics | — | Salt Lake City, UT | — | today | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379880) |
-| SOCOTEC | Geotechnical Engineering Summer 2027 Intern | 🏗️ Civil & Environmental | Summer 2027 | San Jose, CA | — | today | [apply](https://jobs.smartrecruiters.com/Socotec/744000169294509) |
-| L3Harris Technologies | Lynchburg Software Engineering Intern VA 24501 6952 | 📋 Product & Program | — | Lynchburg, VA | — | today | [apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/) |
-| Commonwealth Fusion Systems | Intern - Microwave Engineer - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Devens, MA | — | today | [apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) |
-| GlobalFoundries | Design Engineer Intern, CPU IP Engineering (Summer 2027) | ✈️ Aerospace & Marine | Summer 2027 | Santa Clara, CA | — | today | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505680) |
-| KLA | Software Engineer Intern | 💻 Software Engineering | — | Ann Arbor, MI +2 | — | today | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
-| KLA | Field Service Engineer Intern | ✈️ Aerospace & Marine | — | Boise, ID | — | today | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Field-Service-Engineer-Intern_2643706) |
-| Nucor Fastener Indiana | Mechanical Intern | 🔌 Hardware & Electrical (ECE) | — | Auburn, NY | — | today | [apply](https://jobs.nucor.com/job/Auburn-Mechanical-Intern-NY-13021/1461608700/) |
-| Jack Technology | Ai Platform Support Engineer Intern Summer | 🖥️ IT & Infrastructure | Summer | Springfield, MO | — | today | [apply](https://careers.jackhenry.com/job/springfield/ai-platform-support-engineer-intern-summer-2027/42859/105208027792) |
-| Woven by Toyota | Software Engineer, Tooling (Internship) | 💻 Software Engineering | — | Ann Arbor, MI | — | today | [apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) |
-| Woven by Toyota | Software Engineer, Embedded (Internship) | 💻 Software Engineering | — | Ann Arbor, MI | — | today | [apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
-| SpaceNews | 2618465 Intern Software Engineer Summer 2027 Redwire Space | 💻 Software Engineering | Summer 2027 | Centennial, CO | — | 1d | [apply](https://jobs.spacenews.com/job/2618465-intern-software-engineer-summer-2027-redwire-space) |
-| Veolia | Process Engineering Intern | 🔌 Hardware & Electrical (ECE) | — | Minnetonka, MN | — | 1d | [apply](https://jobs.smartrecruiters.com/Veolia/744000169184939) |
-| KAISER FOUNDATION HOSPITALS | Data Analytics Bachelors Intern | 📊 Data & Analytics | — | Tustin, CA | — | 1d | [apply](https://www.kaiserpermanentejobs.org/job/tustin/data-analytics-bachelors-intern/641/105176840464) |
-| Coffman Engineers | Fire Protection Engineering Intern | 🏗️ Civil & Environmental | — | Oakland, CA +1 | — | 1d | [apply](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000169144680) |
-| WSP | Mechanical Engineering Intern - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | San Diego, CA +10 | — | 1d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613) |
-| Redwire | Intern Software Engineer Summer 2027 Centennial Colorado United States | 💻 Software Engineering | Summer 2027 | Centennial, CO | — | 1d | [apply](https://careers.rdw.com/jobs/intern-software-engineer-summer-2027-centennial-colorado-united-states) |
-| American Homes 4 Rent | IT Security Intern | 💻 Software Engineering | — | Las Vegas, NV | — | 1d | [apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/IT-Security-Intern_JR102534) |
+| Chobani | Intern: Process Engineering | 🔌 Hardware & Electrical (ECE) | — | Twin Falls, ID +1 | — | today | [apply](https://careers.chobani.com/job/Twin-Falls-Intern-Process-Engineering-ID-83301/1461982900/) |
+| Woven by Toyota | Software Engineer, Full Stack (Internship) | 💻 Software Engineering | — | Ann Arbor, MI | — | today | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
+| Rennscot MFG | Subtractive Manufacturing Engineering Co-Op - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Woburn, MA | $18.50/hr–$24.00/hr | today | [apply](https://jobs.ashbyhq.com/rennscotmfg/0c0177de-1077-4567-93eb-ed1be70c0781) |
+| KPFF Consulting Engineers | Structural Engineering Intern \| Summer 2027 | 🏗️ Civil & Environmental | Summer 2027 | New York, NY | — | today | [apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017670496) |
+| KPFF Consulting Engineers | Structural Engineering Intern | 🏗️ Civil & Environmental | — | Long Beach, CA | — | today | [apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017673346) |
+| Intuitive Machines | Intern, Systems Engineering 🇺🇸 | 📋 Product & Program | — | Palo Alto, CA | — | today | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Systems-Engineering_R24599) |
+| WSP | Electrical Engineering Intern - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Phoenix, AZ +10 | — | today | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101947) |
+| Rocket Lab | Spacecraft Operations Intern Summer 2027 | ✈️ Aerospace & Marine | Summer 2027 | Long Beach, CA +1 | — | today | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
+| Terac | Engineering Intern (2027 Summer) | ✈️ Aerospace & Marine | Summer 2027 | San Francisco, CA | — | today | [apply](https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137) |
+| Laveer Engineering | Cranberry Township Summer Intern Global Environmental Health And Safety Audit PA | 🏗️ Civil & Environmental | Summer | Cranberry Township, PA | — | today | [apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Global-Environmental-Health-and-Safety-Audit-PA-16066/1461875300/) |
+| Qualitest acq | Santa Clara Internship %C2%A0Software Development Intern CA 95054 | 📋 Product & Program | — | Remote | — | today | [apply](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/) |
+| High Concrete Group | Engineering Tech Internship Transportation Summer | 🏗️ Civil & Environmental | Summer | Lancaster, PA | — | today | [apply](https://careers.high.net/us/en/job/ENGIN007994/Engineering-Tech-Internship-Transportation-Summer-2027) |
+| Rocket Lab | Information Systems Intern Summer 2027 | 📋 Product & Program | Summer 2027 | Albuquerque, NM | — | today | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
+| LOCKHEED MARTIN | Aerospace/Project Engineer - Intern | 🏗️ Civil & Environmental | — | Stratford, CT | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477644869) |
+| WSP | Civil Engineering (Underground Transmission) Intern - Summer 2027 | 🏗️ Civil & Environmental | Summer 2027 | New York, NY | — | today | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101926) |
+| Amazon Data Services | Startup Project Manager (Execution) Intern Spring and Summer 2027 (CA, CT, FL,TX) | 🏗️ Civil & Environmental | Spring | Fort Myers, FL | — | 1d | [apply](https://www.amazon.jobs/en/jobs/10534584/startup-project-manager-execution-intern-spring-and-summer-2027-ca-ct-fl-tx) |
+| Amazon Business | Data Center Infrastructure Engineer Intern, Summer 2027 - East | 🖥️ IT & Infrastructure | Summer 2027 | Herndon, VA | — | 1d | [apply](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) |
+| Amazon Business | Aerospace Manufacturing Engineer Intern - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Kirkland, WA | — | 1d | [apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
+| Allianz Life | Performance Analyst Intern | 💻 Software Engineering | — | Richmond, VA | — | 1d | [apply](https://careers.allianz.com/sk/sk/job/109902/Performance-Analyst-Intern) |
+| Tractor Supply | Computer Engineering Spring Intern 🇺🇸 | 🔌 Hardware & Electrical (ECE) | Spring | Plymouth, MA | — | 1d | [apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
+| The Church of Jesus Christ of Latter-day Saints | Internship (part-time) - Data Privacy Office | 📊 Data & Analytics | — | Salt Lake City, UT | — | 1d | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379880) |
+| SOCOTEC | Geotechnical Engineering Summer 2027 Intern | 🏗️ Civil & Environmental | Summer 2027 | San Jose, CA | — | 1d | [apply](https://jobs.smartrecruiters.com/Socotec/744000169294509) |
+| SWD | Data Analytics/Business Intelligence Intern (Spring 2027) | 📊 Data & Analytics | Spring 2027 | Addison, IL | $18.00/hr | 1d | [apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
+| L3Harris Technologies | Lynchburg Software Engineering Intern VA 24501 6952 | 📋 Product & Program | — | Lynchburg, VA | — | 1d | [apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/) |
+| Commonwealth Fusion Systems | Intern - Microwave Engineer - Summer 2027 | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Devens, MA | — | 1d | [apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) |
 
 ## 🔥 Most-hiring employers
 
 | Employer | Open internships |
 |---|---:|
 | LOCKHEED MARTIN | 106 |
-| WhatsApp | 103 |
+| WhatsApp | 96 |
 | WSP | 68 |
 | L3Harris Technologies | 57 |
 | General Dynamics Mission Systems | 57 |
-| Skyworks | 52 |
+| Skyworks | 50 |
 | Black & Veatch | 46 |
-| IMEG | 46 |
-| Johns Hopkins Applied Physics Laboratory | 39 |
-| AECOM | 36 |
+| Johns Hopkins Applied Physics Laboratory | 37 |
 | Texas Instruments | 36 |
 | Turner Construction | 36 |
-| RAYTHEON | 35 |
-| KLA | 34 |
+| AECOM | 35 |
+| RAYTHEON | 34 |
 | L3 Harris | 30 |
+| Cerus Endovascular | 30 |
+| KLA | 29 |
 
 ## 💰 Highest stated pay
 
-_Of the 166 roles that state a figure — most employers do not._
+_Of the 178 roles that state a figure — most employers do not._
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Category | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|---|
-| Exa | Software Engineer, Intern | 💻 Software Engineering | — | San Francisco, CA | $100,000–$200,000 | 109d | [apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) |
-| Fab2 | Infrastructure Software Engineering Intern - Summer | 📋 Product & Program | Summer | Austin, TX | $114,000–$131,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7) |
-| Fab2 | Fab Software Engineering Intern - Summer | 📋 Product & Program | Summer | Austin, TX | $114,000–$131,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0) |
-| Fab2 | Embedded Software Engineering Intern - Summer | 💻 Software Engineering | Summer | San Francisco, CA | $114,000–$131,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) |
-| Fab2 | Automation Software Engineering Intern - Summer | 📋 Product & Program | Summer | Austin, TX | $114,000–$131,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) |
-| Reliable Robotics | Flight Software Engineer Intern (Summer 2027) | 💻 Software Engineering | Summer 2027 | Mountain View, CA | $128,000 | 30d | [apply](https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed) |
-| Reliable Robotics | FPGA Engineering Intern (Summer 2027) | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Mountain View, CA | $128,000 | 30d | [apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54) |
-| Fab2 | Process Engineering Intern - Summer | 🔌 Hardware & Electrical (ECE) | Summer | Austin, TX | $108,000–$126,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/c8c9b760-8c9f-4481-8566-27282f8c0a07) |
-| Fab2 | Mechanical Engineering Intern - Summer | 🔌 Hardware & Electrical (ECE) | Summer | Austin, TX | $108,000–$126,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/ada329fa-d8f5-4210-9722-82b1a33487df) |
-| Fab2 | Electrical Engineering Intern, High Frequency Power Electronics - Summer | 🔌 Hardware & Electrical (ECE) | Summer | San Francisco, CA | $108,000–$126,000 | today | [apply](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) |
+| Exa | Software Engineer, Intern | 💻 Software Engineering | — | San Francisco, CA | $100,000–$200,000 | 110d | [apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) |
+| Netic | Software Engineer, Intern | 💻 Software Engineering | — | San Francisco, CA | $145,000–$175,000 | 30d | [apply](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1) |
+| Reliable Robotics | Flight Software Engineer Intern (Summer 2027) | 💻 Software Engineering | Summer 2027 | Mountain View, CA | $128,000 | 31d | [apply](https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed) |
+| Reliable Robotics | FPGA Engineering Intern (Summer 2027) | 🔌 Hardware & Electrical (ECE) | Summer 2027 | Mountain View, CA | $128,000 | 31d | [apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54) |
+| The Van Mart | 2026 Intern Conversion: 2027 Field Supply Chain - Quality Engineer | 💻 Software Engineering | 2026 | Bentonville, AR | $80,000–$120,000 | 31d | [apply](https://careers.walmart.com/us/en/jobs/R-2630039) |
+| The Van Mart | 2026 Intern Conversion: 2027 Field Supply Chain - Process Engineer | 🔌 Hardware & Electrical (ECE) | 2026 | Bentonville, AR | $80,000–$120,000 | 31d | [apply](https://careers.walmart.com/us/en/jobs/R-2630040) |
+| Stifel | 2028 Stifel Investment Banking Summer Analyst - St. Louis | 📈 Quant & Trading | 2028 | Saint Louis, MO | $110,000 | 30d | [apply](https://careers-stifel.icims.com/jobs/11745/2028-stifel-investment-banking-summer-analyst---st.-louis/job?in_iframe=1) |
+| Stifel | 2028 Stifel Investment Banking Summer Analyst - Houston | 📈 Quant & Trading | 2028 | Houston, TX | $110,000 | 30d | [apply](https://careers-stifel.icims.com/jobs/11744/2028-stifel-investment-banking-summer-analyst---houston/job?in_iframe=1) |
+| Stifel | 2028 Stifel Investment Banking Summer Analyst - Baltimore | 📈 Quant & Trading | 2028 | Baltimore, MD | $110,000 | 30d | [apply](https://careers-stifel.icims.com/jobs/11742/2028-stifel-investment-banking-summer-analyst---baltimore/job?in_iframe=1) |
+| Stifel | 2028 KBW Investment Banking Summer Analyst - St. Louis | 📈 Quant & Trading | 2028 | Saint Louis, MO | $110,000 | 30d | [apply](https://careers-stifel.icims.com/jobs/11842/2028-kbw-investment-banking-summer-analyst---st.-louis/job?in_iframe=1) |
 
 <details>
 <summary>📅 Browse by term</summary>
 
 | Term | Roles |
 |---|---:|
-| 2026 | 13 |
-| 2027 | 384 |
-| 2028 | 9 |
-| Fall | 8 |
-| Fall 2027 | 18 |
-| Spring | 37 |
-| Spring 2027 | 180 |
+| 2026 | 7 |
+| 2027 | 299 |
+| 2028 | 11 |
+| Fall | 7 |
+| Fall 2027 | 23 |
+| Spring | 42 |
+| Spring 2027 | 161 |
 | Spring 2028 | 2 |
-| Summer | 320 |
-| Summer 2027 | 1,134 |
+| Summer | 289 |
+| Summer 2027 | 1,041 |
 | Winter | 23 |
 | Winter 2026 | 2 |
-| Winter 2027 | 24 |
-| _not stated_ | 2,568 |
+| Winter 2027 | 22 |
+| _not stated_ | 2,355 |
 
 _Term is read from the posting title; `not stated` means the employer did not say. Terms already past are left out._
 
@@ -148,9 +148,9 @@ _Term is read from the posting title; `not stated` means the employer did not sa
 
 ## 📍 Top locations
 
-**CA** 644 · **TX** 335 · **NY** 250 · **PA** 248 · **MA** 233 · **VA** 188 · **WA** 182 · **FL** 171 · **OH** 171 · **IL** 167 · **WI** 149 · **MI** 138
+**CA** 666 · **TX** 304 · **PA** 231 · **NY** 225 · **MA** 185 · **WA** 179 · **VA** 176 · **FL** 160 · **OH** 146 · **IL** 131 · **WI** 126 · **NC** 122
 
-_71 remote · 0 postings have no location stated._
+_63 remote · 0 postings have no location stated._
 
 ---
 
